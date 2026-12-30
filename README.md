@@ -1,97 +1,90 @@
-AI 导航网站（GitHub Pages）
+<p align="center">
+  <img src="assets/logo-full.svg" alt="LightCone — AI Model Index" width="360">
+</p>
 
-概述
-本项目是一个纯前端的 AI 导航网站，使用 GitHub Pages 托管。包含搜索、分类筛选、收藏、深浅色主题、离线数据（JSON）。
+# LightCone — 开发者 AI 模型索引
 
-本地预览
-- 使用任意静态服务器（推荐 VS Code Live Server 或 `python3 -m http.server`）
+纯静态站点（GitHub Pages）：自动抓取并展示 OpenRouter 上的模型目录、API 价格、上下文长度与事实榜单，以及 Hugging Face 开源模型趋势。每天由 GitHub Actions 定时更新数据，无需后端与数据库。
 
-目录结构
+- 线上地址：https://lightcone.store/
+- 机器可读数据：https://lightcone.store/assets/models.json
+- 面向 AI 工具的说明：https://lightcone.store/llms.txt
+
+## 目录结构
+
 ```
 .
-├── index.html
+├── index.html                     # 模型索引主页（榜单、模型表、开源趋势）
 ├── assets/
-│   ├── app.js
-│   ├── styles.css
-│   └── data.json
+│   ├── app.js                     # 原生 JS：主题、加载、筛选、排序、榜单渲染
+│   ├── styles.css                 # 样式（深浅色主题、响应式卡片表格）
+│   ├── models.json                # 由脚本生成的数据文件
+│   ├── logo.svg / logo-full.svg   # 图标与横向 logo
+│   ├── favicon.svg / favicon.ico  # 站点图标
+│   ├── apple-touch-icon.png       # 180px 触屏图标 / OG 图
+├── scripts/
+│   ├── update-models.mjs          # 抓取三个公开数据源并写入 assets/models.json
+│   └── lib/
+│       ├── models.mjs             # 归一化、价格换算、用量聚合
+│       ├── rankings.mjs           # 榜单计算
+│       ├── dataset.mjs            # 数据集组装、陈旧回退与校验
+│       └── *.test.mjs             # node:test 单元测试
+├── .github/workflows/update-models.yml  # 每日定时更新并自动提交
+├── llms.txt
 └── README.md
 ```
 
-开发
-1. 编辑 `assets/data.json` 以添加或更新站点条目
-2. 自定义 `assets/styles.css` 以调整主题与样式
-3. 在 `assets/app.js` 中扩展渲染、搜索和筛选逻辑
+## 数据源与榜单口径
 
-数据结构（assets/data.json）
-```json
-{
-  "categories": [
-    { "id": "models", "name": "大模型" },
-    { "id": "tools", "name": "工具" },
-    { "id": "agents", "name": "智能体" }
-  ],
-  "sites": [
-    {
-      "id": "openai",
-      "name": "OpenAI",
-      "url": "https://openai.com",
-      "description": "GPT 模型与平台",
-      "categoryIds": ["models"],
-      "tags": ["GPT", "LLM"],
-      "icon": "https://www.google.com/s2/favicons?sz=64&domain=openai.com"
-    }
-  ]
-}
+| 来源 | 用途 |
+| --- | --- |
+| OpenRouter Models API `https://openrouter.ai/api/v1/models` | 模型列表、模态、上下文、价格、开放权重、支持参数 |
+| OpenRouter Usage Stats `https://openrouter.ai/api/frontend/v1/public/stats/rankings/models` | 近期模型用量（用量榜/免费榜排序） |
+| Hugging Face API `https://huggingface.co/api/models?sort=trendingScore&limit=30` | 开源模型趋势榜 |
+
+- 价格统一换算为 **USD / 百万 token**；混合价 `blendedPerM = 0.75 × 输入价 + 0.25 × 输出价`。
+- 排除 OpenRouter 上价格字段为负的路由/元模型；仅收录输出模态包含 `text` 的模型。
+- 榜单（每榜最多 20 个）：
+  - `usage`：统计窗口内 prompt + completion token 总量降序
+  - `lowPrice`：混合价升序（不含免费模型）
+  - `free`：输入/输出价均为 0，按用量降序
+  - `longContext`：上下文长度降序
+  - `newest`：发布时间降序
+  - `openSourceTrending`：Hugging Face `trendingScore` 降序
+- 每个来源带 `status`（`ok` / `stale`）与 `fetchedAt`。可选来源抓取失败时复用上一次数据并标记 `stale`；模型来源失败或校验不通过时脚本非零退出、不写文件，旧数据保持在线。
+
+## 本地预览
+
+```bash
+python3 -m http.server 4173
+# 打开 http://localhost:4173/
 ```
 
-部署到 GitHub Pages
-方法 A：项目主页（main 分支 / 根目录）
-1. 将代码推送到 GitHub 仓库，例如 `username/ai-nav`
-2. 打开仓库 Settings → Pages
-3. Source 选择 `Deploy from a branch`
-4. 分支选择 `main`，文件夹选择 `/ (root)`，保存
-5. 稍等片刻，访问 `https://username.github.io/ai-nav/`
+## 更新数据
 
-方法 B：用户/组织主页（`username.github.io` 仓库）
-1. 创建名为 `username.github.io` 的仓库
-2. 推送本项目代码到该仓库根目录
-3. 直接访问 `https://username.github.io/`
+需要 Node.js 20+，无需安装依赖：
 
-（可选）工作流自动部署
-在仓库创建 `.github/workflows/pages.yml`：
-```yaml
-name: Deploy to GitHub Pages
-on:
-  push:
-    branches: [ main ]
-permissions:
-  contents: read
-  pages: write
-  id-token: write
-jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: '.'
-      - id: deployment
-        uses: actions/deploy-pages@v4
+```bash
+node scripts/update-models.mjs
 ```
 
-自定义域名（可选）
-1. 在仓库 `Settings → Pages` 添加自定义域名
-2. 在 DNS 添加 CNAME 记录指向 `username.github.io`
-3. 在仓库根目录创建 `CNAME` 文件，内容为你的域名（例如 `ai.example.com`）
+- 数据内容无变化时不改写文件；有变化时先写 `assets/models.json.tmp` 再原子替换。
+- 失败时非零退出且不改文件。
 
-常见问题
-- 页面空白：确认 `data.json` 能从站点根路径正确获取；本地需使用静态服务器
-- 样式不生效：检查 `assets/styles.css` 引用路径
-- 404：GitHub Pages 部署需要 1-5 分钟生效
+## 测试
 
+```bash
+node --test scripts/
+```
 
+测试使用本地 fixture，不访问网络。
+
+## 自动更新与部署
+
+`.github/workflows/update-models.yml` 每天 UTC 02:15（北京时间 10:15）运行，也支持手动 `workflow_dispatch`：
+
+1. 运行单元测试；
+2. 运行 `node scripts/update-models.mjs`；
+3. 若 `assets/models.json` 有变化，由 `github-actions[bot]` 提交并推送到默认分支，GitHub Pages 随分支更新自动部署。
+
+仓库保持 public 时，standard GitHub-hosted runner 免费；workflow 使用 `GITHUB_TOKEN`（`contents: write`），不保存 artifacts。

@@ -12,31 +12,41 @@
     <!-- End Google tag (gtag.js) -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="LightCone AI 导航 - 收录大模型、工具、智能体与资源，快速发现好用的 AI 工具与平台">
-    <meta name="keywords" content="AI导航,大模型,GPT,Claude,人工智能,机器学习,智能体,工具,平台,评测">
+    <meta name="description" content="LightCone 开发者 AI 模型索引：自动更新 OpenRouter 模型价格、上下文长度、能力标签、用量与低价榜单，以及 Hugging Face 开源趋势。">
+    <meta name="keywords" content="AI模型价格,大模型定价,API定价,模型榜单,OpenRouter,开发者AI索引,上下文长度,开源模型">
     <meta name="author" content="LightCone">
     <meta name="robots" content="index, follow">
-    <meta property="og:title" content="LightCone AI 导航 - 发现最好的 AI 工具与资源">
-    <meta property="og:description" content="LightCone AI 导航 - 收录大模型、工具、智能体与资源，快速发现好用的 AI 工具与平台">
+    <meta property="og:title" content="LightCone AI 模型索引 - 模型价格、上下文与榜单">
+    <meta property="og:description" content="自动更新的开发者 AI 模型索引：模型价格、上下文长度、能力标签、用量与低价榜单。">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="LightCone">
     <link rel="canonical" href="https://lightcone.store/">
     <meta property="og:url" content="https://lightcone.store/">
-    <meta property="og:image" content="https://lightcone.store/assets/favicon.svg">
+    <meta property="og:image" content="https://lightcone.store/assets/apple-touch-icon.png">
     <meta name="theme-color" content="#111319">
-    <title>LightCone AI 导航 - 光锥之内就是命运</title>
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem('theme');
+                if (t !== 'light' && t !== 'dark') {
+                    t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+                }
+                document.documentElement.setAttribute('data-theme', t);
+            } catch (e) {}
+        })();
+    </script>
+    <title>LightCone AI 模型索引 - 模型价格、上下文与榜单</title>
     <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
     <link rel="alternate icon" href="/favicon.ico">
-    <link rel="apple-touch-icon" href="/assets/favicon.svg">
-    <link rel="preload" as="fetch" href="assets/data.json" crossorigin="anonymous">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="preload" as="fetch" href="assets/models.json" crossorigin="anonymous">
     <link rel="stylesheet" href="assets/styles.css">
-    <link rel="sitemap" type="application/xml" href="/sitemap.xml">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "WebSite",
-      "name": "LightCone AI 导航",
-      "description": "收录大模型、工具、智能体与资源的 AI 导航网站",
+      "name": "LightCone AI 模型索引",
+      "description": "自动更新的开发者 AI 模型价格、上下文与榜单索引",
       "url": "https://lightcone.store",
       "author": {
         "@type": "Organization",
@@ -64,39 +74,131 @@
     <!-- End Google Tag Manager (noscript) -->
     <header class="site-header">
         <div class="container header-inner">
-            <h1 class="logo"><img src="assets/logo.svg" alt="LightCone" height="28" style="vertical-align:middle"> <span class="brand">LightCone</span></h1>
+            <h1 class="logo"><img src="assets/logo.svg" alt="LightCone" height="36" style="vertical-align:middle"> <span class="brand">LightCone</span></h1>
+            <nav class="site-nav" aria-label="页内导航">
+                <a href="#rankings">榜单</a>
+                <a href="#models">模型表</a>
+                <a href="#open-source">开源趋势</a>
+            </nav>
             <div class="controls">
-                <button id="themeToggle" class="btn" aria-label="切换主题">🌓</button>
+                <button id="themeToggle" class="btn" type="button" aria-label="切换主题">🌓</button>
                 <a class="btn" href="https://github.com/yang-f/lightcone.store" target="_blank" rel="noopener">GitHub</a>
             </div>
         </div>
     </header>
 
     <main class="container">
-        <section class="search-section">
-            <input id="searchInput" class="search-input" type="search" placeholder="搜索名称、标签或描述…" aria-label="搜索">
-            <div id="categoryChips" class="chips"></div>
-            <div class="toolbar">
-                <label class="checkbox">
-                    <input id="showFavoritesOnly" type="checkbox"> 仅看收藏
-                </label>
-                <select id="sortSelect" class="select">
-                    <option value="default">默认排序</option>
-                    <option value="az">名称 A→Z</option>
-                    <option value="za">名称 Z→A</option>
-                </select>
+        <section class="hero">
+            <canvas id="starfield" class="hero-canvas" aria-hidden="true"></canvas>
+            <div class="hero-beam" aria-hidden="true"></div>
+            <div class="hero-content">
+                <div class="hero-eyebrow"><span class="pulse-dot"></span> LIVE AI MODEL INDEX</div>
+                <h2 class="hero-title">LightCone <span class="hero-title-accent">AI 模型索引</span></h2>
+                <p class="hero-tagline">光锥之内就是命运 <span class="sep">·</span> 开发者 AI 模型的价格、上下文与用量全景</p>
+                <p class="hero-desc">自动更新最新模型、API 价格、上下文长度与事实榜单，数据每日通过 GitHub Actions 抓取并校验。</p>
+                <div class="hero-stats" aria-label="数据概览">
+                    <div class="stat">
+                        <span class="stat-value" id="statModels">—</span>
+                        <span class="stat-label">收录模型</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value" id="statProviders">—</span>
+                        <span class="stat-label">提供商</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value" id="statFree">—</span>
+                        <span class="stat-label">免费模型</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value" id="statOpen">—</span>
+                        <span class="stat-label">开源权重</span>
+                    </div>
+                </div>
+                <div class="hero-meta">
+                    <span>数据更新于 <time id="updatedAt">—</time></span>
+                    <a class="hero-link" href="assets/models.json" target="_blank" rel="noopener">models.json ↗</a>
+                </div>
+                <ul id="sourceList" class="source-list" aria-label="数据来源"></ul>
             </div>
         </section>
 
-        <section>
-            <h2 class="section-title">站点列表</h2>
-            <div id="sitesGrid" class="grid"></div>
-        </section>
+        <div id="loadError" class="error-panel" hidden>
+            <p>数据加载失败，请检查网络后重试。</p>
+            <button id="retryBtn" class="btn" type="button">重试</button>
+        </div>
+
+        <div id="content">
+            <section id="rankings" class="panel">
+                <div class="section-head">
+                    <h2>榜单</h2>
+                    <span id="rankingStatus" class="status-badge" hidden></span>
+                </div>
+                <div id="rankingTabs" class="chips" role="tablist" aria-label="榜单切换"></div>
+                <ol id="rankingList" class="ranking-list"></ol>
+            </section>
+
+            <section id="models" class="panel">
+                <div class="section-head">
+                    <h2>模型与价格</h2>
+                    <span id="modelStatus" class="status-badge" hidden></span>
+                </div>
+                <p class="section-hint">价格单位：USD / 百万 token；混合价 = 0.75 × 输入价 + 0.25 × 输出价。</p>
+                <div class="model-controls">
+                    <input id="modelSearch" class="search-input" type="search" placeholder="搜索模型名称、ID 或提供商…" aria-label="搜索模型">
+                    <div class="filters">
+                        <select id="modalitySelect" class="select" aria-label="输入模态">
+                            <option value="all">全部模态</option>
+                            <option value="text">文本输入</option>
+                            <option value="image">图像输入</option>
+                            <option value="audio">音频输入</option>
+                            <option value="video">视频输入</option>
+                        </select>
+                        <select id="sortSelect" class="select" aria-label="排序方式">
+                            <option value="usage">按用量排序</option>
+                            <option value="outputPrice">按输出价从低到高</option>
+                            <option value="inputPrice">按输入价从低到高</option>
+                            <option value="context">按上下文从大到小</option>
+                            <option value="newest">按发布时间从新到旧</option>
+                            <option value="name">按名称排序</option>
+                        </select>
+                        <label class="checkbox"><input id="openOnly" type="checkbox"> 开源权重</label>
+                        <label class="checkbox"><input id="freeOnly" type="checkbox"> 免费</label>
+                        <label class="checkbox"><input id="toolsOnly" type="checkbox"> 工具调用</label>
+                        <label class="checkbox"><input id="reasoningOnly" type="checkbox"> 推理</label>
+                    </div>
+                </div>
+                <div class="result-bar"><span id="resultCount">—</span></div>
+                <div class="table-wrap">
+                    <table class="models-table">
+                        <thead>
+                            <tr>
+                                <th>模型</th>
+                                <th>提供商</th>
+                                <th>输入价 / 1M</th>
+                                <th>输出价 / 1M</th>
+                                <th>上下文</th>
+                                <th>模态 / 标签</th>
+                            </tr>
+                        </thead>
+                        <tbody id="modelsTableBody"></tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section id="open-source" class="panel">
+                <div class="section-head">
+                    <h2>开源趋势</h2>
+                    <span id="openSourceStatus" class="status-badge" hidden></span>
+                </div>
+                <p class="section-hint">来自 Hugging Face 趋势榜（按 trendingScore 降序）。</p>
+                <ol id="openSourceList" class="os-list"></ol>
+            </section>
+        </div>
     </main>
 
     <footer class="site-footer">
         <div class="container">
-            <p>© 2025 LightCone, All rights reserved.</p>
+            <p>© 2026 LightCone · 数据来源：OpenRouter、Hugging Face · <a href="llms.txt">llms.txt</a></p>
         </div>
     </footer>
 
@@ -104,5 +206,3 @@
 </body>
 <!-- Deployed on GitHub Pages -->
 </html>
-
-

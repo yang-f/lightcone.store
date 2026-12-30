@@ -1,0 +1,29 @@
+# LightCone AI 模型索引
+
+> 面向开发者的 AI 模型索引：自动更新模型目录、API 价格、上下文长度、用量与事实榜单。
+
+主页: https://lightcone.store/
+模型数据（JSON）: https://lightcone.store/assets/models.json
+数据协议版本: schemaVersion 1
+
+## 数据来源
+
+- OpenRouter Models API（模型列表、能力模态、上下文、价格、开放权重、支持参数）
+- OpenRouter Usage Stats（模型近期用量，用于用量榜）
+- Hugging Face Trending Models（开源模型趋势，用于开源趋势榜）
+
+## 榜单口径（rankings 字段）
+
+- usage: 统计窗口内按模型聚合的 prompt + completion token 总量降序（仅含 usage 非空且 tokens > 0 的模型）
+- lowPrice: 混合价升序，排除输入价与输出价均为 0 的免费模型；混合价 = 0.75 × 输入价 + 0.25 × 输出价（USD / 百万 token）
+- free: 输入价与输出价均为 0 的模型，按用量降序
+- longContext: 上下文长度降序
+- newest: 发布时间降序
+- openSourceTrending: Hugging Face trendingScore 降序
+
+## 字段与更新
+
+- models[]: id, name, provider, url, created, contextLength, maxOutput, inputModalities, outputModalities, pricing{inputPerM, outputPerM, cacheReadPerM, blendedPerM}, isOpenWeights, supportsTools, supportsReasoning, usage{tokens, requests}|null
+- sources[]: id, name, url, fetchedAt, status（ok 或 stale）
+- updatedAt / usageWindow / openSourceTrending / rankings
+- 每日通过 GitHub Actions 自动抓取、校验并更新；sources[].fetchedAt 与 status 表示各来源数据的新旧与陈旧回退状态。

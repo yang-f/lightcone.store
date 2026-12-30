@@ -70,6 +70,17 @@ export function normalizeModel(raw) {
   if (created === null) return null;
 
   const supported = Array.isArray(raw.supported_parameters) ? raw.supported_parameters : [];
+  const aa = raw.benchmarks?.artificial_analysis;
+  const benchmarkScore = (value) => {
+    const n = Number(value);
+    return value !== null && value !== undefined && value !== '' && Number.isFinite(n) && n >= 0
+      ? n
+      : null;
+  };
+  const benchmarks = {
+    intelligenceIndex: benchmarkScore(aa?.intelligence_index),
+    codingAgentIndex: benchmarkScore(aa?.coding_agent_index),
+  };
   const id = raw.id;
 
   return {
@@ -91,6 +102,7 @@ export function normalizeModel(raw) {
     isOpenWeights: Boolean(raw.is_open_weight),
     supportsTools: supported.includes('tools'),
     supportsReasoning: supported.includes('reasoning') || supported.includes('include_reasoning'),
+    benchmarks,
     usage: null,
     canonicalSlug: typeof raw.canonical_slug === 'string' && raw.canonical_slug ? raw.canonical_slug : id,
     variant: modelVariant(id),

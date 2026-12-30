@@ -39,6 +39,7 @@ function toPublicModel(model) {
     isOpenWeights: model.isOpenWeights,
     supportsTools: model.supportsTools,
     supportsReasoning: model.supportsReasoning,
+    benchmarks: model.benchmarks,
     usage: model.usage,
   };
 }
@@ -174,6 +175,17 @@ export function validateDataset(dataset) {
         typeof model.supportsReasoning === 'boolean',
       `model flags invalid for ${model.id}`,
     );
+    assert(
+      model.benchmarks && typeof model.benchmarks === 'object',
+      `model.benchmarks invalid for ${model.id}`,
+    );
+    for (const key of ['intelligenceIndex', 'codingAgentIndex']) {
+      const value = model.benchmarks[key];
+      assert(
+        value === null || isFiniteNonNegative(value),
+        `model.benchmarks.${key} invalid for ${model.id}`,
+      );
+    }
     if (model.usage !== null) {
       assert(model.usage && typeof model.usage === 'object', `model.usage invalid for ${model.id}`);
       assert(
@@ -205,7 +217,16 @@ export function validateDataset(dataset) {
   }
 
   assert(dataset.rankings && typeof dataset.rankings === 'object', 'rankings missing');
-  const rankingKeys = ['usage', 'lowPrice', 'free', 'longContext', 'newest', 'openSourceTrending'];
+  const rankingKeys = [
+    'usage',
+    'lowPrice',
+    'free',
+    'longContext',
+    'newest',
+    'openSourceTrending',
+    'intelligence',
+    'coding',
+  ];
   for (const key of rankingKeys) {
     const ids = dataset.rankings[key];
     assert(Array.isArray(ids), `rankings.${key} must be an array`);

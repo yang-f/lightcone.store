@@ -44,5 +44,15 @@ export function buildRankings(models, openSourceTrending, limit = 20) {
       (a, b) => b.trendingScore - a.trendingScore,
       limit,
     ),
+    intelligence: ranked(
+      list.filter((m) => typeof m.benchmarks?.intelligenceIndex === 'number'),
+      (a, b) => b.benchmarks.intelligenceIndex - a.benchmarks.intelligenceIndex,
+      limit,
+    ),
+    coding: ranked(
+      list.filter((m) => typeof m.benchmarks?.codingAgentIndex === 'number'),
+      (a, b) => b.benchmarks.codingAgentIndex - a.benchmarks.codingAgentIndex,
+      limit,
+    ),
   };
 }

@@ -6,6 +6,8 @@
 
 纯静态站点（GitHub Pages）：自动抓取并展示 OpenRouter 上的模型目录、API 价格、上下文长度与事实榜单，以及 Hugging Face 开源模型趋势。每天由 GitHub Actions 定时更新数据，无需后端与数据库。
 
+支持模型收藏（localStorage）、最多 4 个模型并排对比与按 token 量估算成本、Artificial Analysis 能力/编程榜，以及将搜索、筛选、排序和对比状态同步到 URL 方便分享。
+
 - 线上地址：https://lightcone.store/
 - 机器可读数据：https://lightcone.store/assets/models.json
 - 面向 AI 工具的说明：https://lightcone.store/llms.txt
@@ -44,8 +46,11 @@
 
 - 价格统一换算为 **USD / 百万 token**；混合价 `blendedPerM = 0.75 × 输入价 + 0.25 × 输出价`。
 - 排除 OpenRouter 上价格字段为负的路由/元模型；仅收录输出模态包含 `text` 的模型。
+- 能力指数来自 OpenRouter 模型数据中的 Artificial Analysis 指标：`benchmarks.intelligenceIndex`、`benchmarks.codingAgentIndex`（仅部分模型有）。
 - 榜单（每榜最多 20 个）：
-  - `usage`：统计窗口内 prompt + completion token 总量降序
+  - `usage`：统计窗口内 prompt + completion token 总量降序（OpenRouter 用量热度，不代表能力）
+  - `intelligence`：Artificial Analysis Intelligence Index 降序
+  - `coding`：Artificial Analysis Coding Agent Index 降序
   - `lowPrice`：混合价升序（不含免费模型）
   - `free`：输入/输出价均为 0，按用量降序
   - `longContext`：上下文长度降序

@@ -2,7 +2,19 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { buildRankings } from './rankings.mjs';
 
-function model(id, { inputPerM, outputPerM, blendedPerM, tokens = null, contextLength, created }) {
+function model(
+  id,
+  {
+    inputPerM,
+    outputPerM,
+    blendedPerM,
+    tokens = null,
+    contextLength,
+    created,
+    intelligenceIndex = null,
+    codingAgentIndex = null,
+  },
+) {
   return {
     id,
     name: id,
@@ -11,6 +23,7 @@ function model(id, { inputPerM, outputPerM, blendedPerM, tokens = null, contextL
     usage: tokens === null ? null : { tokens, requests: 1 },
     contextLength,
     created,
+    benchmarks: { intelligenceIndex, codingAgentIndex },
   };
 }
 
@@ -21,6 +34,8 @@ const models = [
   model('d/cheap', { inputPerM: 0.1, outputPerM: 0.4, blendedPerM: 0.175, tokens: 0, contextLength: 4000, created: '2026-05-01' }),
   model('e/mid', { inputPerM: 0.5, outputPerM: 1, blendedPerM: 0.625, tokens: 50, contextLength: 8000, created: '2026-02-01' }),
   model('f/expensive', { inputPerM: 2, outputPerM: 8, blendedPerM: 3.5, tokens: 200, contextLength: 100, created: '2026-04-01' }),
+  model('g/smart', { inputPerM: 1, outputPerM: 1, blendedPerM: 1, tokens: 10, contextLength: 500, created: '2026-02-01', intelligenceIndex: 60, codingAgentIndex: 55 }),
+  model('h/smart', { inputPerM: 1, outputPerM: 1, blendedPerM: 1, tokens: 10, contextLength: 500, created: '2026-02-01', intelligenceIndex: 70, codingAgentIndex: null }),
 ];
 
 const hf = [
@@ -31,12 +46,14 @@ const hf = [
 
 test('buildRankings orders boards by their stated metrics', () => {
   const r = buildRankings(models, hf);
-  assert.deepEqual(r.usage, ['b/free-high', 'f/expensive', 'a/model', 'e/mid']);
-  assert.deepEqual(r.lowPrice, ['d/cheap', 'e/mid', 'a/model', 'f/expensive']);
+  assert.deepEqual(r.usage, ['b/free-high', 'f/expensive', 'a/model', 'e/mid', 'g/smart', 'h/smart']);
+  assert.deepEqual(r.lowPrice, ['d/cheap', 'e/mid', 'g/smart', 'h/smart', 'a/model', 'f/expensive']);
   assert.deepEqual(r.free, ['b/free-high', 'c/free-null']);
-  assert.deepEqual(r.longContext, ['e/mid', 'd/cheap', 'c/free-null', 'a/model', 'b/free-high', 'f/expensive']);
-  assert.deepEqual(r.newest, ['b/free-high', 'd/cheap', 'f/expensive', 'c/free-null', 'e/mid', 'a/model']);
+  assert.deepEqual(r.longContext, ['e/mid', 'd/cheap', 'c/free-null', 'a/model', 'b/free-high', 'g/smart', 'h/smart', 'f/expensive']);
+  assert.deepEqual(r.newest, ['b/free-high', 'd/cheap', 'f/expensive', 'c/free-null', 'e/mid', 'g/smart', 'h/smart', 'a/model']);
   assert.deepEqual(r.openSourceTrending, ['org/b', 'org/c', 'org/a']);
+  assert.deepEqual(r.intelligence, ['h/smart', 'g/smart']);
+  assert.deepEqual(r.coding, ['g/smart']);
 });
 
 test('buildRankings respects limit and tie breaks by id', () => {
@@ -47,6 +64,8 @@ test('buildRankings respects limit and tie breaks by id', () => {
   assert.deepEqual(r.longContext, ['e/mid', 'd/cheap']);
   assert.deepEqual(r.newest, ['b/free-high', 'd/cheap']);
   assert.deepEqual(r.openSourceTrending, ['org/b', 'org/c']);
+  assert.deepEqual(r.intelligence, ['h/smart', 'g/smart']);
+  assert.deepEqual(r.coding, ['g/smart']);
 });
 
 test('buildRankings handles empty inputs', () => {
@@ -58,5 +77,7 @@ test('buildRankings handles empty inputs', () => {
     longContext: [],
     newest: [],
     openSourceTrending: [],
+    intelligence: [],
+    coding: [],
   });
 });

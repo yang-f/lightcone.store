@@ -98,6 +98,7 @@ test('buildDataset builds a valid fresh dataset', () => {
   assert.equal('variant' in m1, false);
   assert.equal(m1.pricing.inputPerM, 2);
   assert.equal(m1.pricing.outputPerM, 4);
+  assert.deepEqual(m1.benchmarks, { intelligenceIndex: null, codingAgentIndex: null });
 
   const m2 = ds.models.find((m) => m.id === 'provider2/model-02');
   assert.equal(m2.usage, null);
@@ -217,4 +218,8 @@ test('validateDataset rejects negative prices and unknown ranking ids', () => {
   const badRanking = structuredClone(ds);
   badRanking.rankings.usage[0] = 'missing/model';
   assert.throws(() => validateDataset(badRanking), /ranking|unknown|missing/i);
+
+  const badBenchmark = structuredClone(ds);
+  badBenchmark.models[0].benchmarks.intelligenceIndex = -5;
+  assert.throws(() => validateDataset(badBenchmark), /benchmarks|intelligence/i);
 });

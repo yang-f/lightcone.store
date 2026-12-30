@@ -106,6 +106,44 @@ test('normalizeModel handles variants and reasoning parameter aliases', () => {
   assert.equal(noSlug.canonicalSlug, 'acme/no-slug');
 });
 
+test('normalizeModel extracts capability benchmarks safely', () => {
+  const withBenchmarks = normalizeModel(
+    rawModel({
+      benchmarks: {
+        artificial_analysis: {
+          intelligence_index: 52,
+          coding_agent_index: 47.5,
+        },
+      },
+    }),
+  );
+  assert.deepEqual(withBenchmarks.benchmarks, {
+    intelligenceIndex: 52,
+    codingAgentIndex: 47.5,
+  });
+
+  const missing = normalizeModel(rawModel());
+  assert.deepEqual(missing.benchmarks, {
+    intelligenceIndex: null,
+    codingAgentIndex: null,
+  });
+
+  const invalid = normalizeModel(
+    rawModel({
+      benchmarks: {
+        artificial_analysis: {
+          intelligence_index: -3,
+          coding_agent_index: 'n/a',
+        },
+      },
+    }),
+  );
+  assert.deepEqual(invalid.benchmarks, {
+    intelligenceIndex: null,
+    codingAgentIndex: null,
+  });
+});
+
 test('normalizeModels drops nulls and sorts by id', () => {
   const result = normalizeModels([
     rawModel({ id: 'zeta/model', canonical_slug: 'zeta/model' }),

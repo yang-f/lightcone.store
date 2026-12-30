@@ -1,26 +1,26 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T13:27:04.591Z",
+  "updatedAt": "2026-12-30T14:36:53.978Z",
   "sources": [
     {
       "id": "openrouter-models",
       "name": "OpenRouter Models API",
       "url": "https://openrouter.ai/api/v1/models",
-      "fetchedAt": "2026-12-30T13:27:04.591Z",
+      "fetchedAt": "2026-12-30T14:36:53.978Z",
       "status": "ok"
     },
     {
       "id": "openrouter-usage",
       "name": "OpenRouter Usage Stats",
       "url": "https://openrouter.ai/api/frontend/v1/public/stats/rankings/models",
-      "fetchedAt": "2026-12-30T13:27:04.591Z",
+      "fetchedAt": "2026-12-30T14:36:53.978Z",
       "status": "ok"
     },
     {
       "id": "huggingface-trending",
       "name": "Hugging Face Trending Models",
       "url": "https://huggingface.co/api/models?sort=trendingScore&limit=30",
-      "fetchedAt": "2026-12-30T13:27:04.591Z",
+      "fetchedAt": "2026-12-30T14:36:53.978Z",
       "status": "ok"
     }
   ],
@@ -50,6 +50,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": null
     },
     {
@@ -77,6 +81,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": null
     },
     {
@@ -104,6 +112,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": null
     },
     {
@@ -131,6 +143,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": null
     },
     {
@@ -157,6 +173,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": null
     },
     {
@@ -183,6 +203,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": null
     },
     {
@@ -208,6 +232,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": null
     },
     {
@@ -233,6 +261,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": null
     },
     {
@@ -262,6 +294,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": null
     },
     {
@@ -291,6 +327,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": null
     },
     {
@@ -320,6 +360,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": null
     },
     {
@@ -349,6 +393,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": null
     },
     {
@@ -378,6 +426,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": null
     },
     {
@@ -405,6 +457,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": null
     },
     {
@@ -432,6 +488,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": null
     },
     {
@@ -459,6 +519,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": null
     },
     {
@@ -487,6 +551,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": null
     },
     {
@@ -514,6 +582,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": null
     },
     {
@@ -541,6 +613,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": null
     },
     {
@@ -568,6 +644,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": null
     },
     {
@@ -595,6 +675,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": null
     },
     {
@@ -620,6 +704,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": null
     },
     {
@@ -647,6 +735,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": null
     },
     {
@@ -674,6 +766,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": null
     },
     {
@@ -701,6 +797,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": null
     },
     {
@@ -728,6 +828,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": null
     },
     {
@@ -753,6 +857,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": null
     },
     {
@@ -778,6 +886,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": null
     },
     {
@@ -803,6 +915,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 1252273643,
         "requests": 109422
@@ -831,6 +947,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 923913152,
         "requests": 88299
@@ -859,6 +979,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 437044890,
         "requests": 44372
@@ -887,6 +1011,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 3001984645,
         "requests": 197264
@@ -915,6 +1043,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 2985273360,
         "requests": 168890
@@ -943,6 +1075,10 @@
       "isOpenWeights": true,
       "supportsTools": false,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 12209970,
         "requests": 16048
@@ -971,6 +1107,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 35,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 370062957785,
         "requests": 3809693
@@ -999,6 +1139,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 35,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 2101155,
         "requests": 452
@@ -1027,6 +1171,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 35,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 2844094958,
         "requests": 16107
@@ -1058,6 +1206,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 543537712,
         "requests": 335724
@@ -1087,6 +1239,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 625386166,
         "requests": 401923
@@ -1115,6 +1271,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 15702235316,
         "requests": 7477245
@@ -1144,6 +1304,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 337390636,
         "requests": 75017
@@ -1174,6 +1338,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 8141980843,
         "requests": 380638
@@ -1204,6 +1372,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 1237491,
         "requests": 3255
@@ -1234,6 +1406,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": 52
+      },
       "usage": {
         "tokens": 14320785548,
         "requests": 294643
@@ -1264,6 +1440,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": 52
+      },
       "usage": {
         "tokens": 20010470,
         "requests": 3606
@@ -1294,6 +1474,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 62,
+        "codingAgentIndex": 58
+      },
       "usage": {
         "tokens": 547832272712,
         "requests": 9279389
@@ -1324,6 +1508,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 62,
+        "codingAgentIndex": 58
+      },
       "usage": {
         "tokens": 172166461,
         "requests": 24377
@@ -1354,6 +1542,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 69958262420,
         "requests": 19667516
@@ -1384,6 +1576,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 2331561,
         "requests": 802
@@ -1414,6 +1610,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 34,
+        "codingAgentIndex": 30
+      },
       "usage": {
         "tokens": 2750168459845,
         "requests": 270223667
@@ -1444,6 +1644,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 34,
+        "codingAgentIndex": 30
+      },
       "usage": {
         "tokens": 30687572530,
         "requests": 8230565
@@ -1474,6 +1678,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": null
     },
     {
@@ -1501,6 +1709,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": null
     },
     {
@@ -1528,6 +1740,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 6774114362,
         "requests": 36329
@@ -1558,6 +1774,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 227601094,
         "requests": 72297
@@ -1588,6 +1808,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 5728837907,
         "requests": 500381
@@ -1618,6 +1842,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": null
     },
     {
@@ -1645,6 +1873,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 29643346342,
         "requests": 1202417
@@ -1675,6 +1907,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 155998,
         "requests": 716
@@ -1705,6 +1941,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 14831453754,
         "requests": 715851
@@ -1735,6 +1975,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": null
     },
     {
@@ -1762,6 +2006,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 33049092303,
         "requests": 1516270
@@ -1792,6 +2040,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 1150812,
         "requests": 3234
@@ -1822,6 +2074,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 45590571715,
         "requests": 1266302
@@ -1852,6 +2108,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 25171038,
         "requests": 16240
@@ -1882,6 +2142,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 55,
+        "codingAgentIndex": 58
+      },
       "usage": {
         "tokens": 4206658364144,
         "requests": 44069636
@@ -1912,6 +2176,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 55,
+        "codingAgentIndex": 58
+      },
       "usage": {
         "tokens": 21549461774,
         "requests": 933266
@@ -1942,6 +2210,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 65,
+        "codingAgentIndex": 60
+      },
       "usage": {
         "tokens": 1719342020360,
         "requests": 14039942
@@ -1972,6 +2244,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 65,
+        "codingAgentIndex": 60
+      },
       "usage": {
         "tokens": 1060946130,
         "requests": 288870
@@ -2002,6 +2278,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 37202544153,
         "requests": 5181579
@@ -2032,6 +2312,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 119767027097,
         "requests": 9688715
@@ -2062,6 +2346,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 964183,
         "requests": 164
@@ -2092,6 +2380,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 181487656958,
         "requests": 6541480
@@ -2122,6 +2414,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 24894552,
         "requests": 28853
@@ -2152,6 +2448,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 52,
+        "codingAgentIndex": 56
+      },
       "usage": {
         "tokens": 1572407257648,
         "requests": 42089103
@@ -2182,6 +2482,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 52,
+        "codingAgentIndex": 56
+      },
       "usage": {
         "tokens": 5261340814,
         "requests": 526605
@@ -2212,6 +2516,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 59,
+        "codingAgentIndex": 57
+      },
       "usage": {
         "tokens": 1091498125411,
         "requests": 20693549
@@ -2242,6 +2550,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 59,
+        "codingAgentIndex": 57
+      },
       "usage": {
         "tokens": 4918815272,
         "requests": 414201
@@ -2270,6 +2582,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 29,
+        "codingAgentIndex": 34
+      },
       "usage": {
         "tokens": 6754598726,
         "requests": 436264
@@ -2298,6 +2614,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 31828525,
         "requests": 17784
@@ -2328,6 +2648,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 970336184,
         "requests": 117296
@@ -2358,6 +2682,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 1179308061,
         "requests": 171072
@@ -2388,6 +2716,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 4295070779,
         "requests": 3824895
@@ -2417,6 +2749,10 @@
       "isOpenWeights": true,
       "supportsTools": false,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 721676355,
         "requests": 347435
@@ -2445,6 +2781,10 @@
       "isOpenWeights": true,
       "supportsTools": false,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 2418369014,
         "requests": 904779
@@ -2473,6 +2813,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 52963075,
         "requests": 77876
@@ -2502,6 +2846,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 6,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 964881454,
         "requests": 232623
@@ -2530,6 +2878,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 111425544,
         "requests": 132260
@@ -2558,6 +2910,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 5502684,
         "requests": 15506
@@ -2586,6 +2942,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 194261431,
         "requests": 334727
@@ -2614,6 +2974,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 13802757347,
         "requests": 6884315
@@ -2642,6 +3006,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 14256001796,
         "requests": 3041598
@@ -2670,6 +3038,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 42523155665,
         "requests": 11438708
@@ -2698,6 +3070,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 8844430899,
         "requests": 881602
@@ -2726,6 +3102,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 4135792130,
         "requests": 638150
@@ -2754,6 +3134,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 233840937676,
         "requests": 30983865
@@ -2782,6 +3166,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 9947314998,
         "requests": 866556
@@ -2810,6 +3198,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 51113615,
         "requests": 4408
@@ -2838,6 +3230,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 1806092987612,
         "requests": 171268390
@@ -2866,6 +3262,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 1490222229512,
         "requests": 162791122
@@ -2894,6 +3294,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 5264421050,
         "requests": 1142827
@@ -2923,6 +3327,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 18876450969,
         "requests": 770615
@@ -2951,6 +3359,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 414026928857,
         "requests": 16635570
@@ -2979,6 +3391,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 611965158971,
         "requests": 34630962
@@ -3008,6 +3424,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 25,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 9557069753588,
         "requests": 374669125
@@ -3037,6 +3457,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 31,
+        "codingAgentIndex": 37
+      },
       "usage": {
         "tokens": 26876817166186,
         "requests": 799956971
@@ -3066,6 +3490,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 31,
+        "codingAgentIndex": 37
+      },
       "usage": {
         "tokens": 49772963587,
         "requests": 29565146
@@ -3095,6 +3523,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 31,
+        "codingAgentIndex": 37
+      },
       "usage": {
         "tokens": 28440418457,
         "requests": 304268
@@ -3124,6 +3556,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 40,
+        "codingAgentIndex": 49
+      },
       "usage": {
         "tokens": 120630914325093,
         "requests": 1593134783
@@ -3153,6 +3589,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 40,
+        "codingAgentIndex": 49
+      },
       "usage": {
         "tokens": 268927200013,
         "requests": 56153084
@@ -3182,6 +3622,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 40,
+        "codingAgentIndex": 49
+      },
       "usage": {
         "tokens": 271235613255,
         "requests": 1874848
@@ -3211,6 +3655,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 25,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 12426894102,
         "requests": 6083353
@@ -3241,6 +3689,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 598945925,
         "requests": 67857
@@ -3270,6 +3722,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 172193049,
         "requests": 29512
@@ -3300,6 +3756,10 @@
       "isOpenWeights": false,
       "supportsTools": false,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 1230055876,
         "requests": 506957
@@ -3332,6 +3792,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 270972470417,
         "requests": 114473781
@@ -3364,6 +3828,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 629499445572,
         "requests": 74039779
@@ -3396,6 +3864,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 130781039,
         "requests": 93244
@@ -3426,6 +3898,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 603373339,
         "requests": 220209
@@ -3456,6 +3932,10 @@
       "isOpenWeights": false,
       "supportsTools": false,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 6368338756,
         "requests": 3156083
@@ -3488,6 +3968,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 444280677240,
         "requests": 105888728
@@ -3518,6 +4002,10 @@
       "isOpenWeights": false,
       "supportsTools": false,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 1170110796,
         "requests": 502669
@@ -3548,6 +4036,10 @@
       "isOpenWeights": false,
       "supportsTools": false,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 1720120,
         "requests": 1021
@@ -3580,6 +4072,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 1319462333,
         "requests": 2625706
@@ -3612,6 +4108,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 52011247891,
         "requests": 5239820
@@ -3644,6 +4144,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 208364664,
         "requests": 20152
@@ -3676,6 +4180,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 125813526,
         "requests": 30132
@@ -3708,6 +4216,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 45745217701,
         "requests": 6715667
@@ -3740,6 +4252,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 292953353527,
         "requests": 85598620
@@ -3772,6 +4288,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 1435013275,
         "requests": 363209
@@ -3804,6 +4324,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 98280645,
         "requests": 20850
@@ -3836,6 +4360,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 62279873368,
         "requests": 7212590
@@ -3868,6 +4396,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 58317029,
         "requests": 27655
@@ -3900,6 +4432,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 219901193457,
         "requests": 16119224
@@ -3932,6 +4468,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 322384200,
         "requests": 66835
@@ -3964,6 +4504,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 1346462585658,
         "requests": 86867568
@@ -3996,6 +4540,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 2627328547,
         "requests": 868541
@@ -4028,6 +4576,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": 45
+      },
       "usage": {
         "tokens": 201302586924,
         "requests": 5394319
@@ -4060,6 +4612,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": 45
+      },
       "usage": {
         "tokens": 512532834,
         "requests": 88501
@@ -4092,6 +4648,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 55,
+        "codingAgentIndex": 55
+      },
       "usage": {
         "tokens": 584072837382,
         "requests": 8767322
@@ -4124,6 +4684,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 55,
+        "codingAgentIndex": 55
+      },
       "usage": {
         "tokens": 184628570,
         "requests": 18841
@@ -4156,6 +4720,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 51,
+        "codingAgentIndex": 52
+      },
       "usage": {
         "tokens": 427792596171,
         "requests": 11471286
@@ -4188,6 +4756,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 51,
+        "codingAgentIndex": 52
+      },
       "usage": {
         "tokens": 485892454,
         "requests": 75261
@@ -4220,6 +4792,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 59,
+        "codingAgentIndex": 59
+      },
       "usage": {
         "tokens": 2741057240522,
         "requests": 22761179
@@ -4252,6 +4828,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 59,
+        "codingAgentIndex": 59
+      },
       "usage": {
         "tokens": 1600870810,
         "requests": 178263
@@ -4284,6 +4864,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 55,
+        "codingAgentIndex": 50
+      },
       "usage": {
         "tokens": 628287168552,
         "requests": 13372455
@@ -4316,6 +4900,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 55,
+        "codingAgentIndex": 50
+      },
       "usage": {
         "tokens": 670182685,
         "requests": 334929
@@ -4346,6 +4934,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 1868452495,
         "requests": 487677
@@ -4376,6 +4968,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 3113788,
         "requests": 830
@@ -4406,6 +5002,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 9372031684,
         "requests": 2171542
@@ -4436,6 +5036,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 27330249,
         "requests": 8060
@@ -4467,6 +5071,10 @@
       "isOpenWeights": false,
       "supportsTools": false,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 5563569,
         "requests": 976
@@ -4498,6 +5106,10 @@
       "isOpenWeights": false,
       "supportsTools": false,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 42089252,
         "requests": 7728
@@ -4526,6 +5138,10 @@
       "isOpenWeights": true,
       "supportsTools": false,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 79367553,
         "requests": 189403
@@ -4555,6 +5171,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 8904665845,
         "requests": 13367315
@@ -4584,6 +5204,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 15689803954,
         "requests": 7986801
@@ -4613,6 +5237,10 @@
       "isOpenWeights": true,
       "supportsTools": false,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 2528087273,
         "requests": 2015247
@@ -4643,6 +5271,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 542001236191,
         "requests": 251945414
@@ -4673,6 +5305,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 554240083,
         "requests": 270228
@@ -4703,6 +5339,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 3300474122,
         "requests": 1233051
@@ -4733,6 +5373,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 735197385191,
         "requests": 165518440
@@ -4763,6 +5407,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 455598409,
         "requests": 204460
@@ -4793,6 +5441,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 1352197690,
         "requests": 217242
@@ -4823,6 +5475,10 @@
       "isOpenWeights": false,
       "supportsTools": false,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 2673978,
         "requests": 18424
@@ -4853,6 +5509,10 @@
       "isOpenWeights": false,
       "supportsTools": false,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 8193291,
         "requests": 18275
@@ -4883,6 +5543,10 @@
       "isOpenWeights": false,
       "supportsTools": false,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 51103497,
         "requests": 57787
@@ -4911,6 +5575,10 @@
       "isOpenWeights": true,
       "supportsTools": false,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 144763588,
         "requests": 172883
@@ -4939,6 +5607,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 6597482186,
         "requests": 2338474
@@ -4967,6 +5639,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 12581167779,
         "requests": 916854
@@ -4996,6 +5672,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 478693480,
         "requests": 71869
@@ -5025,6 +5705,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 30,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 4479462076,
         "requests": 440780
@@ -5054,6 +5738,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 3645924823,
         "requests": 367962
@@ -5082,6 +5770,10 @@
       "isOpenWeights": true,
       "supportsTools": false,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 48209698,
         "requests": 27086
@@ -5110,6 +5802,10 @@
       "isOpenWeights": true,
       "supportsTools": false,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 922633882,
         "requests": 79971
@@ -5139,6 +5835,10 @@
       "isOpenWeights": false,
       "supportsTools": false,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 88967329,
         "requests": 3205
@@ -5167,6 +5867,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 537642126,
         "requests": 104764
@@ -5195,6 +5899,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 445134751,
         "requests": 86975
@@ -5223,6 +5931,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 887330735,
         "requests": 170432
@@ -5251,6 +5963,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 84465116328,
         "requests": 2793612
@@ -5279,6 +5995,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 613023047,
         "requests": 734914
@@ -5307,6 +6027,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 35804686077,
         "requests": 40027402
@@ -5335,6 +6059,10 @@
       "isOpenWeights": true,
       "supportsTools": false,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 308527090,
         "requests": 534813
@@ -5363,6 +6091,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 26738024074,
         "requests": 17839119
@@ -5392,6 +6124,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 6174764755,
         "requests": 2906112
@@ -5421,6 +6157,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 4473840727,
         "requests": 3101344
@@ -5450,6 +6190,10 @@
       "isOpenWeights": true,
       "supportsTools": false,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 2032362193,
         "requests": 2126339
@@ -5482,6 +6226,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": 40
+      },
       "usage": {
         "tokens": 366847546836,
         "requests": 12565482
@@ -5514,6 +6262,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 37,
+        "codingAgentIndex": 46
+      },
       "usage": {
         "tokens": 5929978491081,
         "requests": 116316796
@@ -5544,6 +6296,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 31,
+        "codingAgentIndex": 36
+      },
       "usage": {
         "tokens": 302821816846,
         "requests": 9707247
@@ -5574,6 +6330,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 31,
+        "codingAgentIndex": 36
+      },
       "usage": {
         "tokens": 300731315,
         "requests": 11949
@@ -5603,6 +6363,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 6,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 11057621867,
         "requests": 961128
@@ -5632,6 +6396,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 6,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 28774495,
         "requests": 8532
@@ -5663,6 +6431,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 1642963802,
         "requests": 63644
@@ -5694,6 +6466,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 584897265,
         "requests": 53099
@@ -5725,6 +6501,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": 37
+      },
       "usage": {
         "tokens": 45634567044,
         "requests": 3537538
@@ -5757,6 +6537,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 43969524700,
         "requests": 1470865
@@ -5789,6 +6573,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 40,
+        "codingAgentIndex": 44
+      },
       "usage": {
         "tokens": 91237067787,
         "requests": 1531581
@@ -5817,6 +6605,10 @@
       "isOpenWeights": true,
       "supportsTools": false,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 906674578,
         "requests": 820641
@@ -5845,6 +6637,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 1954822135,
         "requests": 310487
@@ -5873,6 +6669,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 2884246697,
         "requests": 379257
@@ -5903,6 +6703,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 572548663795,
         "requests": 8380644
@@ -5933,6 +6737,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 102717,
         "requests": 7
@@ -5963,6 +6771,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 2500107144550,
         "requests": 39930919
@@ -5993,6 +6805,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 43,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 3553471578190,
         "requests": 36501541
@@ -6022,6 +6838,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 431011280,
         "requests": 93903
@@ -6051,6 +6871,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 51,
         "requests": 4
@@ -6080,6 +6904,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 3239428357,
         "requests": 1221307
@@ -6109,6 +6937,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 1943260143,
         "requests": 1302398
@@ -6138,6 +6970,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 3839713611,
         "requests": 2016886
@@ -6167,6 +7003,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 57948590,
         "requests": 54297
@@ -6196,6 +7036,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 37,
+        "codingAgentIndex": 47
+      },
       "usage": {
         "tokens": 3205404247421,
         "requests": 84904110
@@ -6225,6 +7069,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 34,
+        "codingAgentIndex": 42
+      },
       "usage": {
         "tokens": 1066879143900,
         "requests": 19144980
@@ -6255,6 +7103,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 5263981361,
         "requests": 2097526
@@ -6285,6 +7137,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 34357888,
         "requests": 33335
@@ -6314,6 +7170,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 24,
+        "codingAgentIndex": 41
+      },
       "usage": {
         "tokens": 51216728627,
         "requests": 1602818
@@ -6344,6 +7204,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 2723881573,
         "requests": 622387
@@ -6374,6 +7238,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 43142328,
         "requests": 8043
@@ -6402,6 +7270,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 381890254804,
         "requests": 132336711
@@ -6430,6 +7302,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 22186797,
         "requests": 31236
@@ -6458,6 +7334,10 @@
       "isOpenWeights": true,
       "supportsTools": false,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 3282363984,
         "requests": 2283047
@@ -6487,6 +7367,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 11037899861,
         "requests": 3466103
@@ -6516,6 +7400,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 1496921,
         "requests": 2282
@@ -6545,6 +7433,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 570072963,
         "requests": 196820
@@ -6574,6 +7466,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 15282037334,
         "requests": 9879050
@@ -6603,6 +7499,10 @@
       "isOpenWeights": false,
       "supportsTools": false,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 22300149,
         "requests": 15817
@@ -6633,6 +7533,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 202032256,
         "requests": 215346
@@ -6662,6 +7566,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 11977312022,
         "requests": 2750695
@@ -6691,6 +7599,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 72870204119,
         "requests": 4498000
@@ -6720,6 +7632,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 35915735813,
         "requests": 1111695
@@ -6750,6 +7666,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 299620999206,
         "requests": 6133039
@@ -6780,6 +7700,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 14089930,
         "requests": 15150
@@ -6810,6 +7734,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 43,
+        "codingAgentIndex": 49
+      },
       "usage": {
         "tokens": 5824153088734,
         "requests": 82802728
@@ -6840,6 +7768,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 43,
+        "codingAgentIndex": 49
+      },
       "usage": {
         "tokens": 156709826,
         "requests": 63935
@@ -6870,6 +7802,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 43,
+        "codingAgentIndex": 49
+      },
       "usage": {
         "tokens": 5257572807,
         "requests": 34741
@@ -6900,6 +7836,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 44,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 2161373882015,
         "requests": 26947396
@@ -6928,6 +7868,10 @@
       "isOpenWeights": false,
       "supportsTools": false,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 36441327,
         "requests": 6450
@@ -6956,6 +7900,10 @@
       "isOpenWeights": false,
       "supportsTools": false,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 11115504,
         "requests": 7019
@@ -6984,6 +7932,10 @@
       "isOpenWeights": false,
       "supportsTools": false,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 309,
         "requests": 3
@@ -7012,6 +7964,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 940395956,
         "requests": 177435
@@ -7041,6 +7997,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 140607946,
         "requests": 31499
@@ -7072,6 +8032,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 185686888325,
         "requests": 7384126
@@ -7100,6 +8064,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 10169503399,
         "requests": 1643900
@@ -7128,6 +8096,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 35027184692,
         "requests": 3580414
@@ -7156,6 +8128,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 306466499610,
         "requests": 4716715
@@ -7184,6 +8160,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 33395715720,
         "requests": 4133021
@@ -7212,6 +8192,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 559559640606,
         "requests": 12864481
@@ -7242,6 +8226,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 13,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 58348082513,
         "requests": 3465707
@@ -7272,6 +8260,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 13,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 3319856225483,
         "requests": 44577497
@@ -7302,6 +8294,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 18211409251,
         "requests": 6199228
@@ -7332,6 +8328,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 66871763807,
         "requests": 24329995
@@ -7362,6 +8362,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 231913,
         "requests": 43
@@ -7392,6 +8396,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 21615722941,
         "requests": 14708960
@@ -7422,6 +8430,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": null
     },
     {
@@ -7449,6 +8461,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 5428013416,
         "requests": 2755444
@@ -7479,6 +8495,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 170516496,
         "requests": 138386
@@ -7509,6 +8529,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 1169496457,
         "requests": 961361
@@ -7539,6 +8563,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 956601624,
         "requests": 372987
@@ -7569,6 +8597,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 117555630269,
         "requests": 60523760
@@ -7599,6 +8631,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 3425199402,
         "requests": 2471658
@@ -7629,6 +8665,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 55,
         "requests": 3
@@ -7659,6 +8699,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": null
     },
     {
@@ -7686,6 +8730,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 4794857683,
         "requests": 1016996
@@ -7716,6 +8764,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 39696646459,
         "requests": 7964943
@@ -7746,6 +8798,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 14557651479,
         "requests": 4648105
@@ -7776,6 +8832,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 13561502235,
         "requests": 1821287
@@ -7805,6 +8865,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 329845790,
         "requests": 15889
@@ -7834,6 +8898,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 76944994,
         "requests": 9518
@@ -7863,6 +8931,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 1120255380,
         "requests": 153607
@@ -7893,6 +8965,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 1330040,
         "requests": 229
@@ -7923,6 +8999,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 14207598762,
         "requests": 2364213
@@ -7953,6 +9033,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": null
     },
     {
@@ -7979,6 +9063,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 441148069,
         "requests": 61515
@@ -8009,6 +9097,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 2849217,
         "requests": 5216
@@ -8039,6 +9131,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": null
     },
     {
@@ -8066,6 +9162,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": null
     },
     {
@@ -8093,6 +9193,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 5926848903,
         "requests": 157055
@@ -8123,6 +9227,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 24427361674,
         "requests": 3074075
@@ -8154,6 +9262,10 @@
       "isOpenWeights": false,
       "supportsTools": false,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 650577044,
         "requests": 127447
@@ -8184,6 +9296,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 103234372338,
         "requests": 16739777
@@ -8214,6 +9330,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 23271594,
         "requests": 4855
@@ -8244,6 +9364,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 22263943581,
         "requests": 9290158
@@ -8274,6 +9398,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 293812,
         "requests": 25
@@ -8304,6 +9432,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 6282323,
         "requests": 9086
@@ -8334,6 +9466,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": null
     },
     {
@@ -8361,6 +9497,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 18689888,
         "requests": 25494
@@ -8391,6 +9531,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 23074768253,
         "requests": 2191324
@@ -8421,6 +9565,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 22036393,
         "requests": 9076
@@ -8451,6 +9599,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": null
     },
     {
@@ -8478,6 +9630,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 11065457,
         "requests": 3931
@@ -8507,6 +9663,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": null
     },
     {
@@ -8534,6 +9694,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 695648597665,
         "requests": 71929946
@@ -8564,6 +9728,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 24314236530,
         "requests": 518357
@@ -8594,6 +9762,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 15912244,
         "requests": 723
@@ -8624,6 +9796,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 3408504987,
         "requests": 807224
@@ -8654,6 +9830,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 143738634930,
         "requests": 3151955
@@ -8684,6 +9864,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 1784187690,
         "requests": 30480
@@ -8714,6 +9898,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 4650,
         "requests": 3
@@ -8744,6 +9932,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 48525320,
         "requests": 8304
@@ -8774,6 +9966,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 78170462585,
         "requests": 5321652
@@ -8804,6 +10000,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 423903319,
         "requests": 20675
@@ -8834,6 +10034,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 4734,
         "requests": 3
@@ -8864,6 +10068,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 107095538,
         "requests": 17166
@@ -8894,6 +10102,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": 53
+      },
       "usage": {
         "tokens": 54098102339,
         "requests": 1198619
@@ -8924,6 +10136,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 3033342351,
         "requests": 37029
@@ -8954,6 +10170,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 532885,
         "requests": 5
@@ -8984,6 +10204,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": 53
+      },
       "usage": {
         "tokens": 56348485,
         "requests": 9233
@@ -9014,6 +10238,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 24,
+        "codingAgentIndex": 26
+      },
       "usage": {
         "tokens": 7317637179230,
         "requests": 823201857
@@ -9044,6 +10272,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 445787496838,
         "requests": 5314640
@@ -9074,6 +10306,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 3157767325,
         "requests": 45048
@@ -9104,6 +10340,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 24,
+        "codingAgentIndex": 26
+      },
       "usage": {
         "tokens": 62421374185,
         "requests": 10925971
@@ -9134,6 +10374,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 68067538772,
         "requests": 3269696
@@ -9164,6 +10408,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 1038945643,
         "requests": 19996
@@ -9194,6 +10442,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 4531,
         "requests": 3
@@ -9224,6 +10476,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 89349872,
         "requests": 21560
@@ -9254,6 +10510,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": 52
+      },
       "usage": {
         "tokens": 791085267821,
         "requests": 21513280
@@ -9284,6 +10544,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 4962221782,
         "requests": 59308
@@ -9314,6 +10578,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 3402664,
         "requests": 201
@@ -9344,6 +10612,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": 52
+      },
       "usage": {
         "tokens": 1096430738,
         "requests": 338648
@@ -9374,6 +10646,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 47,
+        "codingAgentIndex": 49
+      },
       "usage": {
         "tokens": 769893411313,
         "requests": 37213465
@@ -9404,6 +10680,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 5622893458,
         "requests": 92636
@@ -9434,6 +10714,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 174309,
         "requests": 8
@@ -9464,6 +10748,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 47,
+        "codingAgentIndex": 49
+      },
       "usage": {
         "tokens": 2480124948,
         "requests": 2731474
@@ -9494,6 +10782,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": 53
+      },
       "usage": {
         "tokens": 186181565880,
         "requests": 2649897
@@ -9524,6 +10816,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 4883207951,
         "requests": 61328
@@ -9554,6 +10850,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 80525,
         "requests": 27
@@ -9584,6 +10884,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": 53
+      },
       "usage": {
         "tokens": 49355240,
         "requests": 18839
@@ -9612,6 +10916,10 @@
       "isOpenWeights": false,
       "supportsTools": false,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": null
     },
     {
@@ -9639,6 +10947,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 54,
+        "codingAgentIndex": 50
+      },
       "usage": {
         "tokens": 1454141754649,
         "requests": 39708599
@@ -9669,6 +10981,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 15154526108,
         "requests": 149944
@@ -9699,6 +11015,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 22686682,
         "requests": 2083
@@ -9729,6 +11049,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 54,
+        "codingAgentIndex": 50
+      },
       "usage": {
         "tokens": 3148650684,
         "requests": 656335
@@ -9760,6 +11084,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 61,
+        "codingAgentIndex": 55
+      },
       "usage": {
         "tokens": 1170554621983,
         "requests": 17706996
@@ -9791,6 +11119,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 61,
+        "codingAgentIndex": 55
+      },
       "usage": {
         "tokens": 620735724,
         "requests": 121566
@@ -9821,6 +11153,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 122366539,
         "requests": 174077
@@ -9851,6 +11187,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 325641981,
         "requests": 399727
@@ -9881,6 +11221,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 799734228,
         "requests": 89528
@@ -9909,6 +11253,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 273661873888,
         "requests": 87001501
@@ -9937,6 +11285,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 3331505473,
         "requests": 857379
@@ -9965,6 +11317,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 12892599,
         "requests": 3991
@@ -9993,6 +11349,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 151748112492,
         "requests": 129887997
@@ -10021,6 +11381,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 941413225,
         "requests": 372739
@@ -10049,6 +11413,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 7411501876,
         "requests": 3766085
@@ -10078,6 +11446,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": null
     },
     {
@@ -10104,6 +11476,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 29971374752,
         "requests": 814001
@@ -10133,6 +11509,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 416895428756,
         "requests": 5176607
@@ -10163,6 +11543,10 @@
       "isOpenWeights": false,
       "supportsTools": false,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 67613403,
         "requests": 131923
@@ -10194,6 +11578,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 131205206,
         "requests": 97509
@@ -10223,6 +11611,10 @@
       "isOpenWeights": false,
       "supportsTools": false,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 2029388909,
         "requests": 2658305
@@ -10251,6 +11643,10 @@
       "isOpenWeights": false,
       "supportsTools": false,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 53313580,
         "requests": 4992
@@ -10280,6 +11676,10 @@
       "isOpenWeights": false,
       "supportsTools": false,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 604336226,
         "requests": 768093
@@ -10309,6 +11709,10 @@
       "isOpenWeights": false,
       "supportsTools": false,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 408684588,
         "requests": 124529
@@ -10338,6 +11742,10 @@
       "isOpenWeights": false,
       "supportsTools": false,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 74393260,
         "requests": 21417
@@ -10366,6 +11774,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 78081596493,
         "requests": 1146853
@@ -10394,6 +11806,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 107151023671,
         "requests": 1474261
@@ -10423,6 +11839,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 195204804,
         "requests": 228880
@@ -10452,6 +11872,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 119941000,
         "requests": 58289
@@ -10480,6 +11904,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 2794927526,
         "requests": 2619063
@@ -10508,6 +11936,10 @@
       "isOpenWeights": true,
       "supportsTools": false,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 99332195,
         "requests": 65435
@@ -10536,6 +11968,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 891687487,
         "requests": 150286
@@ -10565,6 +12001,10 @@
       "isOpenWeights": true,
       "supportsTools": false,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 1225938640,
         "requests": 476255
@@ -10593,6 +12033,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 4611746086,
         "requests": 1626220
@@ -10621,6 +12065,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 33839216906,
         "requests": 11542941
@@ -10649,6 +12097,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 1443759227,
         "requests": 618672
@@ -10677,6 +12129,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 29691912105,
         "requests": 16920290
@@ -10705,6 +12161,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 10891784,
         "requests": 5269
@@ -10733,6 +12193,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 18645741742,
         "requests": 12522214
@@ -10761,6 +12225,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 11742501798,
         "requests": 607607
@@ -10789,6 +12257,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 4112113134,
         "requests": 481047
@@ -10817,6 +12289,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 551141490,
         "requests": 44009
@@ -10845,6 +12321,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 18153668031,
         "requests": 579413
@@ -10873,6 +12353,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 204130985,
         "requests": 7539
@@ -10901,6 +12385,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 5584584092,
         "requests": 2150720
@@ -10930,6 +12418,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 27661984437,
         "requests": 5206948
@@ -10959,6 +12451,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 8269694663,
         "requests": 6106294
@@ -10988,6 +12484,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 11050693,
         "requests": 4004
@@ -11017,6 +12517,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 4007346543,
         "requests": 1563353
@@ -11047,6 +12551,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 1720350083,
         "requests": 369996
@@ -11077,6 +12585,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 5978642931,
         "requests": 1392778
@@ -11107,6 +12619,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 21357308,
         "requests": 14057
@@ -11137,6 +12653,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 16084178092,
         "requests": 2281177
@@ -11167,6 +12687,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 16877369415,
         "requests": 1960127
@@ -11197,6 +12721,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 62838795910,
         "requests": 19475299
@@ -11227,6 +12755,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 45014181018,
         "requests": 21990234
@@ -11257,6 +12789,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 1683457418,
         "requests": 230088
@@ -11287,6 +12823,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 1188960972,
         "requests": 136725
@@ -11317,6 +12857,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 6995799571,
         "requests": 1122014
@@ -11347,6 +12891,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 11444091,
         "requests": 6838
@@ -11377,6 +12925,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 168101446424,
         "requests": 31942663
@@ -11407,6 +12959,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 6474340956,
         "requests": 1235056
@@ -11437,6 +12993,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 10541382847,
         "requests": 1401754
@@ -11467,6 +13027,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 264873017928,
         "requests": 77565410
@@ -11495,6 +13059,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 2810025333,
         "requests": 214969
@@ -11524,6 +13092,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 28694106741,
         "requests": 4181730
@@ -11553,6 +13125,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 29705956,
         "requests": 6155
@@ -11581,6 +13157,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 13586292721,
         "requests": 599093
@@ -11611,6 +13191,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 304384418146,
         "requests": 35877258
@@ -11641,6 +13225,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 11049828,
         "requests": 3914
@@ -11671,6 +13259,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 1080692263,
         "requests": 56447
@@ -11701,6 +13293,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 421205733570,
         "requests": 19615887
@@ -11731,6 +13327,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 34065302424,
         "requests": 823963
@@ -11761,6 +13361,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 98712094,
         "requests": 59149
@@ -11791,6 +13395,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 1889109871,
         "requests": 60682
@@ -11822,6 +13430,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 18122606103,
         "requests": 4311043
@@ -11852,6 +13464,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 24,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 2162160013210,
         "requests": 144120168
@@ -11882,6 +13498,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 24,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 1201931682,
         "requests": 322803
@@ -11912,6 +13532,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 24,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 54858953845,
         "requests": 991458
@@ -11942,6 +13566,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 39,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 272553847171,
         "requests": 5713892
@@ -11971,6 +13599,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 1129701103,
         "requests": 71681
@@ -11999,6 +13631,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 420054217035,
         "requests": 8557400
@@ -12027,6 +13663,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 15,
+        "codingAgentIndex": 15
+      },
       "usage": {
         "tokens": 14282689172,
         "requests": 1025924
@@ -12057,6 +13697,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 23209677,
         "requests": 42128
@@ -12085,6 +13729,10 @@
       "isOpenWeights": true,
       "supportsTools": false,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 46756711,
         "requests": 27606
@@ -12113,6 +13761,10 @@
       "isOpenWeights": false,
       "supportsTools": false,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 7285171,
         "requests": 1530
@@ -12141,6 +13793,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 20344569,
         "requests": 7983
@@ -12169,6 +13825,10 @@
       "isOpenWeights": true,
       "supportsTools": false,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 230428155,
         "requests": 51368
@@ -12199,6 +13859,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 489238720,
         "requests": 24190
@@ -12228,6 +13892,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 259788435,
         "requests": 7519
@@ -12258,6 +13926,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 461892814,
         "requests": 11534
@@ -12288,6 +13960,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 119044857,
         "requests": 20203
@@ -12316,6 +13992,10 @@
       "isOpenWeights": true,
       "supportsTools": false,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 2073126084,
         "requests": 1102180
@@ -12346,6 +14026,10 @@
       "isOpenWeights": false,
       "supportsTools": false,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 100851065,
         "requests": 28446
@@ -12376,6 +14060,10 @@
       "isOpenWeights": false,
       "supportsTools": false,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 9129339651,
         "requests": 3442063
@@ -12404,6 +14092,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 470123617,
         "requests": 13313
@@ -12432,6 +14124,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 254298048654,
         "requests": 2366186
@@ -12462,6 +14158,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 5175345345,
         "requests": 180708
@@ -12492,6 +14192,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 37,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 26154533017,
         "requests": 530225
@@ -12522,6 +14226,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 38,
+        "codingAgentIndex": 51
+      },
       "usage": {
         "tokens": 286510133277,
         "requests": 1332022
@@ -12550,6 +14258,10 @@
       "isOpenWeights": true,
       "supportsTools": false,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 20730574,
         "requests": 154325
@@ -12578,6 +14290,10 @@
       "isOpenWeights": true,
       "supportsTools": false,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 162171306,
         "requests": 551648
@@ -12606,6 +14322,10 @@
       "isOpenWeights": true,
       "supportsTools": false,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 134682132,
         "requests": 489349
@@ -12635,6 +14355,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 32,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 352338676838,
         "requests": 2915225
@@ -12664,6 +14388,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 22,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 1582159105562,
         "requests": 32860228
@@ -12693,6 +14421,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 21573664581936,
         "requests": 191390815
@@ -12722,6 +14454,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 1983087814,
         "requests": 34430
@@ -12750,6 +14486,10 @@
       "isOpenWeights": true,
       "supportsTools": false,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 1557049023,
         "requests": 501489
@@ -12778,6 +14518,10 @@
       "isOpenWeights": true,
       "supportsTools": false,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 269419771,
         "requests": 116275
@@ -12806,6 +14550,10 @@
       "isOpenWeights": true,
       "supportsTools": false,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 287151937,
         "requests": 106448
@@ -12836,6 +14584,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 6876780739,
         "requests": 237293
@@ -12865,6 +14617,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 19,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 415805830523,
         "requests": 16862471
@@ -12894,6 +14650,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 19,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 202428650,
         "requests": 12668
@@ -12923,6 +14683,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 28,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 552270796783,
         "requests": 16643100
@@ -12952,6 +14716,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 28,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 425068663,
         "requests": 12158
@@ -12982,6 +14750,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 433040,
         "requests": 36
@@ -13010,6 +14782,10 @@
       "isOpenWeights": true,
       "supportsTools": false,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 591754811,
         "requests": 69344
@@ -13038,6 +14814,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 23,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 397115261604,
         "requests": 207617915
@@ -13066,6 +14846,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 943525331,
         "requests": 14190
@@ -13094,6 +14878,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 83639098962,
         "requests": 4942429
@@ -13122,6 +14910,10 @@
       "isOpenWeights": false,
       "supportsTools": false,
       "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 50420649,
         "requests": 13618
@@ -13152,6 +14944,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 18222243406,
         "requests": 3282382
@@ -13182,6 +14978,10 @@
       "isOpenWeights": false,
       "supportsTools": false,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 918400003,
         "requests": 11854
@@ -13212,6 +15012,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 31349874606,
         "requests": 5565908
@@ -13242,6 +15046,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 3091358,
         "requests": 1152
@@ -13272,6 +15080,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 29323261898,
         "requests": 1874795
@@ -13302,6 +15114,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 20706705887,
         "requests": 810930
@@ -13332,6 +15148,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 2368725,
         "requests": 121
@@ -13362,6 +15182,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 34,
+        "codingAgentIndex": 42
+      },
       "usage": {
         "tokens": 180148596074,
         "requests": 5876609
@@ -13392,6 +15216,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 34,
+        "codingAgentIndex": 42
+      },
       "usage": {
         "tokens": 130106535,
         "requests": 32083
@@ -13423,6 +15251,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 1171608332957,
         "requests": 28503382
@@ -13454,6 +15286,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 2032808723,
         "requests": 104113
@@ -13485,6 +15321,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 27,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 669525691907,
         "requests": 13141460
@@ -13516,6 +15356,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 4267737859,
         "requests": 76747
@@ -13544,6 +15388,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 2330735513,
         "requests": 356094
@@ -13572,6 +15420,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 7545489793,
         "requests": 439797
@@ -13602,6 +15454,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 586080647,
         "requests": 161334
@@ -13630,6 +15486,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 33908994933,
         "requests": 2863744
@@ -13658,6 +15518,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 16612863643,
         "requests": 2335028
@@ -13686,6 +15550,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 17120291662,
         "requests": 1453763
@@ -13714,6 +15582,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 10103039271,
         "requests": 908227
@@ -13742,6 +15614,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 247346387,
         "requests": 16700
@@ -13770,6 +15646,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 490563022161,
         "requests": 26503810
@@ -13798,6 +15678,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": 40
+      },
       "usage": {
         "tokens": 2034596507035,
         "requests": 61377892
@@ -13828,6 +15712,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 26,
+        "codingAgentIndex": 37
+      },
       "usage": {
         "tokens": 6504059570337,
         "requests": 274394230
@@ -13858,6 +15746,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 26,
+        "codingAgentIndex": 37
+      },
       "usage": {
         "tokens": 10729111574,
         "requests": 7469972
@@ -13888,6 +15780,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 26,
+        "codingAgentIndex": 37
+      },
       "usage": {
         "tokens": 24614719874,
         "requests": 348148
@@ -13918,6 +15814,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 37994998825,
         "requests": 969185
@@ -13948,6 +15848,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 4701101516,
         "requests": 102534
@@ -13976,6 +15880,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 5592170982,
         "requests": 103673
@@ -14004,6 +15912,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": 40
+      },
       "usage": {
         "tokens": 14250370,
         "requests": 5428
@@ -14032,6 +15944,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": 40
+      },
       "usage": {
         "tokens": 508918169503,
         "requests": 3767181
@@ -14060,6 +15976,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": 40
+      },
       "usage": {
         "tokens": 1649961522,
         "requests": 40013
@@ -14090,6 +16010,10 @@
       "isOpenWeights": true,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": 37,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 963878298550,
         "requests": 16604800
@@ -14120,6 +16044,10 @@
       "isOpenWeights": false,
       "supportsTools": true,
       "supportsReasoning": true,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
       "usage": {
         "tokens": 768894986,
         "requests": 76913
@@ -14135,9 +16063,9 @@
       "id": "TelegramMessenger/TinyASR",
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "author": "TelegramMessenger",
-      "likes": 2530,
+      "likes": 2590,
       "downloads": 0,
-      "trendingScore": 2082,
+      "trendingScore": 2131,
       "pipelineTag": "automatic-speech-recognition",
       "lastModified": null
     },
@@ -14145,9 +16073,9 @@
       "id": "zai-org/GLM-5.4",
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "author": "zai-org",
-      "likes": 1382,
-      "downloads": 19682,
-      "trendingScore": 1046,
+      "likes": 1384,
+      "downloads": 23342,
+      "trendingScore": 974,
       "pipelineTag": "text-generation",
       "lastModified": null
     },
@@ -14155,9 +16083,9 @@
       "id": "FermionResearch/Neutrino-2",
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "author": "FermionResearch",
-      "likes": 1070,
-      "downloads": 17366,
-      "trendingScore": 689,
+      "likes": 1079,
+      "downloads": 19361,
+      "trendingScore": 696,
       "pipelineTag": "text-generation",
       "lastModified": null
     },
@@ -14165,9 +16093,9 @@
       "id": "meta-models/Muse-Glimmer-1.5-30B",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "author": "meta-models",
-      "likes": 2459,
-      "downloads": 99263,
-      "trendingScore": 578,
+      "likes": 2462,
+      "downloads": 106653,
+      "trendingScore": 570,
       "pipelineTag": "image-text-to-text",
       "lastModified": null
     },
@@ -14175,9 +16103,9 @@
       "id": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "author": "Qwen",
-      "likes": 12400,
-      "downloads": 600651,
-      "trendingScore": 566,
+      "likes": 12405,
+      "downloads": 620206,
+      "trendingScore": 564,
       "pipelineTag": "image-text-to-text",
       "lastModified": null
     },
@@ -14185,9 +16113,9 @@
       "id": "openbmb/MiniCPM-o-5_5",
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
       "author": "openbmb",
-      "likes": 570,
-      "downloads": 43,
-      "trendingScore": 497,
+      "likes": 593,
+      "downloads": 702,
+      "trendingScore": 519,
       "pipelineTag": "any-to-any",
       "lastModified": null
     },
@@ -14195,9 +16123,9 @@
       "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "author": "mistralai",
-      "likes": 3211,
-      "downloads": 57587,
-      "trendingScore": 480,
+      "likes": 3214,
+      "downloads": 60383,
+      "trendingScore": 477,
       "pipelineTag": "image-text-to-text",
       "lastModified": null
     },
@@ -14205,9 +16133,9 @@
       "id": "neuphonic/neutts-mini-1",
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "author": "neuphonic",
-      "likes": 847,
-      "downloads": 14764,
-      "trendingScore": 473,
+      "likes": 862,
+      "downloads": 19390,
+      "trendingScore": 474,
       "pipelineTag": "text-to-speech",
       "lastModified": null
     },
@@ -14215,9 +16143,9 @@
       "id": "sand-ai/MAGI-2",
       "url": "https://huggingface.co/sand-ai/MAGI-2",
       "author": "sand-ai",
-      "likes": 566,
-      "downloads": 80,
-      "trendingScore": 467,
+      "likes": 568,
+      "downloads": 1113,
+      "trendingScore": 469,
       "pipelineTag": "text-to-video",
       "lastModified": null
     },
@@ -14225,9 +16153,9 @@
       "id": "tencent/Hy4.1-flash",
       "url": "https://huggingface.co/tencent/Hy4.1-flash",
       "author": "tencent",
-      "likes": 708,
-      "downloads": 9351,
-      "trendingScore": 445,
+      "likes": 710,
+      "downloads": 10681,
+      "trendingScore": 447,
       "pipelineTag": "image-text-to-text",
       "lastModified": null
     },
@@ -14235,9 +16163,9 @@
       "id": "inclusionAI/Ling-3.3-flash",
       "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
       "author": "inclusionAI",
-      "likes": 608,
-      "downloads": 5308,
-      "trendingScore": 431,
+      "likes": 610,
+      "downloads": 6402,
+      "trendingScore": 433,
       "pipelineTag": "image-text-to-text",
       "lastModified": null
     },
@@ -14245,9 +16173,9 @@
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "author": "deepseek-ai",
-      "likes": 5607,
-      "downloads": 256332,
-      "trendingScore": 412,
+      "likes": 5610,
+      "downloads": 268634,
+      "trendingScore": 407,
       "pipelineTag": "image-text-to-text",
       "lastModified": null
     },
@@ -14255,9 +16183,9 @@
       "id": "Lightricks/LTX-2.5",
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "author": "Lightricks",
-      "likes": 18064,
+      "likes": 18076,
       "downloads": 3930808,
-      "trendingScore": 374,
+      "trendingScore": 376,
       "pipelineTag": "image-to-video",
       "lastModified": null
     },
@@ -14265,9 +16193,9 @@
       "id": "unsloth/Qwen4-35B-A3B-GGUF",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
       "author": "unsloth",
-      "likes": 5296,
-      "downloads": 48935010,
-      "trendingScore": 370,
+      "likes": 5305,
+      "downloads": 50615288,
+      "trendingScore": 373,
       "pipelineTag": "image-text-to-text",
       "lastModified": null
     },
@@ -14276,8 +16204,8 @@
       "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
       "author": "nvidia",
       "likes": 654,
-      "downloads": 173946,
-      "trendingScore": 349,
+      "downloads": 206344,
+      "trendingScore": 344,
       "pipelineTag": "text-generation",
       "lastModified": null
     },
@@ -14285,9 +16213,9 @@
       "id": "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
       "url": "https://huggingface.co/ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
       "author": "ISTA-DASLab",
-      "likes": 442,
-      "downloads": 882826,
-      "trendingScore": 277,
+      "likes": 443,
+      "downloads": 1108093,
+      "trendingScore": 278,
       "pipelineTag": "image-text-to-text",
       "lastModified": null
     },
@@ -14296,8 +16224,8 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "author": "nvidia",
       "likes": 1358,
-      "downloads": 25566,
-      "trendingScore": 228,
+      "downloads": 27255,
+      "trendingScore": 227,
       "pipelineTag": "text-generation",
       "lastModified": null
     },
@@ -14305,19 +16233,9 @@
       "id": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
       "url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
       "author": "ISTA-DASLab",
-      "likes": 720,
-      "downloads": 1600651,
-      "trendingScore": 219,
-      "pipelineTag": "image-text-to-text",
-      "lastModified": null
-    },
-    {
-      "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-      "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-      "author": "AtomicChat",
-      "likes": 1411,
-      "downloads": 5233017,
-      "trendingScore": 213.5,
+      "likes": 722,
+      "downloads": 1775737,
+      "trendingScore": 217,
       "pipelineTag": "image-text-to-text",
       "lastModified": null
     },
@@ -14325,9 +16243,19 @@
       "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "author": "AtomicChat",
-      "likes": 5387,
-      "downloads": 21114061,
-      "trendingScore": 213.5,
+      "likes": 5393,
+      "downloads": 21597927,
+      "trendingScore": 214.89999999999998,
+      "pipelineTag": "image-text-to-text",
+      "lastModified": null
+    },
+    {
+      "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "author": "AtomicChat",
+      "likes": 1414,
+      "downloads": 5452011,
+      "trendingScore": 210.7,
       "pipelineTag": "image-text-to-text",
       "lastModified": null
     },
@@ -14335,9 +16263,9 @@
       "id": "black-forest-labs/flux-3-image-klein-comfy",
       "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
       "author": "black-forest-labs",
-      "likes": 6315,
-      "downloads": 1209884,
-      "trendingScore": 197,
+      "likes": 6320,
+      "downloads": 1240185,
+      "trendingScore": 199,
       "pipelineTag": "image-to-image",
       "lastModified": null
     },
@@ -14346,8 +16274,8 @@
       "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
       "author": "unsloth",
       "likes": 1214,
-      "downloads": 4301820,
-      "trendingScore": 193,
+      "downloads": 4523281,
+      "trendingScore": 190,
       "pipelineTag": "image-text-to-text",
       "lastModified": null
     },
@@ -14356,7 +16284,7 @@
       "url": "https://huggingface.co/Sauers/daughter-eim1",
       "author": "Sauers",
       "likes": 375,
-      "downloads": 4128,
+      "downloads": 4631,
       "trendingScore": 188,
       "pipelineTag": "text-generation",
       "lastModified": null
@@ -14365,9 +16293,9 @@
       "id": "LoyalAI/loyal-6gb",
       "url": "https://huggingface.co/LoyalAI/loyal-6gb",
       "author": "LoyalAI",
-      "likes": 1260,
-      "downloads": 589574,
-      "trendingScore": 187,
+      "likes": 1261,
+      "downloads": 611538,
+      "trendingScore": 185,
       "pipelineTag": "text-generation",
       "lastModified": null
     },
@@ -14376,8 +16304,8 @@
       "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B",
       "author": "inclusionAI",
       "likes": 353,
-      "downloads": 7776,
-      "trendingScore": 180,
+      "downloads": 9386,
+      "trendingScore": 177,
       "pipelineTag": "image-text-to-text",
       "lastModified": null
     },
@@ -14385,8 +16313,8 @@
       "id": "oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
       "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
       "author": "oracomputing",
-      "likes": 303,
-      "downloads": 148178,
+      "likes": 304,
+      "downloads": 198772,
       "trendingScore": 165,
       "pipelineTag": "image-text-to-text",
       "lastModified": null
@@ -14395,9 +16323,9 @@
       "id": "meta-llama/Meta-Llama-3-8B-Instruct",
       "url": "https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct",
       "author": "meta-llama",
-      "likes": 8489,
+      "likes": 8497,
       "downloads": 397773,
-      "trendingScore": 161,
+      "trendingScore": 163,
       "pipelineTag": "text-generation",
       "lastModified": null
     },
@@ -14405,9 +16333,9 @@
       "id": "facebook/stem-fission",
       "url": "https://huggingface.co/facebook/stem-fission",
       "author": "facebook",
-      "likes": 216,
+      "likes": 220,
       "downloads": 0,
-      "trendingScore": 157,
+      "trendingScore": 161,
       "pipelineTag": "audio-to-audio",
       "lastModified": null
     },
@@ -14415,20 +16343,20 @@
       "id": "facebook/sam-3d-body-dinov3",
       "url": "https://huggingface.co/facebook/sam-3d-body-dinov3",
       "author": "facebook",
-      "likes": 4297,
+      "likes": 4300,
       "downloads": 28404,
       "trendingScore": 154,
       "pipelineTag": null,
       "lastModified": null
     },
     {
-      "id": "ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
-      "url": "https://huggingface.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
-      "author": "ISTA-DASLab",
-      "likes": 503,
-      "downloads": 3034979,
+      "id": "facebook/sam3",
+      "url": "https://huggingface.co/facebook/sam3",
+      "author": "facebook",
+      "likes": 9856,
+      "downloads": 869528,
       "trendingScore": 154,
-      "pipelineTag": "image-text-to-text",
+      "pipelineTag": "mask-generation",
       "lastModified": null
     }
   ],
@@ -14560,8 +16488,52 @@
       "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
       "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
-      "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-      "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+      "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF"
+    ],
+    "intelligence": [
+      "anthropic/claude-opus-5.6",
+      "anthropic/claude-opus-5.6:batch",
+      "anthropic/claude-fable-5.2",
+      "anthropic/claude-fable-5.2:batch",
+      "openai/gpt-6.3-astra",
+      "openai/gpt-6.3-astra:batch",
+      "anthropic/claude-sonnet-5.6",
+      "anthropic/claude-sonnet-5.6:batch",
+      "google/gemini-4-neon",
+      "google/gemini-4-neon:batch",
+      "anthropic/claude-opus-5.5",
+      "anthropic/claude-opus-5.5:batch",
+      "google/gemini-4-carbon",
+      "google/gemini-4-carbon:batch",
+      "google/gemini-helium",
+      "google/gemini-helium:batch",
+      "openai/gpt-6.2-sol",
+      "openai/gpt-6.2-sol:batch",
+      "anthropic/claude-sonnet-5.5",
+      "anthropic/claude-sonnet-5.5:batch"
+    ],
+    "coding": [
+      "anthropic/claude-opus-5.6",
+      "anthropic/claude-opus-5.6:batch",
+      "google/gemini-4-neon",
+      "google/gemini-4-neon:batch",
+      "anthropic/claude-fable-5.2",
+      "anthropic/claude-fable-5.2:batch",
+      "anthropic/claude-opus-5.5",
+      "anthropic/claude-opus-5.5:batch",
+      "anthropic/claude-sonnet-5.6",
+      "anthropic/claude-sonnet-5.6:batch",
+      "anthropic/claude-sonnet-5.5",
+      "anthropic/claude-sonnet-5.5:batch",
+      "google/gemini-4-carbon",
+      "google/gemini-4-carbon:batch",
+      "openai/gpt-6.3-astra",
+      "openai/gpt-6.3-astra:batch",
+      "openai/gpt-6-astra",
+      "openai/gpt-6-astra:batch",
+      "openai/gpt-6.2-astra",
+      "openai/gpt-6.2-astra:batch"
     ]
   }
 }

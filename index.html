@@ -77,6 +77,7 @@
             <h1 class="logo"><img src="assets/logo.svg" alt="LightCone" height="36" style="vertical-align:middle"> <span class="brand">LightCone</span></h1>
             <nav class="site-nav" aria-label="页内导航">
                 <a href="#rankings">榜单</a>
+                <a href="#compare">对比</a>
                 <a href="#models">模型表</a>
                 <a href="#open-source">开源趋势</a>
             </nav>
@@ -134,7 +135,26 @@
                     <span id="rankingStatus" class="status-badge" hidden></span>
                 </div>
                 <div id="rankingTabs" class="chips" role="tablist" aria-label="榜单切换"></div>
+                <p id="rankingNote" class="section-hint ranking-note"></p>
                 <ol id="rankingList" class="ranking-list"></ol>
+            </section>
+
+            <section id="compare" class="panel">
+                <div class="section-head">
+                    <h2>模型对比与成本估算</h2>
+                    <span id="compareCount" class="section-meta">已选 0 / 4</span>
+                </div>
+                <p class="section-hint">在下方模型表点击「+ 对比」添加最多 4 个模型，对比价格、上下文、能力指数并估算调用成本。</p>
+                <div class="cost-inputs">
+                    <label class="cost-field">输入 tokens（百万）
+                        <input id="costInputTokens" class="select" type="number" min="0" step="0.1" inputmode="decimal" value="1">
+                    </label>
+                    <label class="cost-field">输出 tokens（百万）
+                        <input id="costOutputTokens" class="select" type="number" min="0" step="0.1" inputmode="decimal" value="0.2">
+                    </label>
+                    <span class="section-hint cost-formula">估算成本 = 输入 tokens × 输入价 + 输出 tokens × 输出价（USD）</span>
+                </div>
+                <div id="compareGrid" class="compare-grid"></div>
             </section>
 
             <section id="models" class="panel">
@@ -142,7 +162,7 @@
                     <h2>模型与价格</h2>
                     <span id="modelStatus" class="status-badge" hidden></span>
                 </div>
-                <p class="section-hint">价格单位：USD / 百万 token；混合价 = 0.75 × 输入价 + 0.25 × 输出价。</p>
+                <p class="section-hint">价格单位：USD / 百万 token；混合价 = 0.75 × 输入价 + 0.25 × 输出价。能力指数来自 Artificial Analysis（部分模型有）。</p>
                 <div class="model-controls">
                     <input id="modelSearch" class="search-input" type="search" placeholder="搜索模型名称、ID 或提供商…" aria-label="搜索模型">
                     <div class="filters">
@@ -154,7 +174,9 @@
                             <option value="video">视频输入</option>
                         </select>
                         <select id="sortSelect" class="select" aria-label="排序方式">
-                            <option value="usage">按用量排序</option>
+                            <option value="usage">按用量热度排序</option>
+                            <option value="intelligence">按 AI 能力指数排序</option>
+                            <option value="coding">按编程能力指数排序</option>
                             <option value="outputPrice">按输出价从低到高</option>
                             <option value="inputPrice">按输入价从低到高</option>
                             <option value="context">按上下文从大到小</option>
@@ -165,6 +187,7 @@
                         <label class="checkbox"><input id="freeOnly" type="checkbox"> 免费</label>
                         <label class="checkbox"><input id="toolsOnly" type="checkbox"> 工具调用</label>
                         <label class="checkbox"><input id="reasoningOnly" type="checkbox"> 推理</label>
+                        <label class="checkbox"><input id="favOnly" type="checkbox"> 仅看收藏</label>
                     </div>
                 </div>
                 <div class="result-bar"><span id="resultCount">—</span></div>
@@ -177,6 +200,7 @@
                                 <th>输入价 / 1M</th>
                                 <th>输出价 / 1M</th>
                                 <th>上下文</th>
+                                <th>能力 AI / 编程</th>
                                 <th>模态 / 标签</th>
                             </tr>
                         </thead>

@@ -20,10 +20,12 @@
 - longContext: 上下文长度降序
 - newest: 发布时间降序
 - openSourceTrending: Hugging Face trendingScore 降序
+- intelligence: Artificial Analysis Intelligence Index 降序（仅覆盖部分模型）
+- coding: Artificial Analysis Coding Agent Index 降序（仅覆盖部分模型）
 
 ## 字段与更新
 
-- models[]: id, name, provider, url, created, contextLength, maxOutput, inputModalities, outputModalities, pricing{inputPerM, outputPerM, cacheReadPerM, blendedPerM}, isOpenWeights, supportsTools, supportsReasoning, usage{tokens, requests}|null
+- models[]: id, name, provider, url, created, contextLength, maxOutput, inputModalities, outputModalities, pricing{inputPerM, outputPerM, cacheReadPerM, blendedPerM}, isOpenWeights, supportsTools, supportsReasoning, benchmarks{intelligenceIndex, codingAgentIndex}|null, usage{tokens, requests}|null
 - sources[]: id, name, url, fetchedAt, status（ok 或 stale）
 - updatedAt / usageWindow / openSourceTrending / rankings
 - 每日通过 GitHub Actions 自动抓取、校验并更新；sources[].fetchedAt 与 status 表示各来源数据的新旧与陈旧回退状态。

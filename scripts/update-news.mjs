@@ -7,8 +7,10 @@ import {
   parseFeed,
   normalizeNewsItems,
   selectCandidates,
-  buildSummaryPrompt,
-  parseOpencodeOutput,
+  buildTranslationPrompt,
+  buildChineseSummaryPrompt,
+  parseTranslationOutput,
+  parseSummaryOutput,
   buildFallbackItems,
   buildNewsDataset,
   validateNewsDataset,
@@ -157,14 +159,19 @@ async function main() {
   let mode = 'fallback';
   if (process.env.NEWS_SKIP_OPENCODE !== '1') {
     try {
-      const prompt = buildSummaryPrompt(candidates);
-      const stdout = runOpencode(prompt);
-      const parsed = parseOpencodeOutput(stdout, candidates);
-      if (!parsed) throw new Error('opencode output did not contain valid summary JSON');
-      items = parsed;
+      const translationPrompt = buildTranslationPrompt(candidates);
+      const translationStdout = runOpencode(translationPrompt);
+      const translated = parseTranslationOutput(translationStdout, candidates);
+      if (!translated) throw new Error('opencode output did not contain valid translation JSON');
+
+      const summaryPrompt = buildChineseSummaryPrompt(translated);
+      const summaryStdout = runOpencode(summaryPrompt);
+      const summarized = parseSummaryOutput(summaryStdout, translated);
+      if (!summarized) throw new Error('opencode output did not contain valid summary JSON');
+      items = summarized;
       mode = 'opencode';
     } catch (err) {
-      console.warn(`[warn] opencode summary failed, falling back to raw feed items: ${err.message}`);
+      console.warn(`[warn] opencode translation/summary failed, falling back to raw feed items: ${err.message}`);
     }
   } else {
     console.log('NEWS_SKIP_OPENCODE=1, using raw feed fallback');

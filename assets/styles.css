@@ -1167,3 +1167,12 @@ html[data-theme="dark"] .news-dot { background: #333333; }
 html[data-theme="dark"] .news-side-item button { background: #101010; }
 html[data-theme="dark"] .news-aside { background: #0d0d0d; }
 html[data-theme="dark"] .error-panel { background: #0d0d0d; }
+
+
+.site-nav a::before { content: "[ ] "; color: var(--muted); }
+.site-nav a.active::before { content: "[x] "; color: var(--primary); }
+.site-nav a:hover::before { color: var(--text); }
+.site-nav a.active:hover::before { color: var(--primary); }
+@media (max-width: 768px) {
+  .site-nav a::before { margin-right: 0; }
+}

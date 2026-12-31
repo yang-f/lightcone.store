@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-31",
-  "updatedAt": "2026-12-31T12:07:31.948Z",
+  "updatedAt": "2026-12-31T12:31:34.659Z",
   "mode": "opencode",
   "sources": [
     {
       "id": "openai",
       "name": "OpenAI News",
       "url": "https://openai.com/news/rss.xml",
-      "fetchedAt": "2026-12-31T12:07:31.948Z",
+      "fetchedAt": "2026-12-31T12:31:34.659Z",
       "status": "ok",
       "itemCount": 1492
     },
@@ -16,7 +16,7 @@
       "id": "deepmind",
       "name": "Google DeepMind Blog",
       "url": "https://deepmind.google/blog/rss.xml",
-      "fetchedAt": "2026-12-31T12:07:31.948Z",
+      "fetchedAt": "2026-12-31T12:31:34.659Z",
       "status": "ok",
       "itemCount": 100
     },
@@ -24,7 +24,7 @@
       "id": "huggingface",
       "name": "Hugging Face Blog",
       "url": "https://huggingface.co/blog/feed.xml",
-      "fetchedAt": "2026-12-31T12:07:31.948Z",
+      "fetchedAt": "2026-12-31T12:31:34.659Z",
       "status": "ok",
       "itemCount": 100
     },
@@ -32,7 +32,7 @@
       "id": "theverge",
       "name": "The Verge AI",
       "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "fetchedAt": "2026-12-31T12:07:31.948Z",
+      "fetchedAt": "2026-12-31T12:31:34.659Z",
       "status": "ok",
       "itemCount": 10
     },
@@ -40,7 +40,7 @@
       "id": "techcrunch",
       "name": "TechCrunch AI",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "fetchedAt": "2026-12-31T12:07:31.948Z",
+      "fetchedAt": "2026-12-31T12:31:34.659Z",
       "status": "ok",
       "itemCount": 20
     },
@@ -48,7 +48,7 @@
       "id": "mittr",
       "name": "MIT Technology Review AI",
       "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed/",
-      "fetchedAt": "2026-12-31T12:07:31.948Z",
+      "fetchedAt": "2026-12-31T12:31:34.659Z",
       "status": "ok",
       "itemCount": 10
     },
@@ -56,81 +56,81 @@
       "id": "googlenews",
       "name": "Google News AI",
       "url": "https://news.google.com/rss/search?q=artificial+intelligence+OR+%22AI%22+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "fetchedAt": "2026-12-31T12:07:31.948Z",
+      "fetchedAt": "2026-12-31T12:31:34.659Z",
       "status": "ok",
       "itemCount": 100
     }
   ],
   "items": [
     {
-      "id": 1,
-      "title": "2026’s biggest power play",
-      "titleZh": "Meta路易斯安那AI数据中心引发电力扩张争议",
-      "summaryZh": "Meta在路易斯安那州农村的新AI数据中心，预计年耗电量可达新奥尔良市的三倍。当地公用事业公司Entergy原计划为这一270亿美元项目新建三座燃气电厂，相关计划如今面临更多变数。",
-      "category": "行业",
-      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-31T12:00:00.000Z"
-    },
-    {
-      "id": 2,
-      "title": "How Artificial Intelligence Changes the Work of Software Engineers - infoq.com",
-      "titleZh": "AI如何改变软件工程师的工作方式",
-      "summaryZh": "InfoQ发文探讨人工智能如何改变软件工程师的工作。文章聚焦AI对软件开发流程与工程师日常工作的影响，属于对行业趋势的观察。随着AI工具进入编程场景，工程师的角色与协作方式正受到越来越多关注。",
-      "category": "行业",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ORlRGZHBFRVBSRmtVOWRGdTZQdTllMVgwckhteUNkcTVVQldEVERrVDBkcXZaY2Vja2dtem9JUVRtUVlRbkZhOWJOWkJ4QzNqNXVTNUUxSHBONzlSZm4wZW9JSnlOZWxLc044RUJn?oc=5",
-      "source": "infoq.com",
-      "publishedAt": "2026-12-31T11:53:15.000Z"
-    },
-    {
-      "id": 4,
+      "id": 5,
       "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "titleZh": "谷歌Gemini代码遭窃 FBI介入调查",
-      "summaryZh": "据报道，美国联邦调查局正在调查针对谷歌的网络攻击，黑客借此窃取了两款近期发布的Gemini AI模型的代码。知情人士称，谷歌正与FBI合作处理这一事件。该事件也凸显AI模型代码安全风险。",
+      "titleZh": "FBI调查谷歌Gemini AI代码泄露事件",
       "category": "行业",
       "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
       "source": "The Verge AI",
-      "publishedAt": "2026-12-30T14:28:47.000Z"
+      "publishedAt": "2026-12-30T14:28:47.000Z",
+      "summaryZh": "据报道，FBI正在调查针对谷歌的网络攻击，黑客得以从两个近期发布的Gemini AI模型中窃取代码。《金融时报》援引一名知情人士的话称，谷歌正与该机构合作处理此事，被盗代码正是来自上述两个近期发布的模型。"
     },
     {
-      "id": 5,
-      "title": "China: Artificial intelligence should not be monopolised by a handful of countries - TodayPress.tv",
-      "titleZh": "中国：人工智能不应被少数国家垄断",
-      "summaryZh": "中方表示，人工智能不应由少数几个国家垄断。这一表态强调AI发展应具有更广泛的包容性，反映各方在全球AI治理上的不同主张。围绕技术共享与治理规则的讨论仍在推进，相关议题持续受到关注。",
-      "category": "政策",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUlp1bUVNYjBNWjBLWFBrWGhkZnBFNDlERi1tY3labEVUTzE5VGJkM1FzM0t1ZGRhUlktUmhpbXBiZDMyamd3NTlDY0RmYTBsOV9uUGk5Z0FjVU9fUjRsdEV3bzdXNUNfMnZ6bFdDSlAyeEE1bkdyaUdCeXZ6RVliNUx3Wmk3VkY5YkVPTFJPVEthbldydHFaaHJGbUZzX0FZak1rNlVEMkVPNnMyUlBCaXVn?oc=5",
-      "source": "TodayPress.tv",
-      "publishedAt": "2026-12-31T11:51:00.000Z"
+      "id": 8,
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "titleZh": "英伟达资助大批AI公司，如今或撒手不管",
+      "category": "行业",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-30T13:00:00.000Z",
+      "summaryZh": "新云公司购买英伟达芯片，并将算力出租给开发和运行AI模型的企业。该行业在英伟达大力支持下建立，英伟达已投资CoreWeave、Crusoe、Lambda等新云公司。但这些公司如今面临动荡的2027年，英伟达或撒手不管。"
+    },
+    {
+      "id": 2,
+      "title": "2026’s biggest power play",
+      "titleZh": "2026年最大的电力博弈",
+      "category": "行业",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "summaryZh": "今年年初，Meta位于路易斯安那州乡村的新AI数据中心预计每年耗电量将达新奥尔良市的三倍。当地公用事业公司Entergy原计划新建三座天然气发电厂，以满足这个270亿美元项目的能源需求。这被视为2026年最大的电力博弈。"
     },
     {
       "id": 6,
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "titleZh": "Meta对外描绘AI愿景 内部却另有判断",
-      "summaryZh": "TechCrunch指出，Meta一直在对外讲述关于AI的乐观叙事，但公司首席AI官在私下描绘的图景却有所不同。报道以这一反差为切入点，引发外界对Meta内部AI判断的关注，也让人审视其对外沟通。",
+      "titleZh": "Meta对外唱多AI，首席AI官私下却另有说法",
       "category": "行业",
       "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
       "source": "TechCrunch AI",
-      "publishedAt": "2026-12-30T00:02:26.000Z"
+      "publishedAt": "2026-12-30T00:02:26.000Z",
+      "summaryZh": "Meta对外唱多AI，但其首席AI官Alexandr Wang私下却另有说法。文中写道，如果你以为现在还有什么事情是私密的，不妨问问Alexandr Wang今天过得怎么样。这一说法与Meta对外的AI表态形成反差。"
+    },
+    {
+      "id": 4,
+      "title": "In 2027, cheaper AI usage but costlier infrastructure will reshape the productivity playbook | Artificial Intelligence - Capmad",
+      "titleZh": "2027年AI使用更便宜、基建更贵，将重塑生产力规则",
+      "category": "行业",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQR0hLSEszY3Y5NGhma1pYMUdMQS02OUNETzhVaTQxSlprWmNoVkR6dWNON2E1QU83cXFTVEw5anlER3NEYm1BSFVVeHNOdG5ieURpZ1hNTG9oUERNWl9rbExzSXRkcW5aMEdaQnlDT0hHYkdVS2NJTThwd2lnMGdoQzFYNHRWaGl0VjBfOWFWYl81c2x2YlY0V1MxRWhvc3VUWW5KalRicGk0azRPWGI0NzVzZmlwX1JhNm81cDdUYmFzWlN3NU5hUnI0aXFBNnk5YWYxY1Z2SzdxZXhVRmpB?oc=5",
+      "source": "Capmad",
+      "publishedAt": "2026-12-31T12:09:06.000Z",
+      "summaryZh": "报道以“2027年AI使用更便宜、基建更贵”为题，指出2027年AI使用成本将下降，但基础设施成本会上升。报道指出，这一降一升的成本变化趋势将重塑生产力规则，相关分析内容来自Capmad的人工智能栏目。"
     },
     {
       "id": 7,
-      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "titleZh": "英伟达支持的AI云厂商面临2027年变数",
-      "summaryZh": "Neoclouds购买英伟达芯片，并将算力租给开发与运行AI模型的公司，其发展获得英伟达大量支持。英伟达已投资CoreWeave、Crusoe、Lambda、Nebius等多家此类企业，但该行业在2027年可能面临动荡。",
+      "title": "How Artificial Intelligence Changes the Work of Software Engineers - infoq.com",
+      "titleZh": "人工智能如何改变软件工程师的工作",
       "category": "行业",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-30T13:00:00.000Z"
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ORlRGZHBFRVBSRmtVOWRGdTZQdTllMVgwckhteUNkcTVVQldEVERrVDBkcXZaY2Vja2dtem9JUVRtUVlRbkZhOWJOWkJ4QzNqNXVTNUUxSHBONzlSZm4wZW9JSnlOZWxLc044RUJn?oc=5",
+      "source": "infoq.com",
+      "publishedAt": "2026-12-31T11:53:15.000Z",
+      "summaryZh": "人工智能如何改变软件工程师的工作，是infoq.com这篇文章所探讨的核心问题。文章聚焦AI对软件工程师工作的影响，并围绕这一变化展开讨论和分析。所给摘要仅提供标题与来源信息，因此并未包含更多具体细节。"
     },
     {
-      "id": 8,
-      "title": "Governing AI in 2027: Five strategic lessons from 2026 - Decode39",
-      "titleZh": "2027年AI治理：来自2026年的五点启示",
-      "summaryZh": "Decode39发文总结2027年AI治理的五个战略启示，这些启示来自2026年的经验。文章从政策与治理角度回顾过去一年的进展，为理解AI监管走向提供参考。随着AI能力提升，治理框架如何适应变化仍是重点。",
-      "category": "政策",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONENnSklNeGI3VFZNMmM0Wk1CWEZxZDF2TXJ0Y1htNllCT1FJdk9HYzloVTI5cDZEQTRXNkxodHF0MFV1ZkJfdHhSZnB0YmplakU4bmFJQW1fNTlEU1BleEg0UnZNSEJJV3FXRXJKMTVTZlNTczVCSmpQc2tXdDRWdDRqU24zTzh3?oc=5",
-      "source": "Decode39",
-      "publishedAt": "2026-12-31T11:09:11.000Z"
+      "id": 3,
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "titleZh": "如何关闭Google Docs中的AI弹窗",
+      "category": "产品",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-30T15:27:00.000Z",
+      "summaryZh": "想关闭Google Docs中那些烦人的“用Gemini写作”弹窗，可以参考以下步骤。文章详细列出了关闭这些AI弹窗所需的具体操作。按照这些步骤操作，用户有望摆脱这些弹窗的打扰，让文档编辑过程变得更加顺畅。"
     }
   ]
 }

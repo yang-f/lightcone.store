@@ -89,6 +89,7 @@ function init() {
   applyTheme(state.theme);
   applyUrlState();
   attachEvents();
+  initNavTabs();
   initRevealObserver();
   loadData();
 }
@@ -118,6 +119,24 @@ function applyTheme(theme) {
   if (themeMeta) themeMeta.setAttribute('content', isDark ? '#0a0a0a' : '#ffffff');
   const schemeMeta = document.querySelector('meta[name="color-scheme"]');
   if (schemeMeta) schemeMeta.setAttribute('content', isDark ? 'dark' : 'light');
+}
+
+function initNavTabs() {
+  const links = [...document.querySelectorAll('.site-nav a[href^="#"]')];
+  if (links.length === 0) return;
+  const activate = (hash) => {
+    for (const link of links) {
+      const active = link.getAttribute('href') === hash;
+      link.classList.toggle('active', active);
+      if (active) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    }
+  };
+  for (const link of links) {
+    link.addEventListener('click', () => activate(link.getAttribute('href')));
+  }
+  if (window.location.hash) activate(window.location.hash);
+  window.addEventListener('hashchange', () => activate(window.location.hash));
 }
 
 function applyUrlState() {

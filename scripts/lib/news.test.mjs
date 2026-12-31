@@ -6,9 +6,11 @@ import {
   parseFeed,
   normalizeNewsItems,
   selectCandidates,
-  buildSummaryPrompt,
+  buildTranslationPrompt,
+  buildChineseSummaryPrompt,
   extractOpencodeText,
-  parseOpencodeOutput,
+  parseTranslationOutput,
+  parseSummaryOutput,
   buildFallbackItems,
   buildNewsDataset,
   validateNewsDataset,
@@ -87,38 +89,57 @@ test('selectCandidates limits per source and total', () => {
   assert.equal(selected.filter((x) => x.source === 'C').length, 1);
 });
 
-test('buildSummaryPrompt includes candidates and JSON instruction', () => {
-  const prompt = buildSummaryPrompt([
+test('two-step prompts require translation first then a 100-120 character Chinese summary', () => {
+  const candidates = [
     { title: 'Model launch', source: 'OpenAI', summary: 'Summary' },
+  ];
+  const translatePrompt = buildTranslationPrompt(candidates);
+  assert.match(translatePrompt, /translate/i);
+  assert.match(translatePrompt, /"id": 1/);
+  assert.match(translatePrompt, /Model launch/);
+  assert.match(translatePrompt, /Return ONLY a valid JSON array/);
+
+  const summaryPrompt = buildChineseSummaryPrompt([
+    { id: 1, titleZh: '模型发布', translationZh: '某公司发布了新的开源模型，支持多模态。' },
   ]);
-  assert.match(prompt, /Simplified Chinese/);
-  assert.match(prompt, /"id": 1/);
-  assert.match(prompt, /Model launch/);
-  assert.match(prompt, /Return ONLY a valid JSON array/);
+  assert.match(summaryPrompt, /100-120 Chinese characters/);
+  assert.match(summaryPrompt, /ALREADY been translated/);
+  assert.match(summaryPrompt, /模型发布/);
 });
 
-test('parseOpencodeOutput extracts Chinese summaries from NDJSON text events', () => {
+test('parse translation and summary outputs from NDJSON text events', () => {
   const candidates = [
     { title: 'A', url: 'https://a.com', source: 'S', publishedAt: '2026-12-30T10:00:00Z', summary: 'sa' },
     { title: 'B', url: 'https://b.com', source: 'S', publishedAt: '2026-12-30T09:00:00Z', summary: 'sb' },
   ];
-  const stdout = [
+  const translationStdout = [
     JSON.stringify({ type: 'step_start' }),
     JSON.stringify({
       type: 'text',
       part: {
-        text: '```json\n[{"id":2,"titleZh":"中文标题B","summaryZh":"中文摘要B","category":"模型"},{"id":99,"titleZh":"无效","summaryZh":"无效","category":"其他"}]\n```',
+        text: '```json\n[{"id":2,"titleZh":"中文标题B","translationZh":"中文翻译B","category":"模型"},{"id":99,"titleZh":"无效","translationZh":"无效","category":"其他"}]\n```',
       },
     }),
   ].join('\n');
-  assert.match(extractOpencodeText(stdout), /中文标题B/);
-  const parsed = parseOpencodeOutput(stdout, candidates);
-  assert.equal(parsed.length, 1);
-  assert.equal(parsed[0].titleZh, '中文标题B');
-  assert.equal(parsed[0].title, 'B');
-  assert.equal(parsed[0].url, 'https://b.com');
-  assert.equal(parsed[0].category, '模型');
-  assert.equal(parseOpencodeOutput('not json', candidates), null);
+  assert.match(extractOpencodeText(translationStdout), /中文标题B/);
+  const translated = parseTranslationOutput(translationStdout, candidates);
+  assert.equal(translated.length, 1);
+  assert.equal(translated[0].titleZh, '中文标题B');
+  assert.equal(translated[0].translationZh, '中文翻译B');
+  assert.equal(translated[0].url, 'https://b.com');
+  assert.equal(translated[0].category, '模型');
+  assert.equal(parseTranslationOutput('not json', candidates), null);
+
+  const summaryStdout = JSON.stringify({
+    type: 'text',
+    part: { text: '[{"id":2,"summaryZh":"中文摘要B"}]' },
+  });
+  const summarized = parseSummaryOutput(summaryStdout, translated);
+  assert.equal(summarized.length, 1);
+  assert.equal(summarized[0].summaryZh, '中文摘要B');
+  assert.equal(summarized[0].translationZh, undefined);
+  assert.equal(summarized[0].titleZh, '中文标题B');
+  assert.equal(parseSummaryOutput('bad', translated), null);
 });
 
 test('buildFallbackItems and dataset validation', () => {

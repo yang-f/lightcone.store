@@ -61,6 +61,7 @@ function resolveInitialTheme() {
   return prefersDark ? 'dark' : 'light';
 }
 
+
 const els = {
   themeToggle: document.getElementById('themeToggle'),
   updatedAt: document.getElementById('updatedAt'),
@@ -276,6 +277,7 @@ function attachEvents() {
     renderCompare();
   });
   els.retryBtn.addEventListener('click', () => loadData());
+
 }
 
 function parseTokenInput(value) {

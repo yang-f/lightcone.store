@@ -1,0 +1,43 @@
+name: Update AI news
+
+on:
+  schedule:
+    - cron: '0 23 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-news
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Install OpenCode CLI
+        run: |
+          curl -fsSL https://opencode.ai/install | bash
+          echo "$HOME/.opencode/bin" >> "$GITHUB_PATH"
+      - run: node --test scripts/
+      - name: Fetch and summarize AI news
+        run: node scripts/update-news.mjs
+        env:
+          OPENCODE_MODEL: opencode/deepseek-v4.1-flash-free
+      - name: Commit news updates
+        run: |
+          if [ -n "$(git status --porcelain -- assets/news.json assets/news assets/news-index.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -- assets/news.json assets/news assets/news-index.json
+            git commit -m "chore(news): refresh AI news"
+            git push
+          else
+            echo "No news changes"
+          fi

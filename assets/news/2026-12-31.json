@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-31",
+  "updatedAt": "2026-12-31T11:37:39.617Z",
+  "mode": "opencode",
+  "sources": [
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/rss.xml",
+      "fetchedAt": "2026-12-31T11:37:39.617Z",
+      "status": "ok",
+      "itemCount": 1492
+    },
+    {
+      "id": "deepmind",
+      "name": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "fetchedAt": "2026-12-31T11:37:39.617Z",
+      "status": "ok",
+      "itemCount": 100
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "fetchedAt": "2026-12-31T11:37:39.617Z",
+      "status": "ok",
+      "itemCount": 100
+    },
+    {
+      "id": "theverge",
+      "name": "The Verge AI",
+      "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "fetchedAt": "2026-12-31T11:37:39.617Z",
+      "status": "ok",
+      "itemCount": 10
+    },
+    {
+      "id": "techcrunch",
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "fetchedAt": "2026-12-31T11:37:39.617Z",
+      "status": "ok",
+      "itemCount": 20
+    },
+    {
+      "id": "mittr",
+      "name": "MIT Technology Review AI",
+      "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed/",
+      "fetchedAt": "2026-12-31T11:37:39.617Z",
+      "status": "ok",
+      "itemCount": 10
+    },
+    {
+      "id": "googlenews",
+      "name": "Google News AI",
+      "url": "https://news.google.com/rss/search?q=artificial+intelligence+OR+%22AI%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "fetchedAt": "2026-12-31T11:37:39.617Z",
+      "status": "ok",
+      "itemCount": 100
+    }
+  ],
+  "items": [
+    {
+      "id": 1,
+      "title": "Beijing sounds second alarm over AI cyberattacks targeting corporate bank links - South China Morning Post",
+      "titleZh": "北京再度警告针对企业银行链接的AI网络攻击",
+      "summaryZh": "北京第二次就针对企业银行链接的AI网络攻击发出警告。",
+      "category": "政策",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdmx6UUdSRUwtaERTRXRRdUg4MzJpSGRfd1VpREI5dWFxbGdacTdUcTJvcGQ1b3FhQ19iNmU2cklkaEVaQ3JncWIxaWNTY1FFbS16OENUN1kzSE9mdGdnRFdOV1UxUERxTGVFQmpoYjVwQThZYzk4TWYxRzQ4UWRmekZ6cmktaDZ5bUpJY2I0cFVNaFZtczU5WERtaFIyU3ItV21ZV3pjeVFrTWpQdWROX0pzd1lZbHl0bzFJYXFNOWZCSTNoUjUxMnZCRnd2Nzl3UWJRcWxBZ3XSAdgBQVVfeXFMT1NpeExKTXNvSk50YUFmOUtMQ3ZEejJ4b2tUMUxfblhJVFJnMU1EZWZuRExsSUJzTm9PZjdEMkQ1aGF2NWRXT05UWG9tbFdyRnpZRkktWU5XUzJnc2EyV2pjNWh5b1NsUXNRMFJVU1FSTjJZekdLbzNEVnBHbjZaU3ZkYWZXMVZyOGtCZk00OEN0OVl0aUxRbk1uSzMyX2F4NzdHYkxCbUZINVBkb2hyLTc0SjZIV2VmSllzVWdDRU0tUEVYZUl2ZXJRcTZsUnpWMV9LUnBrUmJj?oc=5",
+      "source": "South China Morning Post",
+      "publishedAt": "2026-12-31T11:30:09.000Z"
+    },
+    {
+      "id": 3,
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "titleZh": "FBI调查谷歌Gemini AI代码泄露事件",
+      "summaryZh": "据报道，FBI正调查针对谷歌的网络攻击，黑客借此窃取两款新发布Gemini AI模型的代码，谷歌正配合处理。",
+      "category": "行业",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-30T14:28:47.000Z"
+    },
+    {
+      "id": 4,
+      "title": "Governing AI in 2027: Five strategic lessons from 2026 - Decode39",
+      "titleZh": "2027年AI治理：2026年的五点经验",
+      "summaryZh": "文章从2026年经验出发，提出2027年AI治理的五项战略教训。",
+      "category": "政策",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONENnSklNeGI3VFZNMmM0Wk1CWEZxZDF2TXJ0Y1htNllCT1FJdk9HYzloVTI5cDZEQTRXNkxodHF0MFV1ZkJfdHhSZnB0YmplakU4bmFJQW1fNTlEU1BleEg0UnZNSEJJV3FXRXJKMTVTZlNTczVCSmpQc2tXdDRWdDRqU24zTzh3?oc=5",
+      "source": "Decode39",
+      "publishedAt": "2026-12-31T11:09:11.000Z"
+    },
+    {
+      "id": 5,
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "titleZh": "Meta首席AI官私下描绘不同AI图景",
+      "summaryZh": "报道称，Meta一直对外讲述乐观的AI故事，但其首席AI官在私下描绘了另一番图景。",
+      "category": "行业",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-30T00:02:26.000Z"
+    },
+    {
+      "id": 6,
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "titleZh": "英伟达投资的新云厂商恐面临动荡",
+      "summaryZh": "英伟达曾大力投资新云厂商，这些公司购买其芯片出租算力，如今预计2027年将面临动荡。",
+      "category": "行业",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-30T13:00:00.000Z"
+    },
+    {
+      "id": 7,
+      "title": "After Google breach, Anthropic thwarts hacking attempts as AI security fears grow - Ynetnews",
+      "titleZh": "谷歌泄露后Anthropic阻止黑客攻击",
+      "summaryZh": "在谷歌遭入侵后，Anthropic成功阻止黑客攻击尝试，外界对AI安全的担忧持续升温。",
+      "category": "行业",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wY2xzanBoLU5OQm8xSENCMUVJOGlOWUJFRnJQSXp4WFQ5TjZBWXRxNkhybllPdlgyWTB3M2FqRmdQWU84TmoxdmRDRnRSckNjdWV4MUhhOUFLREZZZEhYRXpMWTFITnNRbEhKUQ?oc=5",
+      "source": "Ynetnews",
+      "publishedAt": "2026-12-31T11:05:28.000Z"
+    }
+  ]
+}

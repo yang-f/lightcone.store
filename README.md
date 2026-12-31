@@ -8,6 +8,8 @@
 
 支持模型收藏（localStorage）、最多 4 个模型并排对比与按 token 量估算成本、Artificial Analysis 能力/编程榜，以及将搜索、筛选、排序和对比状态同步到 URL 方便分享。
 
+独立「AI 新闻」标签页（`news.html`）：GitHub Actions 抓取多个公开 RSS 源，调用免费 OpenCode 模型生成中文标题与摘要，并以轮播 + 要闻列表展示，支持按日期查看历史归档 `assets/news/YYYY-MM-DD.json`（OpenCode 调用失败时自动回退原始 RSS 内容）。
+
 - 线上地址：https://lightcone.store/
 - 机器可读数据：https://lightcone.store/assets/models.json
 - 面向 AI 工具的说明：https://lightcone.store/llms.txt
@@ -17,24 +19,33 @@
 ```
 .
 ├── index.html                     # 模型索引主页（榜单、对比、模型表、开源趋势）
+├── news.html                      # AI 新闻标签页（轮播 + 归档）
 ├── robots.txt                     # 爬虫规则与 sitemap 地址
 ├── sitemap.xml                    # 由更新脚本自动维护 lastmod
 ├── assets/
 │   ├── app.js                     # 原生 JS：主题、加载、筛选、排序、对比、榜单渲染
+│   ├── news.js                    # AI 新闻轮播与历史归档
 │   ├── styles.css                 # 样式（深浅色主题、响应式卡片表格）
 │   ├── models.json                # 由脚本生成的数据文件
+│   ├── news.json                  # 当天 AI 新闻（含中文摘要）
+│   ├── news-index.json            # 新闻归档日期索引
+│   ├── news/YYYY-MM-DD.json       # 每日新闻归档
 │   ├── logo.svg / logo-full.svg   # 图标与横向 logo
 │   ├── favicon.svg / favicon.ico  # 站点图标
 │   ├── apple-touch-icon.png       # 180px 触屏图标
 │   ├── og-image.png               # 1200×630 社交分享图
 ├── scripts/
 │   ├── update-models.mjs          # 抓取三个公开数据源并写入 assets/models.json
+│   ├── update-news.mjs            # 抓取 RSS、调用 OpenCode 生成中文新闻摘要并归档
 │   └── lib/
 │       ├── models.mjs             # 归一化、价格换算、用量聚合
 │       ├── rankings.mjs           # 榜单计算
 │       ├── dataset.mjs            # 数据集组装、陈旧回退与校验
+│       ├── news.mjs               # RSS/Atom 解析、去重、OpenCode 输出解析
 │       └── *.test.mjs             # node:test 单元测试
-├── .github/workflows/update-models.yml  # 每日定时更新并自动提交
+├── .github/workflows/
+│   ├── update-models.yml          # 每日定时更新模型数据并自动提交
+│   └── update-news.yml            # 每日定时更新 AI 新闻并自动提交
 ├── llms.txt
 └── README.md
 ```
@@ -86,6 +97,18 @@ node --test scripts/
 ```
 
 测试使用本地 fixture，不访问网络。
+
+## AI 新闻
+
+```bash
+node scripts/update-news.mjs
+```
+
+- 抓取 OpenAI、DeepMind、Hugging Face、The Verge、TechCrunch、MIT Technology Review、Google News 的公开 RSS
+- 默认调用免费 OpenCode 模型 `opencode/deepseek-v4.1-flash-free` 生成中文标题、摘要和分类（可用 `OPENCODE_MODEL` 覆盖）
+- 设置 `NEWS_SKIP_OPENCODE=1` 可跳过模型，使用原始 RSS 内容兜底
+- 输出 `assets/news.json`、`assets/news/YYYY-MM-DD.json` 与 `assets/news-index.json`
+- `news.html` 页面以轮播展示当日新闻详情（中文标题、摘要、原标题、来源时间、原文链接），并支持按日期切换历史归档
 
 ## 自动更新与部署
 

@@ -1183,3 +1183,15 @@ html[data-theme="dark"] .error-panel { background: #0d0d0d; }
 @media (max-width: 768px) {
   .compare-card, .compare-card.best { border-left: none; border-right: none; }
 }
+
+@media (max-width: 768px) {
+  .models-table tr,
+  .models-table tbody tr { border-radius: 0; }
+}
+
+@media (max-width: 768px) {
+  .table-wrap { border: none; background: transparent; }
+  html[data-theme="dark"] .table-wrap { background: transparent; }
+  .models-table tr,
+  .models-table tbody tr { border-left: none; border-right: none; border-radius: 0; }
+}

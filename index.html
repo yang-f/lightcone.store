@@ -12,18 +12,34 @@
     <!-- End Google tag (gtag.js) -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="LightCone 开发者 AI 模型索引：自动更新 OpenRouter 模型价格、上下文长度、能力标签、用量与低价榜单，以及 Hugging Face 开源趋势。">
-    <meta name="keywords" content="AI模型价格,大模型定价,API定价,模型榜单,OpenRouter,开发者AI索引,上下文长度,开源模型">
+    <meta name="description" content="LightCone 开发者 AI 模型索引：自动更新 OpenRouter 模型价格、上下文长度、能力榜、编程榜、用量热度与开源趋势，支持模型对比、成本估算、收藏和分享。">
+    <meta name="keywords" content="AI模型价格,大模型定价,API定价,模型对比,AI成本计算,模型榜单,能力榜,编程榜,Artificial Analysis,OpenRouter,开发者AI索引,上下文长度,开源模型">
     <meta name="author" content="LightCone">
-    <meta name="robots" content="index, follow">
-    <meta property="og:title" content="LightCone AI 模型索引 - 模型价格、上下文与榜单">
-    <meta property="og:description" content="自动更新的开发者 AI 模型索引：模型价格、上下文长度、能力标签、用量与低价榜单。">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="color-scheme" content="dark light">
+    <meta name="theme-color" content="#07080b" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f3f6fb" media="(prefers-color-scheme: light)">
+    <meta property="og:title" content="LightCone AI 模型索引 - 模型价格、能力榜与成本对比">
+    <meta property="og:description" content="自动更新的开发者 AI 模型索引：模型价格、上下文长度、能力榜与编程榜、用量热度、模型对比与成本估算。">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="LightCone">
+    <meta property="og:locale" content="zh_CN">
     <link rel="canonical" href="https://lightcone.store/">
     <meta property="og:url" content="https://lightcone.store/">
-    <meta property="og:image" content="https://lightcone.store/assets/apple-touch-icon.png">
-    <meta name="theme-color" content="#111319">
+    <meta property="og:image" content="https://lightcone.store/assets/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:alt" content="LightCone AI 模型索引 — 光锥之内就是命运">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="LightCone AI 模型索引 - 模型价格、能力榜与成本对比">
+    <meta name="twitter:description" content="自动更新的开发者 AI 模型索引：价格、能力榜、模型对比与成本估算。">
+    <meta name="twitter:image" content="https://lightcone.store/assets/og-image.png">
+    <meta name="twitter:image:alt" content="LightCone AI 模型索引 — 光锥之内就是命运">
+    <link rel="alternate" hreflang="zh-CN" href="https://lightcone.store/">
+    <link rel="alternate" hreflang="x-default" href="https://lightcone.store/">
+    <link rel="alternate" type="application/json" href="/assets/models.json" title="LightCone AI 模型数据">
+    <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
     <script>
         (function () {
             try {
@@ -35,7 +51,7 @@
             } catch (e) {}
         })();
     </script>
-    <title>LightCone AI 模型索引 - 模型价格、上下文与榜单</title>
+    <title>LightCone AI 模型索引 - 模型价格、能力榜与成本对比</title>
     <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
     <link rel="alternate icon" href="/favicon.ico">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
@@ -44,19 +60,55 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "LightCone AI 模型索引",
-      "description": "自动更新的开发者 AI 模型价格、上下文与榜单索引",
-      "url": "https://lightcone.store",
-      "author": {
-        "@type": "Organization",
-        "name": "LightCone"
-      },
-      "potentialAction": {
-        "@type": "SearchAction",
-        "target": "https://lightcone.store/?search={search_term_string}",
-        "query-input": "required name=search_term_string"
-      }
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://lightcone.store/#website",
+          "name": "LightCone AI 模型索引",
+          "alternateName": "LightCone",
+          "description": "自动更新的开发者 AI 模型价格、上下文、能力榜、模型对比与成本估算索引",
+          "url": "https://lightcone.store/",
+          "inLanguage": "zh-CN",
+          "publisher": {
+            "@id": "https://lightcone.store/#organization"
+          },
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": {
+              "@type": "EntryPoint",
+              "urlTemplate": "https://lightcone.store/?q={search_term_string}"
+            },
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://lightcone.store/#organization",
+          "name": "LightCone",
+          "url": "https://lightcone.store/",
+          "logo": "https://lightcone.store/assets/logo.svg"
+        },
+        {
+          "@type": "Dataset",
+          "@id": "https://lightcone.store/assets/models.json#dataset",
+          "name": "LightCone AI 模型索引数据",
+          "description": "自动更新的 AI 模型目录、API 价格、上下文长度、能力指数、用量热度与 Hugging Face 开源趋势数据。",
+          "url": "https://lightcone.store/assets/models.json",
+          "sameAs": "https://lightcone.store/",
+          "inLanguage": "zh-CN",
+          "isAccessibleForFree": true,
+          "keywords": ["AI 模型", "模型价格", "API 定价", "能力榜", "OpenRouter", "Hugging Face"],
+          "creator": {
+            "@id": "https://lightcone.store/#organization"
+          },
+          "dateModified": "2026-12-31",
+          "distribution": {
+            "@type": "DataDownload",
+            "contentUrl": "https://lightcone.store/assets/models.json",
+            "encodingFormat": "application/json"
+          }
+        }
+      ]
     }
     </script>
     <!-- Google Tag Manager -->
@@ -74,7 +126,7 @@
     <!-- End Google Tag Manager (noscript) -->
     <header class="site-header">
         <div class="container header-inner">
-            <h1 class="logo"><img src="assets/logo.svg" alt="LightCone" height="36" style="vertical-align:middle"> <span class="brand">LightCone</span></h1>
+            <h1 class="logo"><img src="assets/logo.svg" alt="LightCone logo" width="36" height="36" style="vertical-align:middle"> <span class="brand">LightCone</span></h1>
             <nav class="site-nav" aria-label="页内导航">
                 <a href="#rankings">榜单</a>
                 <a href="#compare">对比</a>

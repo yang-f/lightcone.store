@@ -4,7 +4,37 @@ import { SOURCE_DEFS, buildDataset } from './lib/dataset.mjs';
 
 const DATA_PATH = fileURLToPath(new URL('../assets/models.json', import.meta.url));
 const TMP_PATH = `${DATA_PATH}.tmp`;
+const SITEMAP_PATH = fileURLToPath(new URL('../sitemap.xml', import.meta.url));
+const SITEMAP_TMP_PATH = `${SITEMAP_PATH}.tmp`;
 const TIMEOUT_MS = 20000;
+
+function renderSitemap(updatedAt) {
+  const lastmod = typeof updatedAt === 'string' ? updatedAt.slice(0, 10) : new Date().toISOString().slice(0, 10);
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://lightcone.store/</loc>
+    <lastmod>${lastmod}</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>
+`;
+}
+
+async function ensureSitemap(updatedAt) {
+  const content = renderSitemap(updatedAt);
+  let existing = null;
+  try {
+    existing = await readFile(SITEMAP_PATH, 'utf8');
+  } catch {
+    existing = null;
+  }
+  if (existing === content) return;
+  await writeFile(SITEMAP_TMP_PATH, content, 'utf8');
+  await rename(SITEMAP_TMP_PATH, SITEMAP_PATH);
+  console.log('Wrote sitemap.xml');
+}
 
 async function fetchJson(url, timeoutMs = TIMEOUT_MS) {
   const res = await fetch(url, {
@@ -76,12 +106,14 @@ async function main() {
     .join(', ');
 
   if (previous && existing && stableView(previous) === stableView(dataset)) {
+    await ensureSitemap(previous.updatedAt ?? dataset.updatedAt);
     console.log(`No changes (${dataset.models.length} models; ${sourceSummary})`);
     return;
   }
 
   await writeFile(TMP_PATH, output, 'utf8');
   await rename(TMP_PATH, DATA_PATH);
+  await ensureSitemap(dataset.updatedAt);
   console.log(
     `Wrote ${dataset.models.length} models; ranking sizes: ` +
       Object.entries(dataset.rankings)

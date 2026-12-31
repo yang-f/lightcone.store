@@ -16,14 +16,17 @@
 
 ```
 .
-├── index.html                     # 模型索引主页（榜单、模型表、开源趋势）
+├── index.html                     # 模型索引主页（榜单、对比、模型表、开源趋势）
+├── robots.txt                     # 爬虫规则与 sitemap 地址
+├── sitemap.xml                    # 由更新脚本自动维护 lastmod
 ├── assets/
-│   ├── app.js                     # 原生 JS：主题、加载、筛选、排序、榜单渲染
+│   ├── app.js                     # 原生 JS：主题、加载、筛选、排序、对比、榜单渲染
 │   ├── styles.css                 # 样式（深浅色主题、响应式卡片表格）
 │   ├── models.json                # 由脚本生成的数据文件
 │   ├── logo.svg / logo-full.svg   # 图标与横向 logo
 │   ├── favicon.svg / favicon.ico  # 站点图标
-│   ├── apple-touch-icon.png       # 180px 触屏图标 / OG 图
+│   ├── apple-touch-icon.png       # 180px 触屏图标
+│   ├── og-image.png               # 1200×630 社交分享图
 ├── scripts/
 │   ├── update-models.mjs          # 抓取三个公开数据源并写入 assets/models.json
 │   └── lib/

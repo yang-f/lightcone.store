@@ -23,10 +23,10 @@ jobs:
       - run: node --test scripts/
       - run: node scripts/update-models.mjs
       - run: |
-          if [ -n "$(git status --porcelain -- assets/models.json)" ]; then
+          if [ -n "$(git status --porcelain -- assets/models.json sitemap.xml)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add -- assets/models.json
+            git add -- assets/models.json sitemap.xml
             git commit -m "chore(data): refresh AI model index"
             git push
           else

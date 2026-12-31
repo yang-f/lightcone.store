@@ -1176,3 +1176,10 @@ html[data-theme="dark"] .error-panel { background: #0d0d0d; }
 @media (max-width: 768px) {
   .site-nav a::before { margin-right: 0; }
 }
+
+.compare-card, .compare-card.best { border-radius: 0; }
+.compare-remove, .compare-badge { border-radius: 0; }
+
+@media (max-width: 768px) {
+  .compare-card, .compare-card.best { border-left: none; border-right: none; }
+}

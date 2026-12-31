@@ -8,7 +8,7 @@
 
 支持模型收藏（localStorage）、最多 4 个模型并排对比与按 token 量估算成本、Artificial Analysis 能力/编程榜，以及将搜索、筛选、排序和对比状态同步到 URL 方便分享。
 
-独立「AI 新闻」标签页（`news.html`）：GitHub Actions 抓取多个公开 RSS 源，调用免费 OpenCode 模型生成中文标题与摘要，并以轮播 + 要闻列表展示，支持按日期查看历史归档 `assets/news/YYYY-MM-DD.json`（OpenCode 调用失败时自动回退原始 RSS 内容）。
+独立「AI 新闻」标签页（`news.html`）：GitHub Actions 抓取多个公开 RSS 源，调用免费 OpenCode 模型生成中文标题与摘要，并以轮播 + 要闻列表展示，支持按日期查看历史归档 `assets/news/YYYY-MM-DD.json`（依次尝试多个免费 OpenCode 模型；全部失败时保留旧数据，不发布英文原文）。
 
 - 线上地址：https://lightcone.store/
 - 机器可读数据：https://lightcone.store/assets/models.json
@@ -105,8 +105,9 @@ node scripts/update-news.mjs
 ```
 
 - 抓取 OpenAI、DeepMind、Hugging Face、The Verge、TechCrunch、MIT Technology Review、Google News 的公开 RSS
-- 默认调用免费 OpenCode 模型 `opencode/deepseek-v4.1-flash-free` 生成中文标题、摘要和分类（可用 `OPENCODE_MODEL` 覆盖）
-- 设置 `NEWS_SKIP_OPENCODE=1` 可跳过模型，使用原始 RSS 内容兜底
+- 按顺序尝试 `opencode/deepseek-v4.1-flash-free`、`opencode/big-pickle`、`opencode/flint-v1.1-free` 等免费 OpenCode 模型（可用 `OPENCODE_MODELS` 覆盖）：先翻译成中文，再生成 100–120 字中文摘要
+- 所有模型都失败时脚本非零退出并保留旧数据，避免把英文原文发布到页面
+- 本地调试可设置 `NEWS_SKIP_OPENCODE=1` 使用原始 RSS 内容兜底
 - 输出 `assets/news.json`、`assets/news/YYYY-MM-DD.json` 与 `assets/news-index.json`
 - `news.html` 页面以轮播展示当日新闻详情（中文标题、摘要、原标题、来源时间、原文链接），并支持按日期切换历史归档
 

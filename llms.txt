@@ -33,4 +33,4 @@ AI 新闻页: https://lightcone.store/news.html
 - sources[]: id, name, url, fetchedAt, status（ok 或 stale）
 - updatedAt / usageWindow / openSourceTrending / rankings
 - 每日通过 GitHub Actions 自动抓取、校验并更新；sources[].fetchedAt 与 status 表示各来源数据的新旧与陈旧回退状态。
-- news.json / 每日归档包含经 OpenCode 免费模型生成的中文标题、摘要与分类（mode 为 opencode；失败时回退原始 RSS 内容并标记 fallback）。
+- news.json / 每日归档包含经 OpenCode 免费模型翻译并总结的中文标题、摘要与分类（mode 为 opencode；本地设置 NEWS_SKIP_OPENCODE=1 时可能为 fallback 原始 RSS；自动流程失败时保留旧数据）。

@@ -23,8 +23,18 @@ const ARCHIVE_DIR = `${ROOT}assets/news`;
 const INDEX_PATH = `${ROOT}assets/news-index.json`;
 const INDEX_TMP_PATH = `${INDEX_PATH}.tmp`;
 const TIMEOUT_MS = 20000;
-const OPENCODE_TIMEOUT_MS = 180000;
-const OPENCODE_MODEL = process.env.OPENCODE_MODEL || 'opencode/deepseek-v4.1-flash-free';
+const OPENCODE_TIMEOUT_MS = 90000;
+const OPENCODE_MODELS = (
+  process.env.OPENCODE_MODELS ||
+  [
+    process.env.OPENCODE_MODEL || 'opencode/deepseek-v4.1-flash-free',
+    'opencode/big-pickle',
+    'opencode/flint-v1.1-free',
+  ].join(',')
+)
+  .split(',')
+  .map((model) => model.trim())
+  .filter(Boolean);
 
 function currentDateInShanghai(now = new Date()) {
   const parts = new Intl.DateTimeFormat('en-CA', {
@@ -49,11 +59,11 @@ async function fetchText(url, timeoutMs = TIMEOUT_MS) {
   return res.text();
 }
 
-function runOpencode(prompt) {
+function runOpencode(prompt, model) {
   const bin = process.env.OPENCODE_BIN || 'opencode';
   const result = spawnSync(
     bin,
-    ['run', '--archived', '--format', 'json', '-m', OPENCODE_MODEL, prompt],
+    ['run', '--standalone', '--archived', '--format', 'json', '-m', model, prompt],
     {
       cwd: tmpdir(),
       encoding: 'utf8',
@@ -68,6 +78,22 @@ function runOpencode(prompt) {
     throw new Error(`opencode exited with ${result.status}: ${detail}`);
   }
   return result.stdout;
+}
+
+function runOpencodeStage(prompt, parser, parserArg) {
+  let lastError = null;
+  for (const model of OPENCODE_MODELS) {
+    try {
+      const stdout = runOpencode(prompt, model);
+      const parsed = parser(stdout, parserArg);
+      if (!parsed) throw new Error('opencode output did not contain valid JSON');
+      return { result: parsed, model };
+    } catch (err) {
+      lastError = err;
+      console.warn(`[warn] opencode model ${model} failed: ${err.message}`);
+    }
+  }
+  throw lastError || new Error('All opencode models failed');
 }
 
 async function writeJsonAtomic(path, tempPath, value) {
@@ -156,27 +182,25 @@ async function main() {
   }
 
   let items = null;
-  let mode = 'fallback';
-  if (process.env.NEWS_SKIP_OPENCODE !== '1') {
-    try {
-      const translationPrompt = buildTranslationPrompt(candidates);
-      const translationStdout = runOpencode(translationPrompt);
-      const translated = parseTranslationOutput(translationStdout, candidates);
-      if (!translated) throw new Error('opencode output did not contain valid translation JSON');
-
-      const summaryPrompt = buildChineseSummaryPrompt(translated);
-      const summaryStdout = runOpencode(summaryPrompt);
-      const summarized = parseSummaryOutput(summaryStdout, translated);
-      if (!summarized) throw new Error('opencode output did not contain valid summary JSON');
-      items = summarized;
-      mode = 'opencode';
-    } catch (err) {
-      console.warn(`[warn] opencode translation/summary failed, falling back to raw feed items: ${err.message}`);
-    }
-  } else {
+  let mode = 'opencode';
+  if (process.env.NEWS_SKIP_OPENCODE === '1') {
     console.log('NEWS_SKIP_OPENCODE=1, using raw feed fallback');
+    items = buildFallbackItems(candidates);
+    mode = 'fallback';
+  } else {
+    const translation = runOpencodeStage(
+      buildTranslationPrompt(candidates),
+      parseTranslationOutput,
+      candidates,
+    );
+    const summary = runOpencodeStage(
+      buildChineseSummaryPrompt(translation.result),
+      parseSummaryOutput,
+      translation.result,
+    );
+    items = summary.result;
+    console.log(`opencode models used: translation=${translation.model}, summary=${summary.model}`);
   }
-  if (!items) items = buildFallbackItems(candidates);
 
   const dataset = buildNewsDataset({ date, now, items, sources, mode });
   validateNewsDataset(dataset);

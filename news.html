@@ -16,9 +16,17 @@
     <meta name="keywords" content="AI新闻,人工智能新闻,AI日报,大模型新闻,OpenAI,Anthropic,DeepMind,Hugging Face,AI行业动态,中文摘要">
     <meta name="author" content="LightCone">
     <meta name="robots" content="index, follow, max-image-preview:large">
-    <meta name="color-scheme" content="dark light">
-    <meta name="theme-color" content="#07080b" media="(prefers-color-scheme: dark)">
-    <meta name="theme-color" content="#f3f6fb" media="(prefers-color-scheme: light)">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#ffffff">
+    <script>
+        (function () {
+            try {
+                if (localStorage.getItem('lightcone.theme') === 'dark') {
+                    document.documentElement.setAttribute('data-theme', 'dark');
+                }
+            } catch (e) {}
+        })();
+    </script>
     <meta property="og:title" content="AI 新闻 - 每日 AI 行业动态中文摘要 | LightCone">
     <meta property="og:description" content="每日自动抓取 AI 领域最新动态，由 OpenCode 总结并翻译成中文，支持按日期查看历史归档。">
     <meta property="og:type" content="website">
@@ -35,22 +43,11 @@
     <meta name="twitter:title" content="AI 新闻 - 每日 AI 行业动态中文摘要 | LightCone">
     <meta name="twitter:description" content="每日自动抓取 AI 领域最新动态，由 OpenCode 总结并翻译成中文。">
     <meta name="twitter:image" content="https://lightcone.store/assets/og-image.png">
-    <script>
-        (function () {
-            try {
-                var t = localStorage.getItem('theme');
-                if (t !== 'light' && t !== 'dark') {
-                    t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-                }
-                document.documentElement.setAttribute('data-theme', t);
-            } catch (e) {}
-        })();
-    </script>
     <title>AI 新闻 - 每日 AI 行业动态中文摘要 | LightCone</title>
-    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-    <link rel="alternate icon" href="/favicon.ico">
-    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-    <link rel="stylesheet" href="assets/styles.css?v=20261231-news10">
+    <link rel="icon" href="/assets/favicon.svg?v=term3" type="image/svg+xml">
+    <link rel="alternate icon" href="/favicon.ico?v=term3">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=term3">
+    <link rel="stylesheet" href="assets/styles.css?v=20261231-term7">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -81,16 +78,16 @@
     <!-- End Google Tag Manager (noscript) -->
     <header class="site-header">
         <div class="container header-inner">
-            <h1 class="logo"><a class="logo-home" href="/" aria-label="返回 LightCone 首页"><img src="assets/logo.svg" alt="LightCone logo" width="36" height="36" style="vertical-align:middle"> <span class="brand">LightCone</span></a></h1>
+            <h1 class="logo"><a class="logo-home" href="/" aria-label="返回 LightCone 首页"><img src="assets/logo.svg?v=term3" alt="LightCone logo" width="36" height="36" style="vertical-align:middle"> <span class="brand">LightCone</span></a></h1>
             <nav class="site-nav" aria-label="页面导航">
-                <a href="/#rankings">榜单</a>
-                <a href="/#compare">对比</a>
-                <a href="/#models">模型表</a>
-                <a href="/#open-source">开源趋势</a>
-                <a href="news.html" class="active" aria-current="page">AI 新闻</a>
+                <a href="/#rankings">[1] 榜单</a>
+                <a href="/#compare">[2] 对比</a>
+                <a href="/#models">[3] 模型表</a>
+                <a href="/#open-source">[4] 开源趋势</a>
+                <a href="news.html" class="active" aria-current="page">[5] AI 新闻</a>
             </nav>
             <div class="controls">
-                <button id="themeToggle" class="btn" type="button" aria-label="切换主题">🌓</button>
+                <button id="themeToggle" class="btn theme-toggle" type="button" aria-label="切换为黑色主题" title="切换黑白主题">☾</button>
                 <a class="btn" href="https://github.com/yang-f/lightcone.store" target="_blank" rel="noopener">GitHub</a>
             </div>
         </div>
@@ -142,6 +139,6 @@
         </div>
     </footer>
 
-    <script src="assets/news.js?v=20261231-news10" defer></script>
+    <script src="assets/news.js?v=20261231-term7" defer></script>
 </body>
 </html>

@@ -1,14 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="LightCone icon — 光锥之内就是命运">
-  <defs>
-    <linearGradient id="lc-grad" x1="32" y1="6" x2="32" y2="58" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#38bdf8"/>
-      <stop offset="0.5" stop-color="#6366f1"/>
-      <stop offset="1" stop-color="#c084fc"/>
-    </linearGradient>
-  </defs>
+  <rect width="64" height="64" rx="8" fill="#0a0a0a"/>
+  <rect x="1" y="1" width="62" height="62" rx="7" fill="none" stroke="#2a2a2a" stroke-width="1.5"/>
   <g transform="rotate(-8 32 32)">
-    <path d="M15 7 H49 L32 32 Z" fill="url(#lc-grad)" opacity="0.9"/>
-    <path d="M32 32 L58 57 H6 Z" fill="url(#lc-grad)"/>
+    <path d="M15 7 H49 L32 32 Z" fill="#f5f5f5"/>
+    <path d="M32 32 L58 57 H6 Z" fill="#a3a3a3"/>
   </g>
   <title>LightCone · 光锥之内就是命运</title>
 </svg>

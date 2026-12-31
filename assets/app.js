@@ -47,20 +47,6 @@ function saveFavorites() {
   }
 }
 
-function resolveInitialTheme() {
-  let saved = null;
-  try {
-    saved = localStorage.getItem('theme');
-  } catch {
-    saved = null;
-  }
-  if (saved === 'light' || saved === 'dark') return saved;
-  const prefersDark =
-    typeof window.matchMedia === 'function' &&
-    window.matchMedia('(prefers-color-scheme: dark)').matches;
-  return prefersDark ? 'dark' : 'light';
-}
-
 
 const els = {
   themeToggle: document.getElementById('themeToggle'),
@@ -104,8 +90,34 @@ function init() {
   applyUrlState();
   attachEvents();
   initRevealObserver();
-  initStarfield();
   loadData();
+}
+
+function resolveInitialTheme() {
+  try {
+    return localStorage.getItem('lightcone.theme') === 'dark' ? 'dark' : 'light';
+  } catch {
+    return 'light';
+  }
+}
+
+function applyTheme(theme) {
+  const isDark = theme === 'dark';
+  if (isDark) {
+    document.documentElement.setAttribute('data-theme', 'dark');
+  } else {
+    document.documentElement.removeAttribute('data-theme');
+  }
+  if (els.themeToggle) {
+    els.themeToggle.textContent = isDark ? '☀' : '☾';
+    const label = isDark ? '切换为白色主题' : '切换为黑色主题';
+    els.themeToggle.setAttribute('aria-label', label);
+    els.themeToggle.title = label;
+  }
+  const themeMeta = document.querySelector('meta[name="theme-color"]');
+  if (themeMeta) themeMeta.setAttribute('content', isDark ? '#0a0a0a' : '#ffffff');
+  const schemeMeta = document.querySelector('meta[name="color-scheme"]');
+  if (schemeMeta) schemeMeta.setAttribute('content', isDark ? 'dark' : 'light');
 }
 
 function applyUrlState() {
@@ -215,16 +227,19 @@ function initRevealObserver() {
 }
 
 function attachEvents() {
-  els.themeToggle.addEventListener('click', () => {
-    const next = state.theme === 'dark' ? 'light' : 'dark';
-    state.theme = next;
-    try {
-      localStorage.setItem('theme', next);
-    } catch {
-      // Ignore storage failures (private mode / quota).
-    }
-    applyTheme(next);
-  });
+  if (els.themeToggle) {
+    els.themeToggle.addEventListener('click', () => {
+      const current = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+      const next = current === 'dark' ? 'light' : 'dark';
+      state.theme = next;
+      try {
+        localStorage.setItem('lightcone.theme', next);
+      } catch {
+        // Ignore storage failures.
+      }
+      applyTheme(next);
+    });
+  }
 
   els.modelSearch.addEventListener('input', () => {
     state.search = els.modelSearch.value.trim();
@@ -289,15 +304,6 @@ function clearElement(el) {
   while (el.firstChild) el.removeChild(el.firstChild);
 }
 
-function applyTheme(theme) {
-  document.documentElement.setAttribute('data-theme', theme);
-  if (!els.themeToggle) return;
-  const isDark = theme === 'dark';
-  els.themeToggle.textContent = isDark ? '☀️' : '🌙';
-  const label = isDark ? '切换到浅色模式' : '切换到深色模式';
-  els.themeToggle.setAttribute('aria-label', label);
-  els.themeToggle.title = label;
-}
 
 async function loadData() {
   showError(false);
@@ -941,126 +947,3 @@ function renderModels() {
   els.modelsTableBody.appendChild(frag);
 }
 
-function initStarfield() {
-  const canvas = document.getElementById('starfield');
-  if (!canvas || !canvas.getContext) return;
-  const ctx = canvas.getContext('2d');
-  const hero = canvas.parentElement;
-  const reduceMotion =
-    typeof window.matchMedia === 'function' &&
-    window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  let width = 1;
-  let height = 1;
-  let stars = [];
-  let shootingStars = [];
-  let raf = 0;
-  let lastTs = 0;
-  let nextShootingAt = 0;
-
-  function makeStar() {
-    const palette = ['180, 220, 255', '104, 211, 255', '160, 170, 255', '255, 180, 230'];
-    return {
-      x: Math.random() * width,
-      y: Math.random() * height,
-      r: 0.3 + Math.random() * 1.2,
-      a: 0.18 + Math.random() * 0.65,
-      vx: (Math.random() - 0.5) * 0.08,
-      vy: -0.02 - Math.random() * 0.1,
-      phase: Math.random() * Math.PI * 2,
-      twinkle: 0.0006 + Math.random() * 0.0014,
-      color: palette[Math.floor(Math.random() * palette.length)],
-    };
-  }
-
-  function resize() {
-    const rect = hero.getBoundingClientRect();
-    width = Math.max(1, rect.width);
-    height = Math.max(1, rect.height);
-    const dpr = Math.min(window.devicePixelRatio || 1, 2);
-    canvas.width = Math.floor(width * dpr);
-    canvas.height = Math.floor(height * dpr);
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    const count = Math.min(150, Math.max(45, Math.round((width * height) / 8500)));
-    stars = Array.from({ length: count }, makeStar);
-    shootingStars = [];
-    if (reduceMotion) draw(0);
-  }
-
-  function spawnShootingStar() {
-    const angle = Math.PI * (0.14 + Math.random() * 0.12);
-    const speed = 220 + Math.random() * 180;
-    shootingStars.push({
-      x: width * (0.08 + Math.random() * 0.68),
-      y: height * (0.04 + Math.random() * 0.32),
-      vx: Math.cos(angle) * speed,
-      vy: Math.sin(angle) * speed,
-      life: 0,
-      maxLife: 0.75 + Math.random() * 0.45,
-    });
-  }
-
-  function draw(ts, dt = 0) {
-    ctx.clearRect(0, 0, width, height);
-    for (const star of stars) {
-      if (!reduceMotion) {
-        star.x += star.vx;
-        star.y += star.vy;
-        if (star.y < -4) star.y = height + 4;
-        if (star.x < -4) star.x = width + 4;
-        if (star.x > width + 4) star.x = -4;
-      }
-      const shimmer = 0.65 + 0.35 * Math.sin(ts * star.twinkle + star.phase);
-      ctx.beginPath();
-      ctx.arc(star.x, star.y, star.r, 0, Math.PI * 2);
-      ctx.fillStyle = `rgba(${star.color}, ${star.a * shimmer})`;
-      ctx.fill();
-    }
-
-    for (const shooting of shootingStars) {
-      shooting.life += dt;
-      shooting.x += shooting.vx * dt;
-      shooting.y += shooting.vy * dt;
-      const progress = shooting.life / shooting.maxLife;
-      if (progress >= 1) continue;
-      const alpha = Math.sin(Math.PI * progress) * 0.9;
-      const tailX = shooting.x - shooting.vx * 0.17;
-      const tailY = shooting.y - shooting.vy * 0.17;
-      const grad = ctx.createLinearGradient(shooting.x, shooting.y, tailX, tailY);
-      grad.addColorStop(0, `rgba(255, 255, 255, ${alpha})`);
-      grad.addColorStop(0.4, `rgba(104, 211, 255, ${alpha * 0.75})`);
-      grad.addColorStop(1, 'rgba(104, 211, 255, 0)');
-      ctx.strokeStyle = grad;
-      ctx.lineWidth = 1.6;
-      ctx.lineCap = 'round';
-      ctx.beginPath();
-      ctx.moveTo(shooting.x, shooting.y);
-      ctx.lineTo(tailX, tailY);
-      ctx.stroke();
-    }
-    shootingStars = shootingStars.filter((s) => s.life < s.maxLife);
-  }
-
-  function frame(ts) {
-    const dt = lastTs ? Math.min(0.05, (ts - lastTs) / 1000) : 0;
-    lastTs = ts;
-    if (!nextShootingAt) nextShootingAt = ts + 1200 + Math.random() * 2200;
-    if (ts > nextShootingAt) {
-      spawnShootingStar();
-      nextShootingAt = ts + 2800 + Math.random() * 4200;
-    }
-    draw(ts, dt);
-    raf = requestAnimationFrame(frame);
-  }
-
-  resize();
-  if (typeof ResizeObserver === 'function') {
-    new ResizeObserver(resize).observe(hero);
-  } else {
-    window.addEventListener('resize', resize);
-  }
-  if (!reduceMotion) {
-    cancelAnimationFrame(raf);
-    raf = requestAnimationFrame(frame);
-  }
-}

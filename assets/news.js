@@ -6,7 +6,6 @@ const newsState = {
   index: 0,
   timer: null,
   paused: false,
-  theme: resolveInitialTheme(),
 };
 
 const els = {
@@ -32,42 +31,20 @@ const els = {
 
 init();
 
-function resolveInitialTheme() {
-  let saved = null;
-  try {
-    saved = localStorage.getItem('theme');
-  } catch {
-    saved = null;
-  }
-  if (saved === 'light' || saved === 'dark') return saved;
-  const prefersDark =
-    typeof window.matchMedia === 'function' &&
-    window.matchMedia('(prefers-color-scheme: dark)').matches;
-  return prefersDark ? 'dark' : 'light';
-}
-
-function applyTheme(theme) {
-  document.documentElement.setAttribute('data-theme', theme);
-  if (!els.themeToggle) return;
-  const isDark = theme === 'dark';
-  els.themeToggle.textContent = isDark ? '☀️' : '🌙';
-  const label = isDark ? '切换到浅色模式' : '切换到深色模式';
-  els.themeToggle.setAttribute('aria-label', label);
-  els.themeToggle.title = label;
-}
-
 function init() {
-  applyTheme(newsState.theme);
-  els.themeToggle.addEventListener('click', () => {
-    const next = newsState.theme === 'dark' ? 'light' : 'dark';
-    newsState.theme = next;
-    try {
-      localStorage.setItem('theme', next);
-    } catch {
-      // Ignore storage failures.
-    }
-    applyTheme(next);
-  });
+  applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
+  if (els.themeToggle) {
+    els.themeToggle.addEventListener('click', () => {
+      const current = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+      const next = current === 'dark' ? 'light' : 'dark';
+      try {
+        localStorage.setItem('lightcone.theme', next);
+      } catch {
+        // Ignore storage failures.
+      }
+      applyTheme(next);
+    });
+  }
   els.newsPrev.addEventListener('click', () => moveSlide(-1));
   els.newsNext.addEventListener('click', () => moveSlide(1));
   els.newsLayout.addEventListener('mouseenter', () => {
@@ -83,6 +60,25 @@ function init() {
     if (!els.newsLayout.contains(event.relatedTarget)) newsState.paused = false;
   });
   loadDates();
+}
+
+function applyTheme(theme) {
+  const isDark = theme === 'dark';
+  if (isDark) {
+    document.documentElement.setAttribute('data-theme', 'dark');
+  } else {
+    document.documentElement.removeAttribute('data-theme');
+  }
+  if (els.themeToggle) {
+    els.themeToggle.textContent = isDark ? '☀' : '☾';
+    const label = isDark ? '切换为白色主题' : '切换为黑色主题';
+    els.themeToggle.setAttribute('aria-label', label);
+    els.themeToggle.title = label;
+  }
+  const themeMeta = document.querySelector('meta[name="theme-color"]');
+  if (themeMeta) themeMeta.setAttribute('content', isDark ? '#0a0a0a' : '#ffffff');
+  const schemeMeta = document.querySelector('meta[name="color-scheme"]');
+  if (schemeMeta) schemeMeta.setAttribute('content', isDark ? 'dark' : 'light');
 }
 
 function formatDateTime(iso) {

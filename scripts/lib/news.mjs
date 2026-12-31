@@ -207,7 +207,7 @@ export function buildSummaryPrompt(candidates) {
 
 Select up to 8 of the most important items for AI developers. Prefer model releases, API/platform changes, research, developer tools, open-source releases, and major industry or policy news. Prefer source diversity when items are similarly important. For each selected item:
 - Write a concise Simplified Chinese headline (no more than 30 Chinese characters).
-- Write a 1-2 sentence Simplified Chinese summary (no more than 90 Chinese characters).
+- Write a 2-4 sentence Simplified Chinese summary of approximately 100 Chinese characters for EVERY item: the summaryZh length MUST be between 90 and 110 characters (including punctuation). Count the characters before answering and expand briefly if it is under 90. If the provided source details are brief, add concise neutral context about the topic without inventing specific numbers, names, quotes, or claims not present in the source.
 - Base the headline and summary ONLY on the provided title and summary. Do not invent facts, numbers, companies, or links. Translate/paraphrase faithfully.
 - Pick one category from: 模型, 研究, 产品, 行业, 政策, 其他.
 

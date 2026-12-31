@@ -48,7 +48,12 @@ function saveFavorites() {
 }
 
 function resolveInitialTheme() {
-  const saved = localStorage.getItem('theme');
+  let saved = null;
+  try {
+    saved = localStorage.getItem('theme');
+  } catch {
+    saved = null;
+  }
   if (saved === 'light' || saved === 'dark') return saved;
   const prefersDark =
     typeof window.matchMedia === 'function' &&
@@ -200,7 +205,7 @@ function initRevealObserver() {
         }
       }
     },
-    { threshold: 0.05, rootMargin: '0px 0px -30px 0px' },
+    { threshold: 0, rootMargin: '0px 0px -20px 0px' },
   );
   panels.forEach((panel, index) => {
     panel.style.transitionDelay = `${index * 70}ms`;
@@ -212,7 +217,11 @@ function attachEvents() {
   els.themeToggle.addEventListener('click', () => {
     const next = state.theme === 'dark' ? 'light' : 'dark';
     state.theme = next;
-    localStorage.setItem('theme', next);
+    try {
+      localStorage.setItem('theme', next);
+    } catch {
+      // Ignore storage failures (private mode / quota).
+    }
     applyTheme(next);
   });
 
@@ -272,6 +281,10 @@ function attachEvents() {
 function parseTokenInput(value) {
   const n = Number(value);
   return Number.isFinite(n) && n >= 0 ? n : 0;
+}
+
+function clearElement(el) {
+  while (el.firstChild) el.removeChild(el.firstChild);
 }
 
 function applyTheme(theme) {
@@ -375,7 +388,7 @@ function renderAll() {
 }
 
 function renderRankingTabs() {
-  els.rankingTabs.replaceChildren();
+  clearElement(els.rankingTabs);
   for (const board of RANKING_BOARDS) {
     const btn = document.createElement('button');
     btn.type = 'button';
@@ -428,7 +441,7 @@ function renderRankings() {
   const ids = (dataset.rankings && dataset.rankings[state.rankingKey]) || [];
   const board = RANKING_BOARDS.find((b) => b.key === state.rankingKey);
   if (els.rankingNote) els.rankingNote.textContent = board?.note || '';
-  els.rankingList.replaceChildren();
+  clearElement(els.rankingList);
 
   if (ids.length === 0) {
     const li = document.createElement('li');
@@ -480,7 +493,7 @@ function renderOpenSource() {
   const dataset = state.dataset;
   const items = new Map((dataset.openSourceTrending || []).map((item) => [item.id, item]));
   const ids = (dataset.rankings && dataset.rankings.openSourceTrending) || [];
-  els.openSourceList.replaceChildren();
+  clearElement(els.openSourceList);
 
   if (ids.length === 0) {
     const li = document.createElement('li');
@@ -530,7 +543,7 @@ function renderSources() {
   const dataset = state.dataset;
   els.updatedAt.textContent = formatDateTime(dataset.updatedAt);
   els.updatedAt.setAttribute('datetime', dataset.updatedAt || '');
-  els.sourceList.replaceChildren();
+  clearElement(els.sourceList);
 
   const sources = Array.isArray(dataset.sources) ? dataset.sources : [];
   for (const source of sources) {
@@ -599,7 +612,7 @@ function renderCompare() {
   const models = state.compareIds.map((id) => byId.get(id)).filter(Boolean);
   state.compareIds = models.map((m) => m.id);
   if (els.compareCount) els.compareCount.textContent = `已选 ${models.length} / ${MAX_COMPARE}`;
-  els.compareGrid.replaceChildren();
+  clearElement(els.compareGrid);
 
   if (models.length === 0) {
     const empty = document.createElement('div');
@@ -805,7 +818,7 @@ function getFilteredModels() {
 function renderModels() {
   const list = getFilteredModels();
   els.resultCount.textContent = `共 ${list.length} 个模型`;
-  els.modelsTableBody.replaceChildren();
+  clearElement(els.modelsTableBody);
 
   if (list.length === 0) {
     const tr = document.createElement('tr');

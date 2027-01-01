@@ -128,6 +128,7 @@ test('parse translation and summary outputs from NDJSON text events', () => {
   assert.equal(translated[0].translationZh, '中文翻译B');
   assert.equal(translated[0].url, 'https://b.com');
   assert.equal(translated[0].category, '模型');
+  assert.equal(translated[0].summaryEn, 'sb');
   assert.equal(parseTranslationOutput('not json', candidates), null);
 
   const summaryStdout = JSON.stringify({

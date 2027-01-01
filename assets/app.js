@@ -1,12 +1,15 @@
 const RANKING_BOARDS = [
-  { key: 'usage', label: '用量热度榜', note: '基于 OpenRouter 用量统计的 API 调用热度，仅反映该平台流量，不代表模型能力强弱。' },
-  { key: 'intelligence', label: '能力榜', note: 'Artificial Analysis Intelligence Index（来自 OpenRouter 模型数据），仅覆盖部分模型，不是唯一标准。' },
-  { key: 'coding', label: '编程榜', note: 'Artificial Analysis Coding Agent Index（来自 OpenRouter 模型数据），仅覆盖部分模型。' },
-  { key: 'lowPrice', label: '低价榜', note: '按混合价（0.75 × 输入价 + 0.25 × 输出价）升序，排除免费模型。' },
-  { key: 'free', label: '免费榜', note: '输入价与输出价均为 0 的模型，按 OpenRouter 用量降序。' },
-  { key: 'longContext', label: '长上下文榜', note: '按上下文长度降序。' },
-  { key: 'newest', label: '新模型榜', note: '按 OpenRouter 收录的模型发布时间降序。' },
+  { key: 'usage', labelKey: 'board.usage.label', noteKey: 'board.usage.note' },
+  { key: 'intelligence', labelKey: 'board.intelligence.label', noteKey: 'board.intelligence.note' },
+  { key: 'coding', labelKey: 'board.coding.label', noteKey: 'board.coding.note' },
+  { key: 'lowPrice', labelKey: 'board.lowPrice.label', noteKey: 'board.lowPrice.note' },
+  { key: 'free', labelKey: 'board.free.label', noteKey: 'board.free.note' },
+  { key: 'longContext', labelKey: 'board.longContext.label', noteKey: 'board.longContext.note' },
+  { key: 'newest', labelKey: 'board.newest.label', noteKey: 'board.newest.note' },
 ];
+const T = (key, vars) => (window.LightConeI18n ? window.LightConeI18n.t(key, vars) : key);
+const cat = (category) =>
+  window.LightConeI18n ? window.LightConeI18n.categoryLabel(category) : category;
 const VALID_SORTS = ['usage', 'intelligence', 'coding', 'outputPrice', 'inputPrice', 'context', 'newest', 'name'];
 const VALID_MODALITIES = ['all', 'text', 'image', 'audio', 'video'];
 const MAX_COMPARE = 4;
@@ -27,6 +30,7 @@ const state = {
   costOutput: 0.2,
   sort: 'usage',
   rankingKey: 'usage',
+  modelPageUrls: new Map(),
   theme: resolveInitialTheme(),
 };
 
@@ -111,7 +115,7 @@ function applyTheme(theme) {
   }
   if (els.themeToggle) {
     els.themeToggle.textContent = isDark ? '☀' : '☾';
-    const label = isDark ? '切换为白色主题' : '切换为黑色主题';
+    const label = T(isDark ? 'theme.toLight' : 'theme.toDark');
     els.themeToggle.setAttribute('aria-label', label);
     els.themeToggle.title = label;
   }
@@ -141,44 +145,48 @@ function initNavTabs() {
 
 function applyUrlState() {
   const params = new URLSearchParams(window.location.search);
+  const hasModels = !!(els.modelSearch || els.modelsTableBody);
+  const hasCompare = !!(els.compareGrid || els.compareCount);
+  const hasRankings = !!(els.rankingTabs || els.rankingList);
+
   const q = params.get('q') ?? params.get('search');
-  if (q) {
+  if (hasModels && q) {
     state.search = q.trim();
-    els.modelSearch.value = state.search;
+    if (els.modelSearch) els.modelSearch.value = state.search;
   }
   const modality = params.get('modality');
-  if (VALID_MODALITIES.includes(modality)) {
+  if (hasModels && VALID_MODALITIES.includes(modality)) {
     state.inputModality = modality;
-    els.modalitySelect.value = modality;
+    if (els.modalitySelect) els.modalitySelect.value = modality;
   }
   const sort = params.get('sort');
-  if (VALID_SORTS.includes(sort)) {
+  if (hasModels && VALID_SORTS.includes(sort)) {
     state.sort = sort;
-    els.sortSelect.value = sort;
+    if (els.sortSelect) els.sortSelect.value = sort;
   }
   const bool = (key) => params.get(key) === '1' || params.get(key) === 'true';
-  if (bool('open')) {
+  if (hasModels && bool('open')) {
     state.openOnly = true;
-    els.openOnly.checked = true;
+    if (els.openOnly) els.openOnly.checked = true;
   }
-  if (bool('free')) {
+  if (hasModels && bool('free')) {
     state.freeOnly = true;
-    els.freeOnly.checked = true;
+    if (els.freeOnly) els.freeOnly.checked = true;
   }
-  if (bool('tools')) {
+  if (hasModels && bool('tools')) {
     state.toolsOnly = true;
-    els.toolsOnly.checked = true;
+    if (els.toolsOnly) els.toolsOnly.checked = true;
   }
-  if (bool('reasoning')) {
+  if (hasModels && bool('reasoning')) {
     state.reasoningOnly = true;
-    els.reasoningOnly.checked = true;
+    if (els.reasoningOnly) els.reasoningOnly.checked = true;
   }
-  if (bool('fav')) {
+  if (hasModels && bool('fav')) {
     state.favoriteOnly = true;
-    els.favOnly.checked = true;
+    if (els.favOnly) els.favOnly.checked = true;
   }
   const compare = params.get('compare');
-  if (compare) {
+  if (hasCompare && compare) {
     state.compareIds = compare
       .split(',')
       .map((id) => id.trim())
@@ -186,38 +194,43 @@ function applyUrlState() {
       .slice(0, MAX_COMPARE);
   }
   const ranking = params.get('ranking');
-  if (RANKING_BOARDS.some((b) => b.key === ranking)) state.rankingKey = ranking;
+  if (hasRankings && RANKING_BOARDS.some((b) => b.key === ranking)) state.rankingKey = ranking;
   const tin = Number(params.get('tin'));
-  if (params.has('tin') && Number.isFinite(tin) && tin >= 0) {
+  if (hasCompare && params.has('tin') && Number.isFinite(tin) && tin >= 0) {
     state.costInput = tin;
-    els.costInputTokens.value = String(tin);
+    if (els.costInputTokens) els.costInputTokens.value = String(tin);
   }
   const tout = Number(params.get('tout'));
-  if (params.has('tout') && Number.isFinite(tout) && tout >= 0) {
+  if (hasCompare && params.has('tout') && Number.isFinite(tout) && tout >= 0) {
     state.costOutput = tout;
-    els.costOutputTokens.value = String(tout);
+    if (els.costOutputTokens) els.costOutputTokens.value = String(tout);
   }
 }
-
 function syncUrl() {
   const params = new URLSearchParams();
-  if (state.search) params.set('q', state.search);
-  if (state.inputModality !== 'all') params.set('modality', state.inputModality);
-  if (state.sort !== 'usage') params.set('sort', state.sort);
-  if (state.openOnly) params.set('open', '1');
-  if (state.freeOnly) params.set('free', '1');
-  if (state.toolsOnly) params.set('tools', '1');
-  if (state.reasoningOnly) params.set('reasoning', '1');
-  if (state.favoriteOnly) params.set('fav', '1');
-  if (state.compareIds.length) params.set('compare', state.compareIds.join(','));
-  if (state.rankingKey !== 'usage') params.set('ranking', state.rankingKey);
-  if (state.costInput !== 1) params.set('tin', String(state.costInput));
-  if (state.costOutput !== 0.2) params.set('tout', String(state.costOutput));
+  const hasModels = !!(els.modelSearch || els.modelsTableBody);
+  const hasCompare = !!(els.compareGrid || els.compareCount);
+  const hasRankings = !!(els.rankingTabs || els.rankingList);
+  if (hasModels) {
+    if (state.search) params.set('q', state.search);
+    if (state.inputModality !== 'all') params.set('modality', state.inputModality);
+    if (state.sort !== 'usage') params.set('sort', state.sort);
+    if (state.openOnly) params.set('open', '1');
+    if (state.freeOnly) params.set('free', '1');
+    if (state.toolsOnly) params.set('tools', '1');
+    if (state.reasoningOnly) params.set('reasoning', '1');
+    if (state.favoriteOnly) params.set('fav', '1');
+  }
+  if (hasCompare) {
+    if (state.compareIds.length) params.set('compare', state.compareIds.join(','));
+    if (state.costInput !== 1) params.set('tin', String(state.costInput));
+    if (state.costOutput !== 0.2) params.set('tout', String(state.costOutput));
+  }
+  if (hasRankings && state.rankingKey !== 'usage') params.set('ranking', state.rankingKey);
   const qs = params.toString();
   const next = `${window.location.pathname}${qs ? `?${qs}` : ''}${window.location.hash}`;
   window.history.replaceState(null, '', next);
 }
-
 function initRevealObserver() {
   const panels = Array.from(document.querySelectorAll('.panel'));
   if (!panels.length) return;
@@ -246,74 +259,78 @@ function initRevealObserver() {
 }
 
 function attachEvents() {
-  if (els.themeToggle) {
-    els.themeToggle.addEventListener('click', () => {
-      const current = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
-      const next = current === 'dark' ? 'light' : 'dark';
-      state.theme = next;
-      try {
-        localStorage.setItem('lightcone.theme', next);
-      } catch {
-        // Ignore storage failures.
-      }
-      applyTheme(next);
-    });
-  }
+  const on = (el, event, handler) => {
+    if (el) el.addEventListener(event, handler);
+  };
+  document.addEventListener('lightcone:langchange', () => {
+    const current = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+    applyTheme(current);
+    if (state.dataset) renderAll();
+  });
+  on(els.themeToggle, 'click', () => {
+    const current = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+    const next = current === 'dark' ? 'light' : 'dark';
+    state.theme = next;
+    try {
+      localStorage.setItem('lightcone.theme', next);
+    } catch {
+      // Ignore storage failures.
+    }
+    applyTheme(next);
+  });
 
-  els.modelSearch.addEventListener('input', () => {
+  on(els.modelSearch, 'input', () => {
     state.search = els.modelSearch.value.trim();
     syncUrl();
     renderModels();
   });
-  els.modalitySelect.addEventListener('change', () => {
+  on(els.modalitySelect, 'change', () => {
     state.inputModality = els.modalitySelect.value;
     syncUrl();
     renderModels();
   });
-  els.sortSelect.addEventListener('change', () => {
+  on(els.sortSelect, 'change', () => {
     state.sort = els.sortSelect.value;
     syncUrl();
     renderModels();
   });
-  els.openOnly.addEventListener('change', () => {
+  on(els.openOnly, 'change', () => {
     state.openOnly = els.openOnly.checked;
     syncUrl();
     renderModels();
   });
-  els.freeOnly.addEventListener('change', () => {
+  on(els.freeOnly, 'change', () => {
     state.freeOnly = els.freeOnly.checked;
     syncUrl();
     renderModels();
   });
-  els.toolsOnly.addEventListener('change', () => {
+  on(els.toolsOnly, 'change', () => {
     state.toolsOnly = els.toolsOnly.checked;
     syncUrl();
     renderModels();
   });
-  els.reasoningOnly.addEventListener('change', () => {
+  on(els.reasoningOnly, 'change', () => {
     state.reasoningOnly = els.reasoningOnly.checked;
     syncUrl();
     renderModels();
   });
-  els.favOnly.addEventListener('change', () => {
+  on(els.favOnly, 'change', () => {
     state.favoriteOnly = els.favOnly.checked;
     syncUrl();
     renderModels();
   });
-  els.costInputTokens.addEventListener('input', () => {
+  on(els.costInputTokens, 'input', () => {
     state.costInput = parseTokenInput(els.costInputTokens.value);
     syncUrl();
     renderCompare();
   });
-  els.costOutputTokens.addEventListener('input', () => {
+  on(els.costOutputTokens, 'input', () => {
     state.costOutput = parseTokenInput(els.costOutputTokens.value);
     syncUrl();
     renderCompare();
   });
-  els.retryBtn.addEventListener('click', () => loadData());
-
+  on(els.retryBtn, 'click', () => loadData());
 }
-
 function parseTokenInput(value) {
   const n = Number(value);
   return Number.isFinite(n) && n >= 0 ? n : 0;
@@ -328,9 +345,22 @@ async function loadData() {
   showError(false);
   try {
     const res = await fetch('assets/models.json', { cache: 'no-store' });
-    if (!res.ok) throw new Error(`加载数据失败：HTTP ${res.status}`);
+    if (!res.ok) throw new Error(`Failed to load data: HTTP ${res.status}`);
     const json = await res.json();
     state.dataset = json;
+    const pageUrls = new Map();
+    try {
+      const pageRes = await fetch('assets/model-pages.json', { cache: 'no-store' });
+      if (pageRes.ok) {
+        const manifest = await pageRes.json();
+        for (const page of manifest.pages || []) {
+          if (page && page.id && page.url) pageUrls.set(page.id, page.url);
+        }
+      }
+    } catch {
+      // Model detail pages are optional; keep external OpenRouter links.
+    }
+    state.modelPageUrls = pageUrls;
     const knownIds = new Set((json.models || []).map((m) => m.id));
     state.compareIds = state.compareIds.filter((id) => knownIds.has(id)).slice(0, MAX_COMPARE);
     syncUrl();
@@ -343,8 +373,8 @@ async function loadData() {
 }
 
 function showError(show) {
-  els.loadError.hidden = !show;
-  els.content.hidden = show;
+  if (els.loadError) els.loadError.hidden = !show;
+  if (els.content) els.content.hidden = show;
 }
 
 function getSource(dataset, id) {
@@ -391,9 +421,14 @@ function setSectionStatus(el, sources) {
     return;
   }
   const detail = stale
-    .map((s) => `${s.name} 上次成功更新 ${s.fetchedAt ? formatDateTime(s.fetchedAt) : '无'}`)
-    .join('；');
-  el.textContent = `数据陈旧 · ${detail}`;
+    .map((s) =>
+      T('sources.staleDetail', {
+        name: s.name,
+        time: s.fetchedAt ? formatDateTime(s.fetchedAt) : T('sources.never'),
+      }),
+    )
+    .join('; ');
+  el.textContent = T('sources.staleSummary', { detail });
   el.hidden = false;
 }
 
@@ -415,12 +450,13 @@ function renderAll() {
 }
 
 function renderRankingTabs() {
+  if (!els.rankingTabs || !els.rankingList) return;
   clearElement(els.rankingTabs);
   for (const board of RANKING_BOARDS) {
     const btn = document.createElement('button');
     btn.type = 'button';
     btn.className = 'chip';
-    btn.textContent = board.label;
+    btn.textContent = T(board.labelKey);
     btn.setAttribute('role', 'tab');
     btn.setAttribute('aria-selected', String(board.key === state.rankingKey));
     if (board.key === state.rankingKey) btn.classList.add('active');
@@ -438,20 +474,33 @@ function rankingMetric(key, model) {
   switch (key) {
     case 'usage':
       return model.usage
-        ? `${formatTokens(model.usage.tokens)} tokens · ${formatCount(model.usage.requests)} 请求`
-        : '暂无数据';
+        ? T('ranking.metric.usage', {
+            tokens: formatTokens(model.usage.tokens),
+            requests: formatCount(model.usage.requests),
+          })
+        : T('ranking.metric.noUsage');
     case 'lowPrice':
-      return `混合价 ${formatPrice(model.pricing.blendedPerM)} / 1M · 输入 ${formatPrice(model.pricing.inputPerM)} · 输出 ${formatPrice(model.pricing.outputPerM)}`;
+      return T('ranking.metric.lowPrice', {
+        blended: formatPrice(model.pricing.blendedPerM),
+        input: formatPrice(model.pricing.inputPerM),
+        output: formatPrice(model.pricing.outputPerM),
+      });
     case 'free':
-      return `免费 · ${model.usage ? `${formatTokens(model.usage.tokens)} tokens` : '暂无用量'}`;
+      return model.usage
+        ? T('ranking.metric.free', { tokens: formatTokens(model.usage.tokens) })
+        : T('ranking.metric.freeNoUsage');
     case 'longContext':
-      return `${formatTokens(model.contextLength)} 上下文`;
+      return T('ranking.metric.longContext', { context: formatTokens(model.contextLength) });
     case 'newest':
-      return `发布于 ${model.created || '—'}`;
+      return T('ranking.metric.newest', { date: model.created || '—' });
     case 'intelligence':
-      return `AA 智能指数 ${formatScore(model.benchmarks?.intelligenceIndex)}`;
+      return T('ranking.metric.intelligence', {
+        score: formatScore(model.benchmarks?.intelligenceIndex),
+      });
     case 'coding':
-      return `AA 编程代理指数 ${formatScore(model.benchmarks?.codingAgentIndex)}`;
+      return T('ranking.metric.coding', {
+        score: formatScore(model.benchmarks?.codingAgentIndex),
+      });
     default:
       return '';
   }
@@ -462,18 +511,25 @@ function formatScore(value) {
   return Number.isInteger(value) ? String(value) : value.toFixed(1);
 }
 
+function modelLinkAttrs(model) {
+  const pageUrl = state.modelPageUrls.get(model.id);
+  if (pageUrl) return { href: pageUrl.replace(/^\//, ''), external: false };
+  return { href: model.url, external: true };
+}
+
 function renderRankings() {
+  if (!els.rankingList) return;
   const dataset = state.dataset;
   const models = new Map((dataset.models || []).map((m) => [m.id, m]));
   const ids = (dataset.rankings && dataset.rankings[state.rankingKey]) || [];
   const board = RANKING_BOARDS.find((b) => b.key === state.rankingKey);
-  if (els.rankingNote) els.rankingNote.textContent = board?.note || '';
+  if (els.rankingNote) els.rankingNote.textContent = board ? T(board.noteKey) : '';
   clearElement(els.rankingList);
 
   if (ids.length === 0) {
     const li = document.createElement('li');
     li.className = 'empty-item';
-    li.textContent = '暂无榜单数据。';
+    li.textContent = T('ranking.empty');
     els.rankingList.appendChild(li);
     return;
   }
@@ -494,9 +550,12 @@ function renderRankings() {
     main.className = 'ranking-main';
     const link = document.createElement('a');
     link.className = 'ranking-name';
-    link.href = model.url;
-    link.target = '_blank';
-    link.rel = 'noopener';
+    const linkAttrs = modelLinkAttrs(model);
+    link.href = linkAttrs.href;
+    if (linkAttrs.external) {
+      link.target = '_blank';
+      link.rel = 'noopener';
+    }
     link.textContent = model.name;
     const meta = document.createElement('div');
     meta.className = 'ranking-meta';
@@ -517,6 +576,7 @@ function renderRankings() {
 }
 
 function renderOpenSource() {
+  if (!els.openSourceList) return;
   const dataset = state.dataset;
   const items = new Map((dataset.openSourceTrending || []).map((item) => [item.id, item]));
   const ids = (dataset.rankings && dataset.rankings.openSourceTrending) || [];
@@ -525,7 +585,7 @@ function renderOpenSource() {
   if (ids.length === 0) {
     const li = document.createElement('li');
     li.className = 'empty-item';
-    li.textContent = '暂无开源趋势数据。';
+    li.textContent = T('oss.empty');
     els.openSourceList.appendChild(li);
     return;
   }
@@ -553,9 +613,13 @@ function renderOpenSource() {
     const meta = document.createElement('div');
     meta.className = 'os-meta';
     const pipeline = item.pipelineTag ? ` · ${item.pipelineTag}` : '';
-    meta.textContent =
-      `${item.author} · 赞 ${formatCount(item.likes)} · 下载 ${formatCount(item.downloads)}` +
-      `${pipeline} · 更新 ${formatDateTime(item.lastModified)}`;
+    meta.textContent = T('oss.meta', {
+      author: item.author,
+      likes: formatCount(item.likes),
+      downloads: formatCount(item.downloads),
+      pipeline,
+      date: formatDateTime(item.lastModified),
+    });
     main.appendChild(link);
     main.appendChild(meta);
 
@@ -567,6 +631,7 @@ function renderOpenSource() {
 }
 
 function renderSources() {
+  if (!els.updatedAt || !els.sourceList) return;
   const dataset = state.dataset;
   els.updatedAt.textContent = formatDateTime(dataset.updatedAt);
   els.updatedAt.setAttribute('datetime', dataset.updatedAt || '');
@@ -584,13 +649,15 @@ function renderSources() {
     li.appendChild(link);
 
     const time = document.createElement('span');
-    time.textContent = source.fetchedAt ? `更新于 ${formatDateTime(source.fetchedAt)}` : '无历史数据';
+    time.textContent = source.fetchedAt
+      ? T('sources.updated', { time: formatDateTime(source.fetchedAt) })
+      : T('sources.noHistory');
     li.appendChild(time);
 
     if (source.status === 'stale') {
       const stale = document.createElement('span');
       stale.className = 'source-stale';
-      stale.textContent = '数据陈旧';
+      stale.textContent = T('sources.stale');
       li.appendChild(stale);
     }
 
@@ -638,13 +705,14 @@ function renderCompare() {
   const byId = new Map((dataset.models || []).map((m) => [m.id, m]));
   const models = state.compareIds.map((id) => byId.get(id)).filter(Boolean);
   state.compareIds = models.map((m) => m.id);
-  if (els.compareCount) els.compareCount.textContent = `已选 ${models.length} / ${MAX_COMPARE}`;
+  if (els.compareCount)
+    els.compareCount.textContent = T('compare.selected', { n: models.length, max: MAX_COMPARE });
   clearElement(els.compareGrid);
 
   if (models.length === 0) {
     const empty = document.createElement('div');
     empty.className = 'empty-item';
-    empty.textContent = '还没有选择模型。在下方模型表点击「+ 对比」添加，最多 4 个。';
+    empty.textContent = T('compare.empty');
     els.compareGrid.appendChild(empty);
     return;
   }
@@ -666,9 +734,12 @@ function renderCompare() {
     const heading = document.createElement('div');
     const link = document.createElement('a');
     link.className = 'compare-name';
-    link.href = model.url;
-    link.target = '_blank';
-    link.rel = 'noopener';
+    const linkAttrs = modelLinkAttrs(model);
+    link.href = linkAttrs.href;
+    if (linkAttrs.external) {
+      link.target = '_blank';
+      link.rel = 'noopener';
+    }
     link.textContent = model.name;
     const sub = document.createElement('div');
     sub.className = 'compare-sub';
@@ -679,7 +750,7 @@ function renderCompare() {
     const remove = document.createElement('button');
     remove.type = 'button';
     remove.className = 'compare-remove';
-    remove.textContent = '移除';
+    remove.textContent = T('compare.remove');
     remove.addEventListener('click', () => toggleCompare(model.id));
     head.appendChild(heading);
     head.appendChild(remove);
@@ -688,25 +759,25 @@ function renderCompare() {
     if (costs[index] === minCost) {
       const badge = document.createElement('span');
       badge.className = 'compare-badge';
-      badge.textContent = '最低成本';
+      badge.textContent = T('compare.best');
       card.appendChild(badge);
     }
 
     const tags = [];
-    if (isFreeModel(model)) tags.push('免费');
-    if (model.isOpenWeights) tags.push('开源权重');
-    if (model.supportsTools) tags.push('工具调用');
-    if (model.supportsReasoning) tags.push('推理');
+    if (isFreeModel(model)) tags.push(T('tag.free'));
+    if (model.isOpenWeights) tags.push(T('tag.openWeights'));
+    if (model.supportsTools) tags.push(T('tag.toolCalls'));
+    if (model.supportsReasoning) tags.push(T('tag.reasoning'));
 
     const metrics = [
-      ['输入价 / 1M', formatPrice(model.pricing.inputPerM)],
-      ['输出价 / 1M', formatPrice(model.pricing.outputPerM)],
-      ['混合价 / 1M', formatPrice(model.pricing.blendedPerM)],
-      ['上下文', formatTokens(model.contextLength)],
-      ['AI 能力指数', formatScore(model.benchmarks?.intelligenceIndex)],
-      ['编程能力指数', formatScore(model.benchmarks?.codingAgentIndex)],
-      ['输入模态', (model.inputModalities || []).join(' / ') || '—'],
-      ['标签', tags.join(' / ') || '—'],
+      [T('compare.metric.inputPrice'), formatPrice(model.pricing.inputPerM)],
+      [T('compare.metric.outputPrice'), formatPrice(model.pricing.outputPerM)],
+      [T('compare.metric.blendedPrice'), formatPrice(model.pricing.blendedPerM)],
+      [T('compare.metric.context'), formatTokens(model.contextLength)],
+      [T('compare.metric.intelligence'), formatScore(model.benchmarks?.intelligenceIndex)],
+      [T('compare.metric.coding'), formatScore(model.benchmarks?.codingAgentIndex)],
+      [T('compare.metric.modalities'), (model.inputModalities || []).join(' / ') || '—'],
+      [T('compare.metric.tags'), tags.join(' / ') || '—'],
     ];
     const metricsEl = document.createElement('div');
     metricsEl.className = 'compare-metrics';
@@ -729,7 +800,7 @@ function renderCompare() {
     costEl.className = 'compare-cost';
     const costLabel = document.createElement('div');
     costLabel.className = 'label';
-    costLabel.textContent = `预估成本（输入 ${inTokens}M / 输出 ${outTokens}M）`;
+    costLabel.textContent = T('compare.costLabel', { in: inTokens, out: outTokens });
     const costValue = document.createElement('div');
     costValue.className = 'value';
     costValue.textContent = formatCost(costs[index]);
@@ -766,6 +837,7 @@ function animateStat(el, target, reduceMotion) {
 }
 
 function renderHeroStats() {
+  if (!els.statModels && !els.statProviders && !els.statFree && !els.statOpen) return;
   const models = Array.isArray(state.dataset?.models) ? state.dataset.models : [];
   const providers = new Set(models.map((m) => m.provider));
   const free = models.filter(isFreeModel).length;
@@ -843,8 +915,9 @@ function getFilteredModels() {
 }
 
 function renderModels() {
+  if (!els.modelsTableBody || !els.resultCount) return;
   const list = getFilteredModels();
-  els.resultCount.textContent = `共 ${list.length} 个模型`;
+  els.resultCount.textContent = T('results.count', { n: list.length });
   clearElement(els.modelsTableBody);
 
   if (list.length === 0) {
@@ -854,8 +927,8 @@ function renderModels() {
     td.colSpan = 7;
     td.textContent =
       state.favoriteOnly && state.favorites.size === 0
-        ? '还没有收藏模型，点击模型行里的 ☆ 收藏。'
-        : '没有匹配的模型，请调整搜索或筛选条件。';
+        ? T('empty.noFavorites')
+        : T('empty.noMatches');
     tr.appendChild(td);
     els.modelsTableBody.appendChild(tr);
     return;
@@ -866,13 +939,16 @@ function renderModels() {
     const tr = document.createElement('tr');
 
     const modelTd = document.createElement('td');
-    modelTd.setAttribute('data-label', '模型');
+    modelTd.setAttribute('data-label', T('table.model'));
     const modelCell = document.createElement('div');
     const link = document.createElement('a');
     link.className = 'model-name';
-    link.href = model.url;
-    link.target = '_blank';
-    link.rel = 'noopener';
+    const linkAttrs = modelLinkAttrs(model);
+    link.href = linkAttrs.href;
+    if (linkAttrs.external) {
+      link.target = '_blank';
+      link.rel = 'noopener';
+    }
     link.textContent = model.name;
     const idEl = document.createElement('div');
     idEl.className = 'model-id';
@@ -887,9 +963,11 @@ function renderModels() {
     favBtn.type = 'button';
     const isFav = state.favorites.has(model.id);
     favBtn.className = isFav ? 'row-btn active' : 'row-btn';
-    favBtn.textContent = isFav ? '★ 已收藏' : '☆ 收藏';
+    favBtn.textContent = isFav ? T('action.favorited') : T('action.favorite');
     favBtn.setAttribute('aria-pressed', String(isFav));
-    favBtn.setAttribute('aria-label', isFav ? `取消收藏 ${model.name}` : `收藏 ${model.name}`);
+    favBtn.setAttribute('aria-label', isFav
+      ? T('action.unfavoriteLabel', { name: model.name })
+      : T('action.favoriteLabel', { name: model.name }));
     favBtn.addEventListener('click', () => toggleFavorite(model.id));
 
     const cmpBtn = document.createElement('button');
@@ -897,9 +975,13 @@ function renderModels() {
     const inCompare = state.compareIds.includes(model.id);
     const compareFull = state.compareIds.length >= MAX_COMPARE;
     cmpBtn.className = inCompare ? 'row-btn active' : 'row-btn';
-    cmpBtn.textContent = inCompare ? '✓ 已选对比' : '+ 对比';
+    cmpBtn.textContent = inCompare ? T('action.compared') : T('action.compare');
     cmpBtn.disabled = !inCompare && compareFull;
-    cmpBtn.title = cmpBtn.disabled ? '最多对比 4 个模型' : inCompare ? '移出对比' : '加入对比';
+    cmpBtn.title = cmpBtn.disabled
+      ? T('action.maxCompareTitle')
+      : inCompare
+        ? T('action.removeCompareTitle')
+        : T('action.addCompareTitle');
     cmpBtn.addEventListener('click', () => toggleCompare(model.id));
 
     actions.appendChild(favBtn);
@@ -909,29 +991,29 @@ function renderModels() {
     tr.appendChild(modelTd);
 
     const providerTd = document.createElement('td');
-    providerTd.setAttribute('data-label', '提供商');
+    providerTd.setAttribute('data-label', T('table.provider'));
     providerTd.textContent = model.provider;
     tr.appendChild(providerTd);
 
     const inputTd = document.createElement('td');
-    inputTd.setAttribute('data-label', '输入价 / 1M');
+    inputTd.setAttribute('data-label', T('table.inputPrice'));
     inputTd.className = 'price';
     inputTd.textContent = formatPrice(model.pricing.inputPerM);
     tr.appendChild(inputTd);
 
     const outputTd = document.createElement('td');
-    outputTd.setAttribute('data-label', '输出价 / 1M');
+    outputTd.setAttribute('data-label', T('table.outputPrice'));
     outputTd.className = 'price';
     outputTd.textContent = formatPrice(model.pricing.outputPerM);
     tr.appendChild(outputTd);
 
     const contextTd = document.createElement('td');
-    contextTd.setAttribute('data-label', '上下文');
+    contextTd.setAttribute('data-label', T('table.context'));
     contextTd.textContent = formatTokens(model.contextLength);
     tr.appendChild(contextTd);
 
     const capabilityTd = document.createElement('td');
-    capabilityTd.setAttribute('data-label', '能力 AI / 编程');
+    capabilityTd.setAttribute('data-label', T('table.capability'));
     capabilityTd.className = 'capability';
     capabilityTd.title = 'Artificial Analysis Intelligence Index / Coding Agent Index';
     capabilityTd.textContent =
@@ -939,7 +1021,7 @@ function renderModels() {
     tr.appendChild(capabilityTd);
 
     const tagsTd = document.createElement('td');
-    tagsTd.setAttribute('data-label', '模态 / 标签');
+    tagsTd.setAttribute('data-label', T('table.tags'));
     const cellTags = document.createElement('div');
     cellTags.className = 'cell-tags';
     const modalities = document.createElement('span');
@@ -948,10 +1030,10 @@ function renderModels() {
     cellTags.appendChild(modalities);
 
     const tags = [];
-    if (isFreeModel(model)) tags.push(['免费', 'free']);
-    if (model.isOpenWeights) tags.push(['开源', 'open']);
-    if (model.supportsTools) tags.push(['工具', 'tools']);
-    if (model.supportsReasoning) tags.push(['推理', 'reasoning']);
+    if (isFreeModel(model)) tags.push([T('tag.free'), 'free']);
+    if (model.isOpenWeights) tags.push([T('tag.open'), 'open']);
+    if (model.supportsTools) tags.push([T('tag.tools'), 'tools']);
+    if (model.supportsReasoning) tags.push([T('tag.reasoning'), 'reasoning']);
     for (const [label, cls] of tags) {
       const tag = document.createElement('span');
       tag.className = `tag ${cls}`;

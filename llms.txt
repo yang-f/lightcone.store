@@ -2,9 +2,13 @@
 
 > 面向开发者的 AI 模型索引：自动更新模型目录、API 价格、上下文长度、用量与事实榜单。
 
-主页: https://lightcone.store/
+主页（榜单）: https://lightcone.store/
+模型页（列表 + 对比 + 成本计算）: https://lightcone.store/models.html
+开源趋势页: https://lightcone.store/open-source.html
 AI 新闻页: https://lightcone.store/news.html
 模型数据（JSON）: https://lightcone.store/assets/models.json
+模型详情页清单（JSON）: https://lightcone.store/assets/model-pages.json
+模型详情页: https://lightcone.store/models/<slug>.html
 每日 AI 新闻（JSON）: https://lightcone.store/assets/news.json
 新闻归档索引: https://lightcone.store/assets/news-index.json
 新闻归档文件: https://lightcone.store/assets/news/YYYY-MM-DD.json
@@ -32,5 +36,5 @@ AI 新闻页: https://lightcone.store/news.html
 - models[]: id, name, provider, url, created, contextLength, maxOutput, inputModalities, outputModalities, pricing{inputPerM, outputPerM, cacheReadPerM, blendedPerM}, isOpenWeights, supportsTools, supportsReasoning, benchmarks{intelligenceIndex, codingAgentIndex}|null, usage{tokens, requests}|null
 - sources[]: id, name, url, fetchedAt, status（ok 或 stale）
 - updatedAt / usageWindow / openSourceTrending / rankings
-- 每日通过 GitHub Actions 自动抓取、校验并更新；sources[].fetchedAt 与 status 表示各来源数据的新旧与陈旧回退状态。
-- news.json / 每日归档包含经 OpenCode 免费模型翻译并总结的中文标题、摘要与分类（mode 为 opencode；本地设置 NEWS_SKIP_OPENCODE=1 时可能为 fallback 原始 RSS；自动流程失败时保留旧数据）。
+- 每 3 小时通过 GitHub Actions 自动抓取、校验并更新，并重建 Top 100 模型英文静态详情页（价格、上下文、能力指数、相似模型对比、FAQ），全部收录于 sitemap.xml；sources[].fetchedAt 与 status 表示各来源数据的新旧与陈旧回退状态。
+- news.json / 每日归档包含原始英文 title/summaryEn 以及 OpenCode 生成的中文 titleZh/summaryZh/category（mode=opencode；默认英文界面使用 title/summaryEn，中文界面使用 titleZh/summaryZh）。

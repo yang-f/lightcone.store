@@ -4,9 +4,15 @@
 
 # LightCone — 开发者 AI 模型索引
 
-纯静态站点（GitHub Pages）：自动抓取并展示 OpenRouter 上的模型目录、API 价格、上下文长度与事实榜单，以及 Hugging Face 开源模型趋势。每天由 GitHub Actions 定时更新数据，无需后端与数据库。
+纯静态站点（GitHub Pages）：自动抓取并展示 OpenRouter 上的模型目录、API 价格、上下文长度与事实榜单，以及 Hugging Face 开源模型趋势。每 3 小时由 GitHub Actions 定时更新数据并重建静态模型详情页，无需后端与数据库。
 
 支持模型收藏（localStorage）、最多 4 个模型并排对比与按 token 量估算成本、Artificial Analysis 能力/编程榜，以及将搜索、筛选、排序和对比状态同步到 URL 方便分享。
+
+站点按导航拆分为独立页面：首页 `/` 默认展示榜单，`models.html` 合并模型列表与对比/成本计算，`open-source.html` 展示开源趋势，`news.html` 展示 AI 新闻。
+
+界面支持中英文切换，默认英文，偏好保存在 `localStorage`（`lightcone.lang`）。
+
+为 Top 100 热门模型自动生成静态 SEO 详情页（`/models/<slug>.html`），包含价格表、成本示例、能力指数、相似模型对比与 FAQ，支持中英文切换，并加入 `sitemap.xml`；首页模型名优先链接到对应详情页。
 
 独立「AI 新闻」标签页（`news.html`）：GitHub Actions 抓取多个公开 RSS 源，调用免费 OpenCode 模型生成中文标题与摘要，并以轮播 + 要闻列表展示，支持按日期查看历史归档 `assets/news/YYYY-MM-DD.json`（依次尝试多个免费 OpenCode 模型；全部失败时保留旧数据，不发布英文原文）。
 
@@ -18,15 +24,20 @@
 
 ```
 .
-├── index.html                     # 模型索引主页（榜单、对比、模型表、开源趋势）
-├── news.html                      # AI 新闻标签页（轮播 + 归档）
+├── index.html                     # 首页：Hero + 默认榜单
+├── models.html                    # 模型页：对比/成本计算 + 模型列表
+├── open-source.html               # 开源趋势页
+├── news.html                      # AI 新闻页（轮播 + 归档）
+├── models/                        # 自动生成的 Top 100 模型详情页（英文 SEO）
 ├── robots.txt                     # 爬虫规则与 sitemap 地址
-├── sitemap.xml                    # 由更新脚本自动维护 lastmod
+├── sitemap.xml                    # 由更新/构建脚本自动维护
 ├── assets/
 │   ├── app.js                     # 原生 JS：主题、加载、筛选、排序、对比、榜单渲染
 │   ├── news.js                    # AI 新闻轮播与历史归档
 │   ├── styles.css                 # 样式（深浅色主题、响应式卡片表格）
 │   ├── models.json                # 由脚本生成的数据文件
+│   ├── model-pages.json           # 已生成模型详情页清单（id → slug/url）
+│   ├── model.js                   # 模型详情页主题切换
 │   ├── news.json                  # 当天 AI 新闻（含中文摘要）
 │   ├── news-index.json            # 新闻归档日期索引
 │   ├── news/YYYY-MM-DD.json       # 每日新闻归档
@@ -36,15 +47,17 @@
 │   ├── og-image.png               # 1200×630 社交分享图
 ├── scripts/
 │   ├── update-models.mjs          # 抓取三个公开数据源并写入 assets/models.json
+│   ├── build-model-pages.mjs      # 生成 Top 100 模型详情页、清单与 sitemap
 │   ├── update-news.mjs            # 抓取 RSS、调用 OpenCode 生成中文新闻摘要并归档
 │   └── lib/
 │       ├── models.mjs             # 归一化、价格换算、用量聚合
 │       ├── rankings.mjs           # 榜单计算
 │       ├── dataset.mjs            # 数据集组装、陈旧回退与校验
 │       ├── news.mjs               # RSS/Atom 解析、去重、OpenCode 输出解析
+│       ├── sitemap.mjs            # sitemap 生成（首页、新闻页、模型详情页）
 │       └── *.test.mjs             # node:test 单元测试
 ├── .github/workflows/
-│   ├── update-models.yml          # 每日定时更新模型数据并自动提交
+│   ├── update-models.yml          # 每 3 小时更新模型数据、重建详情页并自动提交
 │   └── update-news.yml            # 每日定时更新 AI 新闻并自动提交
 ├── llms.txt
 └── README.md
@@ -85,9 +98,11 @@ python3 -m http.server 4173
 
 ```bash
 node scripts/update-models.mjs
+node scripts/build-model-pages.mjs
 ```
 
 - 数据内容无变化时不改写文件；有变化时先写 `assets/models.json.tmp` 再原子替换。
+- `build-model-pages.mjs` 每次按最新 `assets/models.json` 重新生成 Top 100 模型详情页、`assets/model-pages.json` 与 `sitemap.xml`（清理已不再入选的旧页面）。
 - 失败时非零退出且不改文件。
 
 ## 测试
@@ -113,10 +128,11 @@ node scripts/update-news.mjs
 
 ## 自动更新与部署
 
-`.github/workflows/update-models.yml` 每天 UTC 02:15（北京时间 10:15）运行，也支持手动 `workflow_dispatch`：
+`.github/workflows/update-models.yml` 每 3 小时运行一次，也支持手动 `workflow_dispatch`：
 
 1. 运行单元测试；
-2. 运行 `node scripts/update-models.mjs`；
-3. 若 `assets/models.json` 有变化，由 `github-actions[bot]` 提交并推送到默认分支，GitHub Pages 随分支更新自动部署。
+2. 运行 `node scripts/update-models.mjs` 抓取最新模型数据；
+3. 运行 `node scripts/build-model-pages.mjs` 重建 Top 100 模型详情页并更新 sitemap；
+4. 若 `assets/models.json`、`assets/model-pages.json`、`models/` 或 `sitemap.xml` 有变化，由 `github-actions[bot]` 提交并推送到默认分支，GitHub Pages 随分支更新自动部署。
 
 仓库保持 public 时，standard GitHub-hosted runner 免费；workflow 使用 `GITHUB_TOKEN`（`contents: write`），不保存 artifacts。

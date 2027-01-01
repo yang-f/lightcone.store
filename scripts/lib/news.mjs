@@ -297,6 +297,7 @@ export function parseTranslationOutput(stdout, candidates, { maxItems = 8 } = {}
       url: source.url,
       source: source.source,
       publishedAt: source.publishedAt,
+      summaryEn: (source.summary || '').slice(0, 600),
     });
     if (items.length >= maxItems) break;
   }
@@ -337,6 +338,7 @@ export function buildFallbackItems(candidates, { maxItems = 8 } = {}) {
     url: item.url,
     source: item.source,
     publishedAt: item.publishedAt,
+    summaryEn: (item.summary || item.title).slice(0, 600),
   }));
 }
 
@@ -376,6 +378,9 @@ export function validateNewsDataset(dataset) {
     urls.add(item.url);
     assert(typeof item.publishedAt === 'string' && !Number.isNaN(Date.parse(item.publishedAt)), 'news item.publishedAt invalid');
     assert(typeof item.category === 'string' && item.category.length > 0, 'news item.category invalid');
+    if (item.summaryEn !== undefined) {
+      assert(typeof item.summaryEn === 'string', 'news item.summaryEn invalid');
+    }
   }
   return true;
 }

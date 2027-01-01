@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-25YLPBS239"></script>
@@ -12,8 +12,8 @@
     <!-- End Google tag (gtag.js) -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="LightCone 开发者 AI 模型索引：自动更新 OpenRouter 模型价格、上下文长度、能力榜、编程榜、用量热度与开源趋势，支持模型对比、成本估算、收藏和分享。">
-    <meta name="keywords" content="AI模型价格,大模型定价,API定价,模型对比,AI成本计算,模型榜单,能力榜,编程榜,Artificial Analysis,OpenRouter,开发者AI索引,上下文长度,开源模型">
+    <meta name="description" content="Daily updated AI model rankings and LLM leaderboards: Artificial Analysis intelligence and coding indices, OpenRouter usage heat, cheapest API pricing, free models, long context, and newest releases.">
+    <meta name="keywords" content="AI模型榜单,大模型排行榜,AI能力榜,AI编程榜,用量热度榜,免费模型榜,长上下文模型,AI model rankings,AI model rankings 2026,LLM leaderboard,LLM leaderboard coding,AI coding leaderboard,Artificial Analysis,OpenRouter rankings,cheapest LLM API,free LLM API,long context LLM,AI model benchmark,AI model leaderboard">
     <meta name="author" content="LightCone">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="color-scheme" content="light">
@@ -27,86 +27,119 @@
             } catch (e) {}
         })();
     </script>
-    <meta property="og:title" content="LightCone AI 模型索引 - 模型价格、能力榜与成本对比">
-    <meta property="og:description" content="自动更新的开发者 AI 模型索引：模型价格、上下文长度、能力榜与编程榜、用量热度、模型对比与成本估算。">
+    <script>
+        (function () {
+            var modelKeys = ['q', 'search', 'modality', 'sort', 'open', 'free', 'tools', 'reasoning', 'fav', 'compare', 'tin', 'tout'];
+            var params = new URLSearchParams(window.location.search);
+            var hasModelParams = modelKeys.some(function (key) { return params.has(key); });
+            var hash = window.location.hash;
+            if (hasModelParams) {
+                window.location.replace('models.html' + window.location.search + (hash === '#compare' ? hash : ''));
+            } else if (hash === '#models' || hash === '#compare') {
+                window.location.replace('models.html' + window.location.search + hash);
+            } else if (hash === '#open-source') {
+                window.location.replace('open-source.html' + window.location.search);
+            }
+        })();
+    </script>
+    <meta property="og:title" content="AI Model Rankings & LLM Leaderboards 2026">
+    <meta property="og:description" content="Daily updated AI model rankings and LLM leaderboards: intelligence, coding, usage heat, price, free models, context length, and newest releases.">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="LightCone">
-    <meta property="og:locale" content="zh_CN">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="zh_CN">
     <link rel="canonical" href="https://lightcone.store/">
     <meta property="og:url" content="https://lightcone.store/">
     <meta property="og:image" content="https://lightcone.store/assets/og-image.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:type" content="image/png">
-    <meta property="og:image:alt" content="LightCone AI 模型索引 — 光锥之内就是命运">
+    <meta property="og:image:alt" content="LightCone AI Model Rankings and LLM Leaderboards">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="LightCone AI 模型索引 - 模型价格、能力榜与成本对比">
-    <meta name="twitter:description" content="自动更新的开发者 AI 模型索引：价格、能力榜、模型对比与成本估算。">
+    <meta name="twitter:title" content="AI Model Rankings & LLM Leaderboards 2026">
+    <meta name="twitter:description" content="Daily updated AI model rankings and LLM leaderboards: intelligence, coding, usage heat, pricing, free models, context, and newest releases.">
     <meta name="twitter:image" content="https://lightcone.store/assets/og-image.png">
-    <meta name="twitter:image:alt" content="LightCone AI 模型索引 — 光锥之内就是命运">
+    <meta name="twitter:image:alt" content="LightCone AI Model Rankings and LLM Leaderboards">
+    <link rel="alternate" hreflang="en" href="https://lightcone.store/">
     <link rel="alternate" hreflang="zh-CN" href="https://lightcone.store/">
     <link rel="alternate" hreflang="x-default" href="https://lightcone.store/">
     <link rel="alternate" type="application/json" href="/assets/models.json" title="LightCone AI 模型数据">
     <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
-    <title>LightCone AI 模型索引 - 模型价格、能力榜与成本对比</title>
+    <title>AI Model Rankings & LLM Leaderboards 2026 | LightCone</title>
     <link rel="icon" href="/assets/favicon.svg?v=term3" type="image/svg+xml">
     <link rel="alternate icon" href="/favicon.ico?v=term3">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=term3">
     <link rel="preload" as="fetch" href="assets/models.json" crossorigin="anonymous">
-    <link rel="stylesheet" href="assets/styles.css?v=20261231-term14">
+    <link rel="stylesheet" href="assets/styles.css?v=split1">
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "WebSite",
-          "@id": "https://lightcone.store/#website",
-          "name": "LightCone AI 模型索引",
-          "alternateName": "LightCone",
-          "description": "自动更新的开发者 AI 模型价格、上下文、能力榜、模型对比与成本估算索引",
-          "url": "https://lightcone.store/",
-          "inLanguage": "zh-CN",
-          "publisher": {
-            "@id": "https://lightcone.store/#organization"
-          },
-          "potentialAction": {
-            "@type": "SearchAction",
-            "target": {
-              "@type": "EntryPoint",
-              "urlTemplate": "https://lightcone.store/?q={search_term_string}"
-            },
-            "query-input": "required name=search_term_string"
-          }
+      "@type": "WebSite",
+      "@id": "https://lightcone.store/#website",
+      "name": "LightCone AI 模型索引",
+      "alternateName": "LightCone",
+      "description": "Daily updated AI model rankings and LLM leaderboards: intelligence, coding, usage heat, pricing, free models, context length, and newest releases.",
+      "url": "https://lightcone.store/",
+      "inLanguage": [
+        "en",
+        "zh-CN"
+      ],
+      "publisher": {
+        "@id": "https://lightcone.store/#organization"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://lightcone.store/models.html?q={search_term_string}"
         },
-        {
-          "@type": "Organization",
-          "@id": "https://lightcone.store/#organization",
-          "name": "LightCone",
-          "url": "https://lightcone.store/",
-          "logo": "https://lightcone.store/assets/logo.svg"
-        },
-        {
-          "@type": "Dataset",
-          "@id": "https://lightcone.store/assets/models.json#dataset",
-          "name": "LightCone AI 模型索引数据",
-          "description": "自动更新的 AI 模型目录、API 价格、上下文长度、能力指数、用量热度与 Hugging Face 开源趋势数据。",
-          "url": "https://lightcone.store/assets/models.json",
-          "sameAs": "https://lightcone.store/",
-          "inLanguage": "zh-CN",
-          "isAccessibleForFree": true,
-          "keywords": ["AI 模型", "模型价格", "API 定价", "能力榜", "OpenRouter", "Hugging Face"],
-          "creator": {
-            "@id": "https://lightcone.store/#organization"
-          },
-          "dateModified": "2026-12-31",
-          "distribution": {
-            "@type": "DataDownload",
-            "contentUrl": "https://lightcone.store/assets/models.json",
-            "encodingFormat": "application/json"
-          }
-        }
-      ]
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://lightcone.store/#organization",
+      "name": "LightCone",
+      "url": "https://lightcone.store/",
+      "logo": "https://lightcone.store/assets/logo.svg"
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://lightcone.store/assets/models.json#dataset",
+      "name": "LightCone AI 模型索引数据",
+      "description": "Auto-updated AI model catalog with API pricing, context length, capability indices, usage heat, and Hugging Face open-source trending data.",
+      "url": "https://lightcone.store/assets/models.json",
+      "sameAs": "https://lightcone.store/",
+      "inLanguage": [
+        "en",
+        "zh-CN"
+      ],
+      "isAccessibleForFree": true,
+      "keywords": [
+        "AI model rankings",
+        "LLM leaderboard",
+        "LLM leaderboard coding",
+        "AI coding leaderboard",
+        "Artificial Analysis",
+        "OpenRouter rankings",
+        "cheapest LLM API",
+        "free LLM API",
+        "long context LLM"
+      ],
+      "creator": {
+        "@id": "https://lightcone.store/#organization"
+      },
+      "dateModified": "2027-01-01",
+      "distribution": {
+        "@type": "DataDownload",
+        "contentUrl": "https://lightcone.store/assets/models.json",
+        "encodingFormat": "application/json"
+      }
     }
+  ]
+}
     </script>
     <!-- Google Tag Manager -->
     <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -123,16 +156,16 @@
     <!-- End Google Tag Manager (noscript) -->
     <header class="site-header">
         <div class="container header-inner">
-            <h1 class="logo"><a class="logo-home" href="/" aria-label="返回 LightCone 首页"><img src="assets/logo.svg?v=term3" alt="LightCone logo" width="36" height="36" style="vertical-align:middle"> <span class="brand">LightCone</span></a></h1>
-            <nav class="site-nav" aria-label="页内导航">
-                <a href="#rankings">榜单</a>
-                <a href="#compare">对比</a>
-                <a href="#models">模型表</a>
-                <a href="#open-source">开源趋势</a>
-                <a href="news.html">AI 新闻</a>
+            <h1 class="logo"><a class="logo-home" href="/" aria-label="Back to LightCone home"><img src="assets/logo.svg?v=term3" alt="LightCone logo" width="36" height="36" style="vertical-align:middle"> <span class="brand">LightCone</span></a></h1>
+            <nav class="site-nav" aria-label="Page navigation">
+                <a href="/" class="active" aria-current="page" data-i18n="nav.rankings">Rankings</a>
+                <a href="/models.html" data-i18n="nav.models">Models</a>
+                <a href="/open-source.html" data-i18n="nav.oss">Open Source</a>
+                <a href="/news.html" data-i18n="nav.news">AI News</a>
             </nav>
             <div class="controls">
-                <button id="themeToggle" class="btn theme-toggle" type="button" aria-label="切换为黑色主题" title="切换黑白主题">☾</button>
+                <button id="langToggle" class="btn lang-toggle" type="button" aria-label="Switch to Chinese" title="Switch to Chinese">中文</button>
+                <button id="themeToggle" class="btn theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch to dark theme">☾</button>
                 <a class="btn" href="https://github.com/yang-f/lightcone.store" target="_blank" rel="noopener">GitHub</a>
             </div>
         </div>
@@ -141,140 +174,69 @@
     <main class="container">
         <section class="hero">
             <div class="hero-content">
-                <div class="hero-eyebrow"><span class="pulse-dot"></span> LIVE AI MODEL INDEX</div>
-                <h2 class="hero-title">LightCone <span class="hero-title-accent">AI 模型索引</span></h2>
-                <p class="hero-tagline">光锥之内就是命运 <span class="sep">·</span> 开发者 AI 模型的价格、上下文与用量全景</p>
-                <p class="hero-desc">自动更新最新模型、API 价格、上下文长度与事实榜单。</p>
-                <div class="hero-stats" aria-label="数据概览">
+                <div class="hero-eyebrow"><span class="pulse-dot"></span> <span data-i18n="hero.eyebrow">LIVE AI MODEL INDEX</span></div>
+                <h2 class="hero-title">LightCone <span class="hero-title-accent" data-i18n="hero.titleAccent">AI Model Index</span></h2>
+                <p class="hero-tagline"><span data-i18n="hero.tagline">Inside the light cone is destiny · AI model pricing, context, and usage for developers</span></p>
+                <p class="hero-desc" data-i18n="hero.desc">Automatically updated models, API pricing, context length, and factual rankings.</p>
+                <div class="hero-stats" aria-label="Data overview">
                     <div class="stat">
                         <span class="stat-value" id="statModels">—</span>
-                        <span class="stat-label">收录模型</span>
+                        <span class="stat-label" data-i18n="stat.models">Models</span>
                     </div>
                     <div class="stat">
                         <span class="stat-value" id="statProviders">—</span>
-                        <span class="stat-label">提供商</span>
+                        <span class="stat-label" data-i18n="stat.providers">Providers</span>
                     </div>
                     <div class="stat">
                         <span class="stat-value" id="statFree">—</span>
-                        <span class="stat-label">免费模型</span>
+                        <span class="stat-label" data-i18n="stat.free">Free models</span>
                     </div>
                     <div class="stat">
                         <span class="stat-value" id="statOpen">—</span>
-                        <span class="stat-label">开源权重</span>
+                        <span class="stat-label" data-i18n="stat.open">Open weights</span>
                     </div>
                 </div>
                 <div class="hero-meta">
-                    <span>数据更新于 <time id="updatedAt">—</time></span>
+                    <span><span data-i18n="hero.updated">Data updated</span> <time id="updatedAt">—</time></span>
                     <a class="hero-link" href="assets/models.json" target="_blank" rel="noopener">models.json ↗</a>
                 </div>
-                <ul id="sourceList" class="source-list" aria-label="数据来源"></ul>
+                <ul id="sourceList" class="source-list" aria-label="Data sources"></ul>
             </div>
         </section>
 
         <div id="loadError" class="error-panel" hidden>
-            <p>数据加载失败，请检查网络后重试。</p>
-            <button id="retryBtn" class="btn" type="button">重试</button>
+            <p data-i18n="error.loadFailed">Failed to load data. Check your connection and retry.</p>
+            <button id="retryBtn" class="btn" type="button" data-i18n="error.retry">Retry</button>
         </div>
 
         <div id="content">
             <section id="rankings" class="panel">
                 <div class="section-head">
-                    <h2>榜单</h2>
+                    <h2 data-i18n="rankings.title">AI Model Rankings &amp; Leaderboards</h2>
                     <span id="rankingStatus" class="status-badge" hidden></span>
                 </div>
-                <div id="rankingTabs" class="chips" role="tablist" aria-label="榜单切换"></div>
+                <div id="rankingTabs" class="chips" role="tablist" aria-label="Ranking boards"></div>
                 <p id="rankingNote" class="section-hint ranking-note"></p>
                 <ol id="rankingList" class="ranking-list"></ol>
-            </section>
-
-            <section id="compare" class="panel">
-                <div class="section-head">
-                    <h2>模型对比与成本估算</h2>
-                    <span id="compareCount" class="section-meta">已选 0 / 4</span>
-                </div>
-                <p class="section-hint">在下方模型表点击「+ 对比」添加最多 4 个模型，对比价格、上下文、能力指数并估算调用成本。</p>
-                <div class="cost-inputs">
-                    <label class="cost-field">输入 tokens（百万）
-                        <input id="costInputTokens" class="select" type="number" min="0" step="0.1" inputmode="decimal" value="1">
-                    </label>
-                    <label class="cost-field">输出 tokens（百万）
-                        <input id="costOutputTokens" class="select" type="number" min="0" step="0.1" inputmode="decimal" value="0.2">
-                    </label>
-                    <span class="section-hint cost-formula">估算成本 = 输入 tokens × 输入价 + 输出 tokens × 输出价（USD）</span>
-                </div>
-                <div id="compareGrid" class="compare-grid"></div>
-            </section>
-
-            <section id="models" class="panel">
-                <div class="section-head">
-                    <h2>模型与价格</h2>
-                    <span id="modelStatus" class="status-badge" hidden></span>
-                </div>
-                <p class="section-hint">价格单位：USD / 百万 token；混合价 = 0.75 × 输入价 + 0.25 × 输出价。能力指数来自 Artificial Analysis（部分模型有）。</p>
-                <div class="model-controls">
-                    <input id="modelSearch" class="search-input" type="search" placeholder="搜索模型名称、ID 或提供商…" aria-label="搜索模型">
-                    <div class="filters">
-                        <select id="modalitySelect" class="select" aria-label="输入模态">
-                            <option value="all">全部模态</option>
-                            <option value="text">文本输入</option>
-                            <option value="image">图像输入</option>
-                            <option value="audio">音频输入</option>
-                            <option value="video">视频输入</option>
-                        </select>
-                        <select id="sortSelect" class="select" aria-label="排序方式">
-                            <option value="usage">按用量热度排序</option>
-                            <option value="intelligence">按 AI 能力指数排序</option>
-                            <option value="coding">按编程能力指数排序</option>
-                            <option value="outputPrice">按输出价从低到高</option>
-                            <option value="inputPrice">按输入价从低到高</option>
-                            <option value="context">按上下文从大到小</option>
-                            <option value="newest">按发布时间从新到旧</option>
-                            <option value="name">按名称排序</option>
-                        </select>
-                        <label class="checkbox"><input id="openOnly" type="checkbox"> 开源权重</label>
-                        <label class="checkbox"><input id="freeOnly" type="checkbox"> 免费</label>
-                        <label class="checkbox"><input id="toolsOnly" type="checkbox"> 工具调用</label>
-                        <label class="checkbox"><input id="reasoningOnly" type="checkbox"> 推理</label>
-                        <label class="checkbox"><input id="favOnly" type="checkbox"> 仅看收藏</label>
-                    </div>
-                </div>
-                <div class="result-bar"><span id="resultCount">—</span></div>
-                <div class="table-wrap">
-                    <table class="models-table">
-                        <thead>
-                            <tr>
-                                <th>模型</th>
-                                <th>提供商</th>
-                                <th>输入价 / 1M</th>
-                                <th>输出价 / 1M</th>
-                                <th>上下文</th>
-                                <th>能力 AI / 编程</th>
-                                <th>模态 / 标签</th>
-                            </tr>
-                        </thead>
-                        <tbody id="modelsTableBody"></tbody>
-                    </table>
-                </div>
-            </section>
-
-            <section id="open-source" class="panel">
-                <div class="section-head">
-                    <h2>开源趋势</h2>
-                    <span id="openSourceStatus" class="status-badge" hidden></span>
-                </div>
-                <p class="section-hint">来自 Hugging Face 趋势榜（按 trendingScore 降序）。</p>
-                <ol id="openSourceList" class="os-list"></ol>
             </section>
         </div>
     </main>
 
     <footer class="site-footer">
         <div class="container">
-            <p>© 2026 LightCone · 数据来源：OpenRouter、Hugging Face · <a href="llms.txt">llms.txt</a></p>
+            <p><span data-i18n="footer.index">© 2026 LightCone · Sources: OpenRouter, Hugging Face</span> · <a href="llms.txt">llms.txt</a></p>
         </div>
     </footer>
 
-    <script src="assets/app.js?v=20261231-term14" defer></script>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p><span data-i18n="footer.index">© 2026 LightCone · Sources: OpenRouter, Hugging Face</span> · <a href="llms.txt">llms.txt</a></p>
+        </div>
+    </footer>
+
+    <script src="assets/i18n.js?v=en8" defer></script>
+    <script src="assets/app.js?v=split1" defer></script>
 </body>
 <!-- Deployed on GitHub Pages -->
 </html>

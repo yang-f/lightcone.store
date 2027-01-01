@@ -6,7 +6,17 @@ const newsState = {
   index: 0,
   timer: null,
   paused: false,
+  currentDataset: null,
 };
+
+const T = (key, vars) => (window.LightConeI18n ? window.LightConeI18n.t(key, vars) : key);
+const cat = (category) =>
+  window.LightConeI18n ? window.LightConeI18n.categoryLabel(category) : category;
+const currentLang = () => (window.LightConeI18n ? window.LightConeI18n.getLang() : 'en');
+const localizedTitle = (item) =>
+  currentLang() === 'zh' ? item.titleZh || item.title : item.title || item.titleZh;
+const localizedSummary = (item) =>
+  currentLang() === 'zh' ? item.summaryZh || '' : item.summaryEn || '';
 
 const els = {
   themeToggle: document.getElementById('themeToggle'),
@@ -33,6 +43,19 @@ init();
 
 function init() {
   applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
+  document.addEventListener('lightcone:langchange', () => {
+    const current = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+    applyTheme(current);
+    if (newsState.currentDataset) {
+      const data = newsState.currentDataset;
+      els.newsMeta.textContent = T('news.meta', {
+        date: data.date,
+        count: newsState.items.length,
+        time: formatDateTime(data.updatedAt),
+      });
+      renderAll();
+    }
+  });
   if (els.themeToggle) {
     els.themeToggle.addEventListener('click', () => {
       const current = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
@@ -71,7 +94,7 @@ function applyTheme(theme) {
   }
   if (els.themeToggle) {
     els.themeToggle.textContent = isDark ? '☀' : '☾';
-    const label = isDark ? '切换为白色主题' : '切换为黑色主题';
+    const label = T(isDark ? 'theme.toLight' : 'theme.toDark');
     els.themeToggle.setAttribute('aria-label', label);
     els.themeToggle.title = label;
   }
@@ -126,7 +149,7 @@ function renderDates() {
 }
 
 async function loadDate(date) {
-  els.newsMeta.textContent = '加载中…';
+  els.newsMeta.textContent = T('news.loading');
   try {
     let data = newsState.cache.get(date);
     if (!data) {
@@ -139,7 +162,12 @@ async function loadDate(date) {
     if (items.length === 0) throw new Error('empty news');
     newsState.items = items;
     newsState.index = 0;
-    els.newsMeta.textContent = `${data.date} · 共 ${items.length} 条 · 更新于 ${formatDateTime(data.updatedAt)}`;
+    newsState.currentDataset = data;
+    els.newsMeta.textContent = T('news.meta', {
+      date: data.date,
+      count: items.length,
+      time: formatDateTime(data.updatedAt),
+    });
     els.newsEmpty.hidden = true;
     els.newsLayout.hidden = false;
     renderAll();
@@ -160,12 +188,20 @@ function renderAll() {
 function renderSlide() {
   const item = newsState.items[newsState.index];
   if (!item) return;
-  els.newsCategory.textContent = item.category || '其他';
+  const lang = currentLang();
+  const summary = localizedSummary(item);
+  els.newsCategory.textContent = cat(item.category || '其他');
   els.newsSlideDate.textContent = formatDateTime(item.publishedAt);
-  els.newsSlideTitle.textContent = item.titleZh || item.title;
-  els.newsSlideSummary.textContent = item.summaryZh || '';
+  els.newsSlideTitle.textContent = localizedTitle(item);
+  els.newsSlideSummary.textContent = summary;
+  els.newsSlideSummary.hidden = !summary;
   els.newsOriginalTitle.textContent = item.title || '';
-  els.newsSlideMeta.textContent = `来源：${item.source} · 发布：${formatDateTime(item.publishedAt)}`;
+  const originalRow = els.newsOriginalTitle.closest('.news-slide-original');
+  if (originalRow) originalRow.hidden = lang !== 'zh';
+  els.newsSlideMeta.textContent = T('news.sourceMeta', {
+    source: item.source,
+    time: formatDateTime(item.publishedAt),
+  });
   els.newsSlideLink.href = item.url;
   els.newsCounter.textContent = `${newsState.index + 1} / ${newsState.items.length}`;
   els.newsPrev.disabled = newsState.items.length <= 1;
@@ -178,7 +214,7 @@ function renderDots() {
     const dot = document.createElement('button');
     dot.type = 'button';
     dot.className = index === newsState.index ? 'news-dot active' : 'news-dot';
-    dot.setAttribute('aria-label', `查看第 ${index + 1} 条：${item.titleZh || item.title}`);
+    dot.setAttribute('aria-label', T('news.dotLabel', { n: index + 1, title: localizedTitle(item) }));
     dot.addEventListener('click', () => goToSlide(index));
     els.newsDots.appendChild(dot);
   });
@@ -198,10 +234,10 @@ function renderSideList() {
     body.className = 'news-side-body';
     const title = document.createElement('span');
     title.className = 'news-side-title';
-    title.textContent = item.titleZh || item.title;
+    title.textContent = localizedTitle(item);
     const meta = document.createElement('span');
     meta.className = 'news-side-meta';
-    meta.textContent = `${item.source} · ${item.category || '其他'}`;
+    meta.textContent = `${item.source} · ${cat(item.category || '其他')}`;
     body.appendChild(title);
     body.appendChild(meta);
     btn.appendChild(no);

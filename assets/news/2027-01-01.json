@@ -70,7 +70,8 @@
       "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-31T19:27:58.000Z",
-      "summaryZh": "人工智能现在或许正在产生属于自己的想法，其中就包括一种奇特的新型数学。这种由AI提出的新数学令专家感到费解，也促使人们重新审视机器的创造能力。它究竟意味着什么，目前仍有待进一步观察和讨论。这一现象值得持续关注。"
+      "summaryZh": "人工智能现在或许正在产生属于自己的想法，其中就包括一种奇特的新型数学。这种由AI提出的新数学令专家感到费解，也促使人们重新审视机器的创造能力。它究竟意味着什么，目前仍有待进一步观察和讨论。这一现象值得持续关注。",
+      "summaryEn": "AI may be coming up with ideas of its own now, including a strange new kind of math."
     },
     {
       "id": 5,
@@ -80,7 +81,8 @@
       "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
       "source": "The Verge AI",
       "publishedAt": "2026-12-30T14:28:47.000Z",
-      "summaryZh": "据报道，FBI正在调查一起针对谷歌的网络攻击。黑客借此次攻击窃取了两个近期发布的Gemini AI模型的代码。《金融时报》援引知情人士称，谷歌正与FBI合作处理此事，但关于被窃取内容的具体范围尚不清楚。"
+      "summaryZh": "据报道，FBI正在调查一起针对谷歌的网络攻击。黑客借此次攻击窃取了两个近期发布的Gemini AI模型的代码。《金融时报》援引知情人士称，谷歌正与FBI合作处理此事，但关于被窃取内容的具体范围尚不清楚。",
+      "summaryEn": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]"
     },
     {
       "id": 7,
@@ -90,7 +92,8 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
       "source": "The Verge AI",
       "publishedAt": "2026-12-30T13:00:00.000Z",
-      "summaryZh": "Neoclouds指购买英伟达芯片并将算力租给开发和运行AI模型公司的企业，它们或在2027年面临动荡。该行业很大程度上依靠英伟达的支持建立。英伟达已投资CoreWeave、Crusoe、Lambda、Nebius等多家此类公司。"
+      "summaryZh": "Neoclouds指购买英伟达芯片并将算力租给开发和运行AI模型公司的企业，它们或在2027年面临动荡。该行业很大程度上依靠英伟达的支持建立。英伟达已投资CoreWeave、Crusoe、Lambda、Nebius等多家此类公司。",
+      "summaryEn": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […]"
     },
     {
       "id": 2,
@@ -100,7 +103,8 @@
       "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
       "source": "The Verge AI",
       "publishedAt": "2026-12-31T12:00:00.000Z",
-      "summaryZh": "年初，Meta位于路易斯安那州乡村的新AI数据中心预计年耗电量将是新奥尔良市的三倍。当地公用事业公司Entergy计划新建三座燃气发电厂，以满足这一270亿美元项目的能源需求。这凸显了AI数据中心的巨大用电需求。"
+      "summaryZh": "年初，Meta位于路易斯安那州乡村的新AI数据中心预计年耗电量将是新奥尔良市的三倍。当地公用事业公司Entergy计划新建三座燃气发电厂，以满足这一270亿美元项目的能源需求。这凸显了AI数据中心的巨大用电需求。",
+      "summaryEn": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]"
     },
     {
       "id": 4,
@@ -110,7 +114,8 @@
       "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-31T18:30:00.000Z",
-      "summaryZh": "从苹果屡次延期的Siri AI到OpenAI混乱的“超级应用”发布，AI领域已有不少项目折戟。本文盘点了那些已经关闭或未能达到预期的AI项目与初创企业，回顾这些案例。这些关闭或未达预期的案例，为观察AI行业提供了另一个视角。"
+      "summaryZh": "从苹果屡次延期的Siri AI到OpenAI混乱的“超级应用”发布，AI领域已有不少项目折戟。本文盘点了那些已经关闭或未能达到预期的AI项目与初创企业，回顾这些案例。这些关闭或未达预期的案例，为观察AI行业提供了另一个视角。",
+      "summaryEn": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
     }
   ]
 }

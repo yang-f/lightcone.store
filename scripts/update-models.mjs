@@ -1,35 +1,24 @@
 import { readFile, writeFile, rename } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { SOURCE_DEFS, buildDataset } from './lib/dataset.mjs';
+import { renderSitemap } from './lib/sitemap.mjs';
 
 const DATA_PATH = fileURLToPath(new URL('../assets/models.json', import.meta.url));
 const TMP_PATH = `${DATA_PATH}.tmp`;
 const SITEMAP_PATH = fileURLToPath(new URL('../sitemap.xml', import.meta.url));
 const SITEMAP_TMP_PATH = `${SITEMAP_PATH}.tmp`;
+const MANIFEST_PATH = fileURLToPath(new URL('../assets/model-pages.json', import.meta.url));
 const TIMEOUT_MS = 20000;
 
-function renderSitemap(updatedAt) {
-  const lastmod = typeof updatedAt === 'string' ? updatedAt.slice(0, 10) : new Date().toISOString().slice(0, 10);
-  return `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://lightcone.store/</loc>
-    <lastmod>${lastmod}</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://lightcone.store/news.html</loc>
-    <lastmod>${lastmod}</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-</urlset>
-`;
-}
-
 async function ensureSitemap(updatedAt) {
-  const content = renderSitemap(updatedAt);
+  let modelPages = [];
+  try {
+    const manifest = JSON.parse(await readFile(MANIFEST_PATH, 'utf8'));
+    if (Array.isArray(manifest.pages)) modelPages = manifest.pages;
+  } catch {
+    modelPages = [];
+  }
+  const content = renderSitemap(updatedAt, modelPages);
   let existing = null;
   try {
     existing = await readFile(SITEMAP_PATH, 'utf8');

@@ -1195,3 +1195,41 @@ html[data-theme="dark"] .error-panel { background: #0d0d0d; }
   .models-table tr,
   .models-table tbody tr { border-left: none; border-right: none; border-radius: 0; }
 }
+
+/* ---------- Model detail pages ---------- */
+.model-page { padding-bottom: 24px; }
+.breadcrumbs { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 18px 0 0; color: var(--muted); font-size: 12px; }
+.breadcrumbs a { color: var(--muted); text-decoration: none; }
+.breadcrumbs a:hover { color: var(--primary); }
+.model-hero { margin-top: 12px; }
+.model-hero .hero-title { margin-top: 10px; font-size: clamp(24px, 3.6vw, 36px); }
+.model-id { color: var(--muted); font-size: 12px; margin: 6px 0 0; word-break: break-all; }
+.model-summary { color: var(--muted); font-size: 13px; line-height: 1.85; margin: 14px 0 0; max-width: 900px; }
+.model-stats { max-width: 860px; }
+.model-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.tag-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.detail-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 18px; margin-top: 12px; }
+.detail-item { display: flex; justify-content: space-between; gap: 14px; padding: 8px 10px; border: 1px solid var(--border); background: var(--panel-alt); font-size: 12px; }
+.detail-label { color: var(--muted); }
+.detail-value { color: var(--text); text-align: right; word-break: break-word; }
+.detail-table td, .detail-table th { font-size: 12px; }
+.capability-head { margin-top: 20px; }
+.faq-list { display: grid; gap: 10px; }
+.faq-item { border: 1px solid var(--border); background: var(--panel-alt); padding: 12px 14px; }
+.faq-item h3 { margin: 0; font-size: 13px; font-weight: 700; }
+.faq-item p { margin: 6px 0 0; color: var(--muted); font-size: 12px; line-height: 1.75; }
+@media (max-width: 768px) {
+  .detail-grid { grid-template-columns: 1fr; }
+  .model-page .table-wrap { overflow-x: auto; border: 1px solid var(--border); background: var(--panel); }
+  html[data-theme="dark"] .model-page .table-wrap { background: #0a0a0a; }
+  .model-page .detail-table { display: table; }
+  .model-page .detail-table thead { display: table-header-group; }
+  .model-page .detail-table tbody { display: table-row-group; }
+  .model-page .detail-table tr { display: table-row; border: none; margin: 0; padding: 0; background: transparent; }
+  .model-page .detail-table td { display: table-cell; padding: 8px 10px; border-bottom: 1px solid var(--border); }
+  .model-page .detail-table td::before { display: none; }
+  .model-page .detail-table tr:last-child td { border-bottom: none; }
+}
+
+/* ---------- Split page layout ---------- */
+main.page-main { padding-bottom: 24px; }

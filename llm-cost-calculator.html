@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-25YLPBS239"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-25YLPBS239');
+    </script>
+    <!-- End Google tag (gtag.js) -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Estimate tokens from text and calculate daily, monthly, and annual LLM API costs across 480+ models with current pricing.">
+    <meta name="keywords" content="LLM API成本计算器,Token成本计算器,AI成本计算,LLM cost calculator,llm token cost calculator,ai token counter,context window calculator,gpt pricing calculator,ai api pricing calculator">
+    <meta name="author" content="LightCone">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#ffffff">
+    <script>
+        (function () {
+            try {
+                if (localStorage.getItem('lightcone.theme') === 'dark') {
+                    document.documentElement.setAttribute('data-theme', 'dark');
+                }
+            } catch (e) {}
+        })();
+    </script>
+    <meta property="og:title" content="LLM API Cost Calculator &amp; Token Cost Estimator | LightCone">
+    <meta property="og:description" content="Estimate tokens from text and compare monthly API costs across 480+ AI models.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="LightCone">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="zh_CN">
+    <link rel="canonical" href="https://lightcone.store/llm-cost-calculator.html">
+    <link rel="alternate" hreflang="en" href="https://lightcone.store/llm-cost-calculator.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://lightcone.store/llm-cost-calculator.html">
+    <link rel="alternate" hreflang="x-default" href="https://lightcone.store/llm-cost-calculator.html">
+    <meta property="og:url" content="https://lightcone.store/llm-cost-calculator.html">
+    <meta property="og:image" content="https://lightcone.store/assets/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:alt" content="LightCone LLM API Cost Calculator">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="LLM API Cost Calculator &amp; Token Cost Estimator | LightCone">
+    <meta name="twitter:description" content="Estimate tokens and compare monthly LLM API costs across 480+ models.">
+    <meta name="twitter:image" content="https://lightcone.store/assets/og-image.png">
+    <title>LLM API Cost Calculator &amp; Token Cost Estimator | LightCone</title>
+    <link rel="icon" href="/assets/favicon.svg?v=term3" type="image/svg+xml">
+    <link rel="alternate icon" href="/favicon.ico?v=term3">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=term3">
+    <link rel="preload" as="fetch" href="assets/models.json" crossorigin="anonymous">
+    <link rel="stylesheet" href="assets/styles.css?v=tools3">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://lightcone.store/#website",
+          "name": "LightCone AI 模型索引",
+          "url": "https://lightcone.store/",
+          "inLanguage": ["en", "zh-CN"]
+        },
+        {
+          "@type": "WebApplication",
+          "name": "LightCone LLM API Cost Calculator",
+          "applicationCategory": "DeveloperApplication",
+          "operatingSystem": "Web",
+          "url": "https://lightcone.store/llm-cost-calculator.html",
+          "description": "Estimate tokens from text and calculate daily, monthly, and annual LLM API costs across 480+ models.",
+          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+          "isPartOf": { "@id": "https://lightcone.store/#website" }
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MFF6LK3V"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="logo"><a class="logo-home" href="/" aria-label="Back to LightCone home" data-i18n-aria="nav.homeAria"><img src="assets/logo.svg?v=term3" alt="LightCone logo" width="36" height="36" style="vertical-align:middle"> <span class="brand">LightCone</span></a></div>
+            <nav class="site-nav" aria-label="Page navigation">
+                <a href="/" data-i18n="nav.rankings">Rankings</a>
+                <a href="/models.html" data-i18n="nav.models">Models</a>
+                <a href="/open-source.html" data-i18n="nav.oss">Open Source</a>
+                <a href="/tools.html" class="active" aria-current="page" data-i18n="nav.tools">Tools</a>
+                <a href="/news.html" data-i18n="nav.news">AI News</a>
+            </nav>
+            <div class="controls">
+                <button id="langToggle" class="btn lang-toggle" type="button" aria-label="Switch to Chinese" title="Switch to Chinese">ZH</button>
+                <button id="themeToggle" class="btn theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch to dark theme">☾</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container page-main">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <a href="./" data-i18n="nav.home">Home</a><span>/</span><a href="tools.html" data-i18n="nav.tools">Tools</a><span>/</span><span data-i18n="calc.title">LLM API Cost Calculator</span>
+        </nav>
+
+        <section class="panel tool-hero">
+            <div class="hero-eyebrow"><span class="pulse-dot"></span> <span data-i18n="calc.eyebrow">COST CALCULATOR</span></div>
+            <h1 class="hero-title" data-i18n="calc.title">LLM API Cost Calculator</h1>
+            <p class="section-hint" data-i18n="calc.hint">Estimate tokens from text, then model your request volume to compare monthly API costs across models.</p>
+            <div class="model-actions">
+                <a class="btn" data-compare-view hidden href="models.html#compare">View comparison (0)</a>
+            </div>
+        </section>
+
+        <div id="loadError" class="error-panel" hidden>
+            <p data-i18n="error.loadFailed">Failed to load data. Check your connection and retry.</p>
+            <button id="retryBtn" class="btn" type="button" data-i18n="error.retry">Retry</button>
+        </div>
+
+        <div id="content">
+            <section class="panel">
+                <div class="section-head"><h2 data-i18n="calc.text.title">Token estimator</h2></div>
+                <label class="calc-field" for="tokenText">
+                    <span data-i18n="calc.text.label">Paste text to estimate tokens</span>
+                    <textarea id="tokenText" class="calc-textarea" placeholder="Paste a prompt, document, or sample request…" data-i18n-placeholder="calc.text.placeholder"></textarea>
+                </label>
+                <div class="calc-text-row">
+                    <span id="tokenEstimate" class="section-hint"></span>
+                    <button id="applyTokens" class="btn" type="button" data-i18n="calc.text.apply">Use as input tokens per request</button>
+                </div>
+                <p class="section-hint" data-i18n="calc.text.note">Estimate is heuristic (CJK characters ≈ 1 token each; other text ≈ 4 characters per token). Fast client-side estimate, not an exact tokenizer.</p>
+            </section>
+
+            <section class="panel">
+                <div class="section-head"><h2 data-i18n="calc.workload.title">Workload</h2></div>
+                <div class="best-controls">
+                    <button type="button" class="chip" data-preset="chatbot" data-i18n="calc.preset.chatbot">Chatbot</button>
+                    <button type="button" class="chip" data-preset="rag" data-i18n="calc.preset.rag">RAG / document Q&amp;A</button>
+                    <button type="button" class="chip" data-preset="coding" data-i18n="calc.preset.coding">Coding agent</button>
+                    <button type="button" class="chip" data-preset="summary" data-i18n="calc.preset.summary">Batch summarization</button>
+                </div>
+                <div class="calc-grid">
+                    <label class="calc-field" for="requestsPerDay">
+                        <span data-i18n="calc.requestsPerDay">Requests per day</span>
+                        <input id="requestsPerDay" class="select" type="number" min="0" step="1" inputmode="numeric" value="100">
+                    </label>
+                    <label class="calc-field" for="inputTokens">
+                        <span data-i18n="calc.inputTokens">Input tokens per request</span>
+                        <input id="inputTokens" class="select" type="number" min="0" step="1" inputmode="numeric" value="800">
+                    </label>
+                    <label class="calc-field" for="outputTokens">
+                        <span data-i18n="calc.outputTokens">Output tokens per request</span>
+                        <input id="outputTokens" class="select" type="number" min="0" step="1" inputmode="numeric" value="300">
+                    </label>
+                </div>
+                <div class="best-controls" style="margin-top:12px">
+                    <label class="checkbox"><input id="calcOpenOnly" type="checkbox"> <span data-i18n="calc.filters.open">Open weights only</span></label>
+                    <label class="checkbox"><input id="calcToolsOnly" type="checkbox"> <span data-i18n="calc.filters.tools">Tool calling only</span></label>
+                    <input id="calcSearch" class="search-input" type="search" style="max-width:320px" placeholder="Search model or provider…" data-i18n-placeholder="calc.searchPlaceholder">
+                </div>
+            </section>
+
+            <section class="panel">
+                <div class="section-head">
+                    <h2 data-i18n="calc.results.title">Monthly cost by model</h2>
+                    <span id="calcCount" class="section-meta"></span>
+                </div>
+                <div class="calc-stats">
+                    <div class="calc-stat"><span class="label" id="calcStatRequestsLabel"></span><span class="value" id="calcStatRequestsValue"></span></div>
+                    <div class="calc-stat"><span class="label" id="calcStatTokensLabel"></span><span class="value" id="calcStatTokensValue"></span></div>
+                    <div class="calc-stat"><span class="label" id="calcStatCheapestLabel"></span><span class="value" id="calcStatCheapestValue"></span></div>
+                </div>
+                <p class="section-hint" data-i18n="calc.results.note">Costs are based on list prices in models.json; prices may change. Free models show $0.</p>
+                <div class="table-wrap">
+                    <table class="models-table">
+                        <thead>
+                            <tr>
+                                <th data-i18n="table.model">Model</th>
+                                <th data-i18n="table.provider">Provider</th>
+                                <th data-i18n="table.inputPrice">Input / 1M</th>
+                                <th data-i18n="table.outputPrice">Output / 1M</th>
+                                <th data-i18n="calc.table.perRequest">Per request</th>
+                                <th data-i18n="calc.table.monthly">Monthly</th>
+                                <th data-i18n="calc.table.annual">Annual</th>
+                            </tr>
+                        </thead>
+                        <tbody id="calcTableBody"></tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p><span data-i18n="footer.index">© 2026 LightCone · Sources: OpenRouter, Hugging Face</span> · <a href="/" data-i18n="nav.rankings">Rankings</a> · <a href="models.html" data-i18n="nav.models">Models</a> · <a href="news.html" data-i18n="nav.news">AI News</a> · <span data-i18n="footer.contact">Contact</span>: <a href="mailto:yangf.code@gmail.com">yangf.code@gmail.com</a> · <a href="llms.txt">llms.txt</a></p>
+        </div>
+    </footer>
+    <script src="assets/i18n.js?v=en10" defer></script>
+    <script src="assets/compare-store.js?v=tools1" defer></script>
+    <script src="assets/compare-actions.js?v=tools1" defer></script>
+    <script src="assets/page.js?v=tools1" defer></script>
+    <script src="assets/cost-calculator.js?v=tools2" defer></script>
+</body>
+</html>

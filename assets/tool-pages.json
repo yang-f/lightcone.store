@@ -1,0 +1,627 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2027-01-01T02:21:04.402Z",
+  "landingPages": [
+    {
+      "path": "/best-llm-for-coding.html",
+      "priority": "0.8",
+      "type": "best-landing",
+      "key": "coding"
+    },
+    {
+      "path": "/best-llm-for-reasoning.html",
+      "priority": "0.8",
+      "type": "best-landing",
+      "key": "reasoning"
+    },
+    {
+      "path": "/best-open-source-llm.html",
+      "priority": "0.8",
+      "type": "best-landing",
+      "key": "openSource"
+    },
+    {
+      "path": "/best-long-context-llm.html",
+      "priority": "0.8",
+      "type": "best-landing",
+      "key": "longContext"
+    }
+  ],
+  "comparePages": [
+    {
+      "path": "/compare/anthropic-claude-opus-5-6-vs-deepseek-deepseek-v4-1-flash-1214.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "anthropic-claude-opus-5-6-vs-deepseek-deepseek-v4-1-flash-1214",
+      "idA": "anthropic/claude-opus-5.6",
+      "idB": "deepseek/deepseek-v4.1-flash-1214",
+      "nameA": "Anthropic: Claude Opus 5.6",
+      "nameB": "DeepSeek: DeepSeek V4.1 Flash 1214"
+    },
+    {
+      "path": "/compare/anthropic-claude-opus-5-6-vs-google-gemini-4-neon.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "anthropic-claude-opus-5-6-vs-google-gemini-4-neon",
+      "idA": "anthropic/claude-opus-5.6",
+      "idB": "google/gemini-4-neon",
+      "nameA": "Anthropic: Claude Opus 5.6",
+      "nameB": "Google: Gemini 4 Neon"
+    },
+    {
+      "path": "/compare/anthropic-claude-opus-5-6-vs-meta-muse-ember-1-1.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "anthropic-claude-opus-5-6-vs-meta-muse-ember-1-1",
+      "idA": "anthropic/claude-opus-5.6",
+      "idB": "meta/muse-ember-1.1",
+      "nameA": "Anthropic: Claude Opus 5.6",
+      "nameB": "Meta: Muse Ember 1.1"
+    },
+    {
+      "path": "/compare/anthropic-claude-opus-5-6-vs-moonshotai-kimi-k3-1-pro.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "anthropic-claude-opus-5-6-vs-moonshotai-kimi-k3-1-pro",
+      "idA": "anthropic/claude-opus-5.6",
+      "idB": "moonshotai/kimi-k3.1-pro",
+      "nameA": "Anthropic: Claude Opus 5.6",
+      "nameB": "MoonshotAI: Kimi K3.1 Pro"
+    },
+    {
+      "path": "/compare/anthropic-claude-opus-5-6-vs-openai-gpt-6-3-astra.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "anthropic-claude-opus-5-6-vs-openai-gpt-6-3-astra",
+      "idA": "anthropic/claude-opus-5.6",
+      "idB": "openai/gpt-6.3-astra",
+      "nameA": "Anthropic: Claude Opus 5.6",
+      "nameB": "OpenAI: GPT-6.3 Astra"
+    },
+    {
+      "path": "/compare/anthropic-claude-opus-5-6-vs-tencent-hy4-1-flash.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "anthropic-claude-opus-5-6-vs-tencent-hy4-1-flash",
+      "idA": "anthropic/claude-opus-5.6",
+      "idB": "tencent/hy4.1-flash",
+      "nameA": "Anthropic: Claude Opus 5.6",
+      "nameB": "Tencent: Hy4.1 flash"
+    },
+    {
+      "path": "/compare/anthropic-claude-opus-5-6-vs-z-ai-glm-5-3-flash.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "anthropic-claude-opus-5-6-vs-z-ai-glm-5-3-flash",
+      "idA": "anthropic/claude-opus-5.6",
+      "idB": "z-ai/glm-5.3-flash",
+      "nameA": "Anthropic: Claude Opus 5.6",
+      "nameB": "Z.ai: GLM 5.3 Flash"
+    },
+    {
+      "path": "/compare/deepseek-deepseek-v4-1-flash-1214-vs-meta-muse-ember-1-1.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "deepseek-deepseek-v4-1-flash-1214-vs-meta-muse-ember-1-1",
+      "idA": "deepseek/deepseek-v4.1-flash-1214",
+      "idB": "meta/muse-ember-1.1",
+      "nameA": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "nameB": "Meta: Muse Ember 1.1"
+    },
+    {
+      "path": "/compare/deepseek-deepseek-v4-1-flash-1214-vs-moonshotai-kimi-k3-1-pro.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "deepseek-deepseek-v4-1-flash-1214-vs-moonshotai-kimi-k3-1-pro",
+      "idA": "deepseek/deepseek-v4.1-flash-1214",
+      "idB": "moonshotai/kimi-k3.1-pro",
+      "nameA": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "nameB": "MoonshotAI: Kimi K3.1 Pro"
+    },
+    {
+      "path": "/compare/deepseek-deepseek-v4-1-flash-1214-vs-openai-gpt-6-3-astra.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "deepseek-deepseek-v4-1-flash-1214-vs-openai-gpt-6-3-astra",
+      "idA": "deepseek/deepseek-v4.1-flash-1214",
+      "idB": "openai/gpt-6.3-astra",
+      "nameA": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "nameB": "OpenAI: GPT-6.3 Astra"
+    },
+    {
+      "path": "/compare/deepseek-deepseek-v4-1-flash-1214-vs-tencent-hy4-1-flash.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "deepseek-deepseek-v4-1-flash-1214-vs-tencent-hy4-1-flash",
+      "idA": "deepseek/deepseek-v4.1-flash-1214",
+      "idB": "tencent/hy4.1-flash",
+      "nameA": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "nameB": "Tencent: Hy4.1 flash"
+    },
+    {
+      "path": "/compare/deepseek-deepseek-v4-1-flash-1214-vs-z-ai-glm-5-3-flash.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "deepseek-deepseek-v4-1-flash-1214-vs-z-ai-glm-5-3-flash",
+      "idA": "deepseek/deepseek-v4.1-flash-1214",
+      "idB": "z-ai/glm-5.3-flash",
+      "nameA": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "nameB": "Z.ai: GLM 5.3 Flash"
+    },
+    {
+      "path": "/compare/google-gemini-4-neon-vs-deepseek-deepseek-v4-1-flash-1214.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "google-gemini-4-neon-vs-deepseek-deepseek-v4-1-flash-1214",
+      "idA": "google/gemini-4-neon",
+      "idB": "deepseek/deepseek-v4.1-flash-1214",
+      "nameA": "Google: Gemini 4 Neon",
+      "nameB": "DeepSeek: DeepSeek V4.1 Flash 1214"
+    },
+    {
+      "path": "/compare/google-gemini-4-neon-vs-meta-muse-ember-1-1.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "google-gemini-4-neon-vs-meta-muse-ember-1-1",
+      "idA": "google/gemini-4-neon",
+      "idB": "meta/muse-ember-1.1",
+      "nameA": "Google: Gemini 4 Neon",
+      "nameB": "Meta: Muse Ember 1.1"
+    },
+    {
+      "path": "/compare/google-gemini-4-neon-vs-moonshotai-kimi-k3-1-pro.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "google-gemini-4-neon-vs-moonshotai-kimi-k3-1-pro",
+      "idA": "google/gemini-4-neon",
+      "idB": "moonshotai/kimi-k3.1-pro",
+      "nameA": "Google: Gemini 4 Neon",
+      "nameB": "MoonshotAI: Kimi K3.1 Pro"
+    },
+    {
+      "path": "/compare/google-gemini-4-neon-vs-openai-gpt-6-3-astra.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "google-gemini-4-neon-vs-openai-gpt-6-3-astra",
+      "idA": "google/gemini-4-neon",
+      "idB": "openai/gpt-6.3-astra",
+      "nameA": "Google: Gemini 4 Neon",
+      "nameB": "OpenAI: GPT-6.3 Astra"
+    },
+    {
+      "path": "/compare/google-gemini-4-neon-vs-tencent-hy4-1-flash.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "google-gemini-4-neon-vs-tencent-hy4-1-flash",
+      "idA": "google/gemini-4-neon",
+      "idB": "tencent/hy4.1-flash",
+      "nameA": "Google: Gemini 4 Neon",
+      "nameB": "Tencent: Hy4.1 flash"
+    },
+    {
+      "path": "/compare/google-gemini-4-neon-vs-z-ai-glm-5-3-flash.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "google-gemini-4-neon-vs-z-ai-glm-5-3-flash",
+      "idA": "google/gemini-4-neon",
+      "idB": "z-ai/glm-5.3-flash",
+      "nameA": "Google: Gemini 4 Neon",
+      "nameB": "Z.ai: GLM 5.3 Flash"
+    },
+    {
+      "path": "/compare/moonshotai-kimi-k3-1-pro-vs-meta-muse-ember-1-1.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "moonshotai-kimi-k3-1-pro-vs-meta-muse-ember-1-1",
+      "idA": "moonshotai/kimi-k3.1-pro",
+      "idB": "meta/muse-ember-1.1",
+      "nameA": "MoonshotAI: Kimi K3.1 Pro",
+      "nameB": "Meta: Muse Ember 1.1"
+    },
+    {
+      "path": "/compare/openai-gpt-6-3-astra-vs-meta-muse-ember-1-1.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "openai-gpt-6-3-astra-vs-meta-muse-ember-1-1",
+      "idA": "openai/gpt-6.3-astra",
+      "idB": "meta/muse-ember-1.1",
+      "nameA": "OpenAI: GPT-6.3 Astra",
+      "nameB": "Meta: Muse Ember 1.1"
+    },
+    {
+      "path": "/compare/openai-gpt-6-3-astra-vs-moonshotai-kimi-k3-1-pro.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "openai-gpt-6-3-astra-vs-moonshotai-kimi-k3-1-pro",
+      "idA": "openai/gpt-6.3-astra",
+      "idB": "moonshotai/kimi-k3.1-pro",
+      "nameA": "OpenAI: GPT-6.3 Astra",
+      "nameB": "MoonshotAI: Kimi K3.1 Pro"
+    },
+    {
+      "path": "/compare/openai-gpt-6-3-astra-vs-tencent-hy4-1-flash.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "openai-gpt-6-3-astra-vs-tencent-hy4-1-flash",
+      "idA": "openai/gpt-6.3-astra",
+      "idB": "tencent/hy4.1-flash",
+      "nameA": "OpenAI: GPT-6.3 Astra",
+      "nameB": "Tencent: Hy4.1 flash"
+    },
+    {
+      "path": "/compare/openai-gpt-6-3-astra-vs-z-ai-glm-5-3-flash.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "openai-gpt-6-3-astra-vs-z-ai-glm-5-3-flash",
+      "idA": "openai/gpt-6.3-astra",
+      "idB": "z-ai/glm-5.3-flash",
+      "nameA": "OpenAI: GPT-6.3 Astra",
+      "nameB": "Z.ai: GLM 5.3 Flash"
+    },
+    {
+      "path": "/compare/tencent-hy4-1-flash-vs-meta-muse-ember-1-1.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "tencent-hy4-1-flash-vs-meta-muse-ember-1-1",
+      "idA": "tencent/hy4.1-flash",
+      "idB": "meta/muse-ember-1.1",
+      "nameA": "Tencent: Hy4.1 flash",
+      "nameB": "Meta: Muse Ember 1.1"
+    },
+    {
+      "path": "/compare/tencent-hy4-1-flash-vs-moonshotai-kimi-k3-1-pro.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "tencent-hy4-1-flash-vs-moonshotai-kimi-k3-1-pro",
+      "idA": "tencent/hy4.1-flash",
+      "idB": "moonshotai/kimi-k3.1-pro",
+      "nameA": "Tencent: Hy4.1 flash",
+      "nameB": "MoonshotAI: Kimi K3.1 Pro"
+    },
+    {
+      "path": "/compare/tencent-hy4-1-flash-vs-z-ai-glm-5-3-flash.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "tencent-hy4-1-flash-vs-z-ai-glm-5-3-flash",
+      "idA": "tencent/hy4.1-flash",
+      "idB": "z-ai/glm-5.3-flash",
+      "nameA": "Tencent: Hy4.1 flash",
+      "nameB": "Z.ai: GLM 5.3 Flash"
+    },
+    {
+      "path": "/compare/z-ai-glm-5-3-flash-vs-meta-muse-ember-1-1.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "z-ai-glm-5-3-flash-vs-meta-muse-ember-1-1",
+      "idA": "z-ai/glm-5.3-flash",
+      "idB": "meta/muse-ember-1.1",
+      "nameA": "Z.ai: GLM 5.3 Flash",
+      "nameB": "Meta: Muse Ember 1.1"
+    },
+    {
+      "path": "/compare/z-ai-glm-5-3-flash-vs-moonshotai-kimi-k3-1-pro.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "z-ai-glm-5-3-flash-vs-moonshotai-kimi-k3-1-pro",
+      "idA": "z-ai/glm-5.3-flash",
+      "idB": "moonshotai/kimi-k3.1-pro",
+      "nameA": "Z.ai: GLM 5.3 Flash",
+      "nameB": "MoonshotAI: Kimi K3.1 Pro"
+    }
+  ],
+  "compareIndex": {
+    "path": "/compare-models.html",
+    "priority": "0.8",
+    "count": 28
+  },
+  "freePage": {
+    "path": "/free-llm-api.html",
+    "count": 18
+  },
+  "extraPages": [
+    {
+      "path": "/best-llm-for-coding.html",
+      "priority": "0.8",
+      "type": "best-landing",
+      "key": "coding"
+    },
+    {
+      "path": "/best-llm-for-reasoning.html",
+      "priority": "0.8",
+      "type": "best-landing",
+      "key": "reasoning"
+    },
+    {
+      "path": "/best-open-source-llm.html",
+      "priority": "0.8",
+      "type": "best-landing",
+      "key": "openSource"
+    },
+    {
+      "path": "/best-long-context-llm.html",
+      "priority": "0.8",
+      "type": "best-landing",
+      "key": "longContext"
+    },
+    {
+      "path": "/compare/anthropic-claude-opus-5-6-vs-google-gemini-4-neon.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "anthropic-claude-opus-5-6-vs-google-gemini-4-neon",
+      "idA": "anthropic/claude-opus-5.6",
+      "idB": "google/gemini-4-neon",
+      "nameA": "Anthropic: Claude Opus 5.6",
+      "nameB": "Google: Gemini 4 Neon"
+    },
+    {
+      "path": "/compare/anthropic-claude-opus-5-6-vs-deepseek-deepseek-v4-1-flash-1214.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "anthropic-claude-opus-5-6-vs-deepseek-deepseek-v4-1-flash-1214",
+      "idA": "anthropic/claude-opus-5.6",
+      "idB": "deepseek/deepseek-v4.1-flash-1214",
+      "nameA": "Anthropic: Claude Opus 5.6",
+      "nameB": "DeepSeek: DeepSeek V4.1 Flash 1214"
+    },
+    {
+      "path": "/compare/anthropic-claude-opus-5-6-vs-openai-gpt-6-3-astra.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "anthropic-claude-opus-5-6-vs-openai-gpt-6-3-astra",
+      "idA": "anthropic/claude-opus-5.6",
+      "idB": "openai/gpt-6.3-astra",
+      "nameA": "Anthropic: Claude Opus 5.6",
+      "nameB": "OpenAI: GPT-6.3 Astra"
+    },
+    {
+      "path": "/compare/anthropic-claude-opus-5-6-vs-tencent-hy4-1-flash.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "anthropic-claude-opus-5-6-vs-tencent-hy4-1-flash",
+      "idA": "anthropic/claude-opus-5.6",
+      "idB": "tencent/hy4.1-flash",
+      "nameA": "Anthropic: Claude Opus 5.6",
+      "nameB": "Tencent: Hy4.1 flash"
+    },
+    {
+      "path": "/compare/anthropic-claude-opus-5-6-vs-z-ai-glm-5-3-flash.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "anthropic-claude-opus-5-6-vs-z-ai-glm-5-3-flash",
+      "idA": "anthropic/claude-opus-5.6",
+      "idB": "z-ai/glm-5.3-flash",
+      "nameA": "Anthropic: Claude Opus 5.6",
+      "nameB": "Z.ai: GLM 5.3 Flash"
+    },
+    {
+      "path": "/compare/anthropic-claude-opus-5-6-vs-moonshotai-kimi-k3-1-pro.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "anthropic-claude-opus-5-6-vs-moonshotai-kimi-k3-1-pro",
+      "idA": "anthropic/claude-opus-5.6",
+      "idB": "moonshotai/kimi-k3.1-pro",
+      "nameA": "Anthropic: Claude Opus 5.6",
+      "nameB": "MoonshotAI: Kimi K3.1 Pro"
+    },
+    {
+      "path": "/compare/anthropic-claude-opus-5-6-vs-meta-muse-ember-1-1.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "anthropic-claude-opus-5-6-vs-meta-muse-ember-1-1",
+      "idA": "anthropic/claude-opus-5.6",
+      "idB": "meta/muse-ember-1.1",
+      "nameA": "Anthropic: Claude Opus 5.6",
+      "nameB": "Meta: Muse Ember 1.1"
+    },
+    {
+      "path": "/compare/google-gemini-4-neon-vs-deepseek-deepseek-v4-1-flash-1214.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "google-gemini-4-neon-vs-deepseek-deepseek-v4-1-flash-1214",
+      "idA": "google/gemini-4-neon",
+      "idB": "deepseek/deepseek-v4.1-flash-1214",
+      "nameA": "Google: Gemini 4 Neon",
+      "nameB": "DeepSeek: DeepSeek V4.1 Flash 1214"
+    },
+    {
+      "path": "/compare/google-gemini-4-neon-vs-openai-gpt-6-3-astra.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "google-gemini-4-neon-vs-openai-gpt-6-3-astra",
+      "idA": "google/gemini-4-neon",
+      "idB": "openai/gpt-6.3-astra",
+      "nameA": "Google: Gemini 4 Neon",
+      "nameB": "OpenAI: GPT-6.3 Astra"
+    },
+    {
+      "path": "/compare/google-gemini-4-neon-vs-tencent-hy4-1-flash.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "google-gemini-4-neon-vs-tencent-hy4-1-flash",
+      "idA": "google/gemini-4-neon",
+      "idB": "tencent/hy4.1-flash",
+      "nameA": "Google: Gemini 4 Neon",
+      "nameB": "Tencent: Hy4.1 flash"
+    },
+    {
+      "path": "/compare/google-gemini-4-neon-vs-z-ai-glm-5-3-flash.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "google-gemini-4-neon-vs-z-ai-glm-5-3-flash",
+      "idA": "google/gemini-4-neon",
+      "idB": "z-ai/glm-5.3-flash",
+      "nameA": "Google: Gemini 4 Neon",
+      "nameB": "Z.ai: GLM 5.3 Flash"
+    },
+    {
+      "path": "/compare/google-gemini-4-neon-vs-moonshotai-kimi-k3-1-pro.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "google-gemini-4-neon-vs-moonshotai-kimi-k3-1-pro",
+      "idA": "google/gemini-4-neon",
+      "idB": "moonshotai/kimi-k3.1-pro",
+      "nameA": "Google: Gemini 4 Neon",
+      "nameB": "MoonshotAI: Kimi K3.1 Pro"
+    },
+    {
+      "path": "/compare/google-gemini-4-neon-vs-meta-muse-ember-1-1.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "google-gemini-4-neon-vs-meta-muse-ember-1-1",
+      "idA": "google/gemini-4-neon",
+      "idB": "meta/muse-ember-1.1",
+      "nameA": "Google: Gemini 4 Neon",
+      "nameB": "Meta: Muse Ember 1.1"
+    },
+    {
+      "path": "/compare/deepseek-deepseek-v4-1-flash-1214-vs-openai-gpt-6-3-astra.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "deepseek-deepseek-v4-1-flash-1214-vs-openai-gpt-6-3-astra",
+      "idA": "deepseek/deepseek-v4.1-flash-1214",
+      "idB": "openai/gpt-6.3-astra",
+      "nameA": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "nameB": "OpenAI: GPT-6.3 Astra"
+    },
+    {
+      "path": "/compare/deepseek-deepseek-v4-1-flash-1214-vs-tencent-hy4-1-flash.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "deepseek-deepseek-v4-1-flash-1214-vs-tencent-hy4-1-flash",
+      "idA": "deepseek/deepseek-v4.1-flash-1214",
+      "idB": "tencent/hy4.1-flash",
+      "nameA": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "nameB": "Tencent: Hy4.1 flash"
+    },
+    {
+      "path": "/compare/deepseek-deepseek-v4-1-flash-1214-vs-z-ai-glm-5-3-flash.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "deepseek-deepseek-v4-1-flash-1214-vs-z-ai-glm-5-3-flash",
+      "idA": "deepseek/deepseek-v4.1-flash-1214",
+      "idB": "z-ai/glm-5.3-flash",
+      "nameA": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "nameB": "Z.ai: GLM 5.3 Flash"
+    },
+    {
+      "path": "/compare/deepseek-deepseek-v4-1-flash-1214-vs-moonshotai-kimi-k3-1-pro.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "deepseek-deepseek-v4-1-flash-1214-vs-moonshotai-kimi-k3-1-pro",
+      "idA": "deepseek/deepseek-v4.1-flash-1214",
+      "idB": "moonshotai/kimi-k3.1-pro",
+      "nameA": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "nameB": "MoonshotAI: Kimi K3.1 Pro"
+    },
+    {
+      "path": "/compare/deepseek-deepseek-v4-1-flash-1214-vs-meta-muse-ember-1-1.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "deepseek-deepseek-v4-1-flash-1214-vs-meta-muse-ember-1-1",
+      "idA": "deepseek/deepseek-v4.1-flash-1214",
+      "idB": "meta/muse-ember-1.1",
+      "nameA": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "nameB": "Meta: Muse Ember 1.1"
+    },
+    {
+      "path": "/compare/openai-gpt-6-3-astra-vs-tencent-hy4-1-flash.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "openai-gpt-6-3-astra-vs-tencent-hy4-1-flash",
+      "idA": "openai/gpt-6.3-astra",
+      "idB": "tencent/hy4.1-flash",
+      "nameA": "OpenAI: GPT-6.3 Astra",
+      "nameB": "Tencent: Hy4.1 flash"
+    },
+    {
+      "path": "/compare/openai-gpt-6-3-astra-vs-z-ai-glm-5-3-flash.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "openai-gpt-6-3-astra-vs-z-ai-glm-5-3-flash",
+      "idA": "openai/gpt-6.3-astra",
+      "idB": "z-ai/glm-5.3-flash",
+      "nameA": "OpenAI: GPT-6.3 Astra",
+      "nameB": "Z.ai: GLM 5.3 Flash"
+    },
+    {
+      "path": "/compare/openai-gpt-6-3-astra-vs-moonshotai-kimi-k3-1-pro.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "openai-gpt-6-3-astra-vs-moonshotai-kimi-k3-1-pro",
+      "idA": "openai/gpt-6.3-astra",
+      "idB": "moonshotai/kimi-k3.1-pro",
+      "nameA": "OpenAI: GPT-6.3 Astra",
+      "nameB": "MoonshotAI: Kimi K3.1 Pro"
+    },
+    {
+      "path": "/compare/openai-gpt-6-3-astra-vs-meta-muse-ember-1-1.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "openai-gpt-6-3-astra-vs-meta-muse-ember-1-1",
+      "idA": "openai/gpt-6.3-astra",
+      "idB": "meta/muse-ember-1.1",
+      "nameA": "OpenAI: GPT-6.3 Astra",
+      "nameB": "Meta: Muse Ember 1.1"
+    },
+    {
+      "path": "/compare/tencent-hy4-1-flash-vs-z-ai-glm-5-3-flash.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "tencent-hy4-1-flash-vs-z-ai-glm-5-3-flash",
+      "idA": "tencent/hy4.1-flash",
+      "idB": "z-ai/glm-5.3-flash",
+      "nameA": "Tencent: Hy4.1 flash",
+      "nameB": "Z.ai: GLM 5.3 Flash"
+    },
+    {
+      "path": "/compare/tencent-hy4-1-flash-vs-moonshotai-kimi-k3-1-pro.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "tencent-hy4-1-flash-vs-moonshotai-kimi-k3-1-pro",
+      "idA": "tencent/hy4.1-flash",
+      "idB": "moonshotai/kimi-k3.1-pro",
+      "nameA": "Tencent: Hy4.1 flash",
+      "nameB": "MoonshotAI: Kimi K3.1 Pro"
+    },
+    {
+      "path": "/compare/tencent-hy4-1-flash-vs-meta-muse-ember-1-1.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "tencent-hy4-1-flash-vs-meta-muse-ember-1-1",
+      "idA": "tencent/hy4.1-flash",
+      "idB": "meta/muse-ember-1.1",
+      "nameA": "Tencent: Hy4.1 flash",
+      "nameB": "Meta: Muse Ember 1.1"
+    },
+    {
+      "path": "/compare/z-ai-glm-5-3-flash-vs-moonshotai-kimi-k3-1-pro.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "z-ai-glm-5-3-flash-vs-moonshotai-kimi-k3-1-pro",
+      "idA": "z-ai/glm-5.3-flash",
+      "idB": "moonshotai/kimi-k3.1-pro",
+      "nameA": "Z.ai: GLM 5.3 Flash",
+      "nameB": "MoonshotAI: Kimi K3.1 Pro"
+    },
+    {
+      "path": "/compare/z-ai-glm-5-3-flash-vs-meta-muse-ember-1-1.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "z-ai-glm-5-3-flash-vs-meta-muse-ember-1-1",
+      "idA": "z-ai/glm-5.3-flash",
+      "idB": "meta/muse-ember-1.1",
+      "nameA": "Z.ai: GLM 5.3 Flash",
+      "nameB": "Meta: Muse Ember 1.1"
+    },
+    {
+      "path": "/compare/moonshotai-kimi-k3-1-pro-vs-meta-muse-ember-1-1.html",
+      "priority": "0.7",
+      "type": "compare",
+      "slug": "moonshotai-kimi-k3-1-pro-vs-meta-muse-ember-1-1",
+      "idA": "moonshotai/kimi-k3.1-pro",
+      "idB": "meta/muse-ember-1.1",
+      "nameA": "MoonshotAI: Kimi K3.1 Pro",
+      "nameB": "Meta: Muse Ember 1.1"
+    }
+  ]
+}

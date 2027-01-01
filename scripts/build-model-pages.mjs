@@ -1,12 +1,10 @@
 import { mkdir, readFile, readdir, rename, unlink, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
-import { renderSitemap } from './lib/sitemap.mjs';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const MODELS_PATH = `${ROOT}assets/models.json`;
 const MANIFEST_PATH = `${ROOT}assets/model-pages.json`;
 const MODELS_DIR = `${ROOT}models`;
-const SITEMAP_PATH = `${ROOT}sitemap.xml`;
 const MAX_PAGES = 100;
 
 const esc = (value) =>
@@ -369,7 +367,7 @@ function renderPage(model, { slug, similar, updatedAt }) {
     <link rel="icon" href="../assets/favicon.svg?v=term3" type="image/svg+xml">
     <link rel="alternate icon" href="../favicon.ico?v=term3">
     <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png?v=term3">
-    <link rel="stylesheet" href="../assets/styles.css?v=split1">
+    <link rel="stylesheet" href="../assets/styles.css?v=tools3">
     <script type="application/ld+json">
 ${jsonLdSafe}
     </script>
@@ -382,12 +380,12 @@ ${jsonLdSafe}
                 <a href="../" data-i18n="nav.rankings">Rankings</a>
                 <a href="../models.html" class="active" aria-current="page" data-i18n="nav.models">Models</a>
                 <a href="../open-source.html" data-i18n="nav.oss">Open Source</a>
+                <a href="../tools.html" data-i18n="nav.tools">Tools</a>
                 <a href="../news.html" data-i18n="nav.news">AI News</a>
             </nav>
             <div class="controls">
                 <button id="langToggle" class="btn lang-toggle" type="button" aria-label="Switch to Chinese" title="Switch to Chinese">ZH</button>
                 <button id="themeToggle" class="btn theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch to dark theme">☾</button>
-                <a class="btn" href="https://github.com/yang-f/lightcone.store" target="_blank" rel="noopener">GitHub</a>
             </div>
         </div>
     </header>
@@ -474,10 +472,10 @@ ${similarRows}
 
     <footer class="site-footer">
         <div class="container">
-            <p><span data-i18n="footer.index">© 2026 LightCone · Sources: OpenRouter, Hugging Face</span> · <a href="../" data-i18n="nav.rankings">Rankings</a> · <a href="../models.html" data-i18n="nav.models">Models</a> · <a href="../news.html" data-i18n="nav.news">AI News</a> · <a href="../llms.txt">llms.txt</a></p>
+            <p><span data-i18n="footer.index">© 2026 LightCone · Sources: OpenRouter, Hugging Face</span> · <a href="../" data-i18n="nav.rankings">Rankings</a> · <a href="../models.html" data-i18n="nav.models">Models</a> · <a href="../news.html" data-i18n="nav.news">AI News</a> · <span data-i18n="footer.contact">Contact</span>: <a href="mailto:yangf.code@gmail.com">yangf.code@gmail.com</a> · <a href="../llms.txt">llms.txt</a></p>
         </div>
     </footer>
-    <script src="../assets/i18n.js?v=en8" defer></script>
+    <script src="../assets/i18n.js?v=en10" defer></script>
     <script src="../assets/model.js?v=split2" defer></script>
 </body>
 </html>
@@ -563,18 +561,7 @@ async function main() {
     await rename(`${MANIFEST_PATH}.tmp`, MANIFEST_PATH);
   }
 
-  const sitemap = renderSitemap(dataset.updatedAt, pages);
-  let existingSitemap = null;
-  try {
-    existingSitemap = await readFile(SITEMAP_PATH, 'utf8');
-  } catch {
-    existingSitemap = null;
-  }
-  if (existingSitemap !== sitemap) {
-    await writeFile(`${SITEMAP_PATH}.tmp`, sitemap, 'utf8');
-    await rename(`${SITEMAP_PATH}.tmp`, SITEMAP_PATH);
-  }
-  console.log(`Built ${pages.length} model pages; sitemap URLs: ${pages.length + 4}`);
+  console.log(`Built ${pages.length} model pages`);
 }
 
 main().catch((err) => {

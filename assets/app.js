@@ -25,7 +25,7 @@ const state = {
   reasoningOnly: false,
   favoriteOnly: false,
   favorites: loadFavorites(),
-  compareIds: [],
+  compareIds: window.LightConeCompare ? window.LightConeCompare.getIds() : [],
   costInput: 1,
   costOutput: 0.2,
   sort: 'usage',
@@ -363,6 +363,7 @@ async function loadData() {
     state.modelPageUrls = pageUrls;
     const knownIds = new Set((json.models || []).map((m) => m.id));
     state.compareIds = state.compareIds.filter((id) => knownIds.has(id)).slice(0, MAX_COMPARE);
+    if (window.LightConeCompare) window.LightConeCompare.setIds(state.compareIds);
     syncUrl();
     renderAll();
   } catch (err) {
@@ -687,6 +688,7 @@ function toggleCompare(id) {
     if (state.compareIds.length >= MAX_COMPARE) return;
     state.compareIds.push(id);
   }
+  if (window.LightConeCompare) window.LightConeCompare.setIds(state.compareIds);
   syncUrl();
   renderCompare();
   renderModels();

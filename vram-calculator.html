@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-25YLPBS239"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-25YLPBS239');
+    </script>
+    <!-- End Google tag (gtag.js) -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Estimate how much GPU VRAM you need to run an open-weights LLM locally. Calculate model weights, KV cache, context length, concurrency, and recommended GPU memory.">
+    <meta name="keywords" content="本地LLM显存计算器,VRAM计算器,运行大模型需要多少显存,本地部署LLM,how much vram to run llm locally,vram calculator,local llm calculator,llm vram calculator,context window vram calculator,best llm for coding to run locally">
+    <meta name="author" content="LightCone">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#ffffff">
+    <script>
+        (function () {
+            try {
+                if (localStorage.getItem('lightcone.theme') === 'dark') {
+                    document.documentElement.setAttribute('data-theme', 'dark');
+                }
+            } catch (e) {}
+        })();
+    </script>
+    <meta property="og:title" content="Local LLM VRAM Calculator - How Much VRAM to Run an LLM | LightCone">
+    <meta property="og:description" content="Estimate GPU VRAM for local open-weights models: weights, KV cache, context length, concurrency, and recommended GPU memory.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="LightCone">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="zh_CN">
+    <link rel="canonical" href="https://lightcone.store/vram-calculator.html">
+    <link rel="alternate" hreflang="en" href="https://lightcone.store/vram-calculator.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://lightcone.store/vram-calculator.html">
+    <link rel="alternate" hreflang="x-default" href="https://lightcone.store/vram-calculator.html">
+    <meta property="og:url" content="https://lightcone.store/vram-calculator.html">
+    <meta property="og:image" content="https://lightcone.store/assets/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:alt" content="LightCone Local LLM VRAM Calculator">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Local LLM VRAM Calculator - How Much VRAM to Run an LLM | LightCone">
+    <meta name="twitter:description" content="Estimate GPU VRAM for local open-weights models: weights, KV cache, context length, and concurrency.">
+    <meta name="twitter:image" content="https://lightcone.store/assets/og-image.png">
+    <title>Local LLM VRAM Calculator - How Much VRAM to Run an LLM | LightCone</title>
+    <link rel="icon" href="/assets/favicon.svg?v=term3" type="image/svg+xml">
+    <link rel="alternate icon" href="/favicon.ico?v=term3">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=term3">
+    <link rel="stylesheet" href="assets/styles.css?v=tools3">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://lightcone.store/#website",
+          "name": "LightCone AI 模型索引",
+          "url": "https://lightcone.store/",
+          "inLanguage": ["en", "zh-CN"]
+        },
+        {
+          "@type": "WebApplication",
+          "name": "LightCone Local LLM VRAM Calculator",
+          "applicationCategory": "DeveloperApplication",
+          "operatingSystem": "Web",
+          "url": "https://lightcone.store/vram-calculator.html",
+          "description": "Estimate how much GPU VRAM you need to run an open-weights LLM locally, including weights, KV cache, context length, and concurrency.",
+          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+          "isPartOf": { "@id": "https://lightcone.store/#website" }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How is local LLM VRAM usage calculated?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Weights = parameters × bytes per parameter. KV cache ≈ 2 × layers × KV heads × head dimension × KV bytes × context length × concurrent sequences. Runtime overhead is added on top." }
+            },
+            {
+              "@type": "Question",
+              "name": "How much VRAM does an 8B model need?",
+              "acceptedAnswer": { "@type": "Answer", "text": "A typical 8B model at Q4_K_M needs about 5–6 GB for an 8K context; FP16 needs about 17–19 GB. Longer context and higher concurrency increase KV cache usage." }
+            },
+            {
+              "@type": "Question",
+              "name": "Does quantization affect KV cache?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Weight quantization mainly reduces model weight memory. KV cache is controlled separately by context length, concurrency, layers, KV heads, and KV cache precision." }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MFF6LK3V"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="logo"><a class="logo-home" href="/" aria-label="Back to LightCone home" data-i18n-aria="nav.homeAria"><img src="assets/logo.svg?v=term3" alt="LightCone logo" width="36" height="36" style="vertical-align:middle"> <span class="brand">LightCone</span></a></div>
+            <nav class="site-nav" aria-label="Page navigation">
+                <a href="/" data-i18n="nav.rankings">Rankings</a>
+                <a href="/models.html" data-i18n="nav.models">Models</a>
+                <a href="/open-source.html" data-i18n="nav.oss">Open Source</a>
+                <a href="/tools.html" class="active" aria-current="page" data-i18n="nav.tools">Tools</a>
+                <a href="/news.html" data-i18n="nav.news">AI News</a>
+            </nav>
+            <div class="controls">
+                <button id="langToggle" class="btn lang-toggle" type="button" aria-label="Switch to Chinese" title="Switch to Chinese">ZH</button>
+                <button id="themeToggle" class="btn theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch to dark theme">☾</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container page-main">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <a href="./" data-i18n="nav.home">Home</a><span>/</span><a href="tools.html" data-i18n="nav.tools">Tools</a><span>/</span><span data-i18n="local.title">Local LLM VRAM Calculator</span>
+        </nav>
+
+        <section class="panel tool-hero">
+            <div class="hero-eyebrow"><span class="pulse-dot"></span> <span data-i18n="local.eyebrow">LOCAL LLM CALCULATOR</span></div>
+            <h1 class="hero-title" data-i18n="local.title">Local LLM VRAM Calculator</h1>
+            <p class="section-hint" data-i18n="local.hint">Estimate GPU memory for local open-weights models: weights, KV cache, context length, concurrency, and runtime overhead.</p>
+            <div class="model-actions">
+                <a class="btn" href="best-open-source-llm.html" data-i18n="tools.landing.oss">Best Open-Source LLM</a>
+                <a class="btn" href="open-source.html" data-i18n="nav.oss">Open Source</a>
+            </div>
+        </section>
+
+        <section class="panel">
+            <div class="section-head"><h2 data-i18n="local.preset">Model architecture preset</h2></div>
+            <div class="calc-grid">
+                <label class="calc-field" for="vramPreset">
+                    <span data-i18n="local.preset">Model architecture preset</span>
+                    <select id="vramPreset" class="select">
+                        <option value="7b" data-i18n="local.preset.7b">7B dense (Qwen-style)</option>
+                        <option value="8b" data-i18n="local.preset.8b">8B dense (Llama-style)</option>
+                        <option value="14b" data-i18n="local.preset.14b">14B dense</option>
+                        <option value="32b" data-i18n="local.preset.32b">32B dense</option>
+                        <option value="70b" data-i18n="local.preset.70b">70B dense (Llama 3.3-style)</option>
+                        <option value="405b" data-i18n="local.preset.405b">405B dense (Llama 3.1-style)</option>
+                        <option value="custom" data-i18n="local.preset.custom">Custom</option>
+                    </select>
+                </label>
+                <label class="calc-field" for="vramQuant">
+                    <span data-i18n="local.quantization">Quantization</span>
+                    <select id="vramQuant" class="select">
+                        <option value="fp16" data-i18n="local.quant.fp16">FP16 / BF16 (16-bit)</option>
+                        <option value="fp8" data-i18n="local.quant.fp8">FP8 / INT8 (8-bit)</option>
+                        <option value="q6" data-i18n="local.quant.q6">Q6_K (~6-bit GGUF)</option>
+                        <option value="q5" data-i18n="local.quant.q5">Q5_K_M (~5-bit GGUF)</option>
+                        <option value="q4" data-i18n="local.quant.q4">Q4_K_M (~4-bit GGUF)</option>
+                        <option value="q3" data-i18n="local.quant.q3">Q3_K_M (~3-bit GGUF)</option>
+                        <option value="q2" data-i18n="local.quant.q2">Q2_K (~2-bit GGUF)</option>
+                    </select>
+                </label>
+                <label class="calc-field" for="vramContext">
+                    <span data-i18n="local.context">Context length (tokens)</span>
+                    <input id="vramContext" class="select" type="number" min="256" step="256" inputmode="numeric" value="8192">
+                </label>
+            </div>
+            <div class="calc-grid">
+                <label class="calc-field" for="vramSequences">
+                    <span data-i18n="local.sequences">Concurrent sequences</span>
+                    <input id="vramSequences" class="select" type="number" min="1" step="1" inputmode="numeric" value="1">
+                </label>
+                <label class="calc-field" for="vramKv">
+                    <span data-i18n="local.kvPrecision">KV cache precision</span>
+                    <select id="vramKv" class="select">
+                        <option value="fp16" data-i18n="local.kv.fp16">FP16 (2 bytes)</option>
+                        <option value="fp8" data-i18n="local.kv.fp8">FP8 (1 byte)</option>
+                    </select>
+                </label>
+                <label class="calc-field" for="vramOverhead">
+                    <span data-i18n="local.overhead">Runtime overhead (GB)</span>
+                    <input id="vramOverhead" class="select" type="number" min="0" step="0.1" inputmode="decimal" value="1">
+                </label>
+            </div>
+            <details class="calc-advanced" style="margin-top:12px">
+                <summary data-i18n="local.advanced">Architecture settings</summary>
+                <div class="calc-grid">
+                    <label class="calc-field" for="vramParams">
+                        <span data-i18n="local.params">Parameters (billions)</span>
+                        <input id="vramParams" class="select" type="number" min="0.1" step="0.1" inputmode="decimal" value="8">
+                    </label>
+                    <label class="calc-field" for="vramLayers">
+                        <span data-i18n="local.layers">Layers</span>
+                        <input id="vramLayers" class="select" type="number" min="1" step="1" inputmode="numeric" value="32">
+                    </label>
+                    <label class="calc-field" for="vramKvHeads">
+                        <span data-i18n="local.kvHeads">KV heads</span>
+                        <input id="vramKvHeads" class="select" type="number" min="1" step="1" inputmode="numeric" value="8">
+                    </label>
+                    <label class="calc-field" for="vramHeadDim">
+                        <span data-i18n="local.headDim">Head dimension</span>
+                        <input id="vramHeadDim" class="select" type="number" min="1" step="1" inputmode="numeric" value="128">
+                    </label>
+                </div>
+            </details>
+            <p class="section-hint" style="margin-top:10px" data-i18n="local.formula">Weights = parameters × bytes per parameter · KV cache ≈ 2 × layers × KV heads × head dim × KV bytes × context × concurrency</p>
+        </section>
+
+        <section class="panel">
+            <div class="section-head"><h2 data-i18n="local.results.title">Estimated VRAM</h2></div>
+            <div class="calc-stats vram-stats">
+                <div class="calc-stat"><span class="label" data-i18n="local.result.weights">Model weights</span><span class="value" id="vramWeights">—</span></div>
+                <div class="calc-stat"><span class="label" data-i18n="local.result.kv">KV cache</span><span class="value" id="vramKvValue">—</span></div>
+                <div class="calc-stat"><span class="label" data-i18n="local.result.overhead">Runtime overhead</span><span class="value" id="vramOverheadValue">—</span></div>
+                <div class="calc-stat"><span class="label" data-i18n="local.result.total">Estimated total</span><span class="value" id="vramTotal">—</span></div>
+                <div class="calc-stat"><span class="label" data-i18n="local.result.recommended">Recommended GPU VRAM</span><span class="value" id="vramRecommended">—</span></div>
+            </div>
+            <div class="section-head capability-head"><h2 data-i18n="local.tiers.title">GPU VRAM fit</h2></div>
+            <div class="table-wrap">
+                <table class="models-table detail-table">
+                    <thead>
+                        <tr>
+                            <th data-i18n="local.tiers.gpu">GPU VRAM</th>
+                            <th data-i18n="local.tiers.maxContext">Max context at this concurrency</th>
+                            <th data-i18n="local.tiers.status">Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="vramTiersBody"></tbody>
+                </table>
+            </div>
+            <p class="section-hint" data-i18n="local.tiers.note">Estimates are approximate and exclude some inference engine overhead. Actual usage varies by engine, backend, and model architecture.</p>
+        </section>
+
+        <section class="panel">
+            <div class="section-head"><h2 data-i18n="local.faq.title">FAQ</h2></div>
+            <div class="faq-list">
+                <div class="faq-item"><h3 data-i18n="local.faq.q1">How is local LLM VRAM usage calculated?</h3><p data-i18n="local.faq.a1">Weights = parameters × bytes per parameter. KV cache ≈ 2 × layers × KV heads × head dimension × KV bytes × context length × concurrent sequences. Runtime overhead is added on top.</p></div>
+                <div class="faq-item"><h3 data-i18n="local.faq.q2">How much VRAM does an 8B model need?</h3><p data-i18n="local.faq.a2">A typical 8B model at Q4_K_M needs about 5–6 GB for an 8K context; FP16 needs about 17–19 GB. Longer context and higher concurrency increase KV cache usage.</p></div>
+                <div class="faq-item"><h3 data-i18n="local.faq.q3">Does quantization affect KV cache?</h3><p data-i18n="local.faq.a3">Weight quantization mainly reduces model weight memory. KV cache is controlled separately by context length, concurrency, layers, KV heads, and KV cache precision.</p></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p><span data-i18n="footer.index">© 2026 LightCone · Sources: OpenRouter, Hugging Face</span> · <a href="/" data-i18n="nav.rankings">Rankings</a> · <a href="models.html" data-i18n="nav.models">Models</a> · <a href="tools.html" data-i18n="nav.tools">Tools</a> · <a href="news.html" data-i18n="nav.news">AI News</a> · <span data-i18n="footer.contact">Contact</span>: <a href="mailto:yangf.code@gmail.com">yangf.code@gmail.com</a> · <a href="llms.txt">llms.txt</a></p>
+        </div>
+    </footer>
+    <script src="assets/i18n.js?v=en10" defer></script>
+    <script src="assets/page.js?v=tools1" defer></script>
+    <script src="assets/vram-calculator.js?v=tools1" defer></script>
+</body>
+</html>

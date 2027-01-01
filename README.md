@@ -6,7 +6,7 @@
 
 纯静态站点（GitHub Pages）：自动抓取并展示 OpenRouter 上的模型目录、API 价格、上下文长度与事实榜单，以及 Hugging Face 开源模型趋势。每 3 小时由 GitHub Actions 定时更新数据并重建静态模型详情页，无需后端与数据库。
 
-支持模型收藏（localStorage）、最多 4 个模型并排对比与按 token 量估算成本、Artificial Analysis 能力/编程榜，以及将搜索、筛选、排序和对比状态同步到 URL 方便分享。
+支持模型收藏（localStorage）、最多 4 个模型并排对比（跨页面持久化到 localStorage）与按 token 量估算成本、Artificial Analysis 能力/编程榜，以及将搜索、筛选、排序和对比状态同步到 URL 方便分享。
 
 站点按导航拆分为独立页面：首页 `/` 默认展示榜单，`models.html` 合并模型列表与对比/成本计算，`open-source.html` 展示开源趋势，`news.html` 展示 AI 新闻。
 
@@ -26,6 +26,17 @@
 .
 ├── index.html                     # 首页：Hero + 默认榜单
 ├── models.html                    # 模型页：对比/成本计算 + 模型列表
+├── tools.html                     # AI 工具中心
+├── best-llm.html                  # 交互式 AI 模型选型器
+├── llm-cost-calculator.html       # Token 估算与 LLM API 成本计算器
+├── vram-calculator.html           # 本地 LLM 显存/VRAM 计算器
+├── best-llm-for-coding.html       # 按场景生成的 SEO 落地页（自动生成）
+├── best-llm-for-reasoning.html
+├── best-open-source-llm.html
+├── best-long-context-llm.html
+├── free-llm-api.html              # 免费 LLM API 列表（自动生成）
+├── compare-models.html            # 模型对比索引（自动生成）
+├── compare/                       # A vs B 静态模型对比页（自动生成）
 ├── open-source.html               # 开源趋势页
 ├── news.html                      # AI 新闻页（轮播 + 归档）
 ├── models/                        # 自动生成的 Top 100 模型详情页（英文 SEO）
@@ -37,7 +48,12 @@
 │   ├── styles.css                 # 样式（深浅色主题、响应式卡片表格）
 │   ├── models.json                # 由脚本生成的数据文件
 │   ├── model-pages.json           # 已生成模型详情页清单（id → slug/url）
+│   ├── tool-pages.json            # 已生成工具落地页与对比页清单
 │   ├── model.js                   # 模型详情页主题切换
+│   ├── page.js                    # 工具/静态页主题切换
+│   ├── best-llm.js                # 模型选型器交互逻辑
+│   ├── cost-calculator.js         # Token 与成本计算器逻辑
+│   ├── vram-calculator.js         # 本地 LLM 显存计算逻辑
 │   ├── news.json                  # 当天 AI 新闻（含中文摘要）
 │   ├── news-index.json            # 新闻归档日期索引
 │   ├── news/YYYY-MM-DD.json       # 每日新闻归档
@@ -47,7 +63,9 @@
 │   ├── og-image.png               # 1200×630 社交分享图
 ├── scripts/
 │   ├── update-models.mjs          # 抓取三个公开数据源并写入 assets/models.json
-│   ├── build-model-pages.mjs      # 生成 Top 100 模型详情页、清单与 sitemap
+│   ├── build-model-pages.mjs      # 生成 Top 100 模型详情页与清单
+│   ├── build-tool-pages.mjs       # 生成最佳模型落地页、免费 API 页与 A vs B 对比页
+│   ├── build-sitemap.mjs          # 汇总所有页面生成 sitemap.xml
 │   ├── update-news.mjs            # 抓取 RSS、调用 OpenCode 生成中文新闻摘要并归档
 │   └── lib/
 │       ├── models.mjs             # 归一化、价格换算、用量聚合
@@ -99,10 +117,14 @@ python3 -m http.server 4173
 ```bash
 node scripts/update-models.mjs
 node scripts/build-model-pages.mjs
+node scripts/build-tool-pages.mjs
+node scripts/build-sitemap.mjs
 ```
 
 - 数据内容无变化时不改写文件；有变化时先写 `assets/models.json.tmp` 再原子替换。
-- `build-model-pages.mjs` 每次按最新 `assets/models.json` 重新生成 Top 100 模型详情页、`assets/model-pages.json` 与 `sitemap.xml`（清理已不再入选的旧页面）。
+- `build-model-pages.mjs` 每次按最新 `assets/models.json` 重新生成 Top 100 模型详情页与清单。
+- `build-tool-pages.mjs` 生成按场景推荐落地页、免费模型页、热门 A vs B 对比页及 `assets/tool-pages.json`。
+- `build-sitemap.mjs` 汇总静态页、模型详情页、工具落地页与对比页生成 `sitemap.xml`。
 - 失败时非零退出且不改文件。
 
 ## 测试
@@ -132,7 +154,9 @@ node scripts/update-news.mjs
 
 1. 运行单元测试；
 2. 运行 `node scripts/update-models.mjs` 抓取最新模型数据；
-3. 运行 `node scripts/build-model-pages.mjs` 重建 Top 100 模型详情页并更新 sitemap；
-4. 若 `assets/models.json`、`assets/model-pages.json`、`models/` 或 `sitemap.xml` 有变化，由 `github-actions[bot]` 提交并推送到默认分支，GitHub Pages 随分支更新自动部署。
+3. 运行 `node scripts/build-model-pages.mjs` 重建 Top 100 模型详情页；
+4. 运行 `node scripts/build-tool-pages.mjs` 重建最佳模型落地页、免费模型页与 A vs B 对比页；
+5. 运行 `node scripts/build-sitemap.mjs` 更新 sitemap；
+6. 若生成文件有变化，由 `github-actions[bot]` 提交并推送到默认分支，GitHub Pages 随分支更新自动部署。
 
 仓库保持 public 时，standard GitHub-hosted runner 免费；workflow 使用 `GITHUB_TOKEN`（`contents: write`），不保存 artifacts。

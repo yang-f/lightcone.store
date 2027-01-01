@@ -23,12 +23,14 @@ jobs:
       - run: node --test scripts/
       - run: node scripts/update-models.mjs
       - run: node scripts/build-model-pages.mjs
+      - run: node scripts/build-tool-pages.mjs
+      - run: node scripts/build-sitemap.mjs
       - run: |
-          if [ -n "$(git status --porcelain -- assets/models.json assets/model-pages.json models sitemap.xml)" ]; then
+          if [ -n "$(git status --porcelain -- assets/models.json assets/model-pages.json assets/tool-pages.json models best-llm-for-coding.html best-llm-for-reasoning.html best-open-source-llm.html best-long-context-llm.html free-llm-api.html compare-models.html compare sitemap.xml)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add -- assets/models.json assets/model-pages.json models sitemap.xml
-            git commit -m "chore(data): refresh AI model index and model pages"
+            git add -- assets/models.json assets/model-pages.json assets/tool-pages.json models best-llm-for-coding.html best-llm-for-reasoning.html best-open-source-llm.html best-long-context-llm.html free-llm-api.html compare-models.html compare sitemap.xml
+            git commit -m "chore(data): refresh AI model data and generated pages"
             git push
           else
             echo "No data changes"

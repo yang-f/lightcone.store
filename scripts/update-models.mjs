@@ -1,35 +1,10 @@
 import { readFile, writeFile, rename } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { SOURCE_DEFS, buildDataset } from './lib/dataset.mjs';
-import { renderSitemap } from './lib/sitemap.mjs';
 
 const DATA_PATH = fileURLToPath(new URL('../assets/models.json', import.meta.url));
 const TMP_PATH = `${DATA_PATH}.tmp`;
-const SITEMAP_PATH = fileURLToPath(new URL('../sitemap.xml', import.meta.url));
-const SITEMAP_TMP_PATH = `${SITEMAP_PATH}.tmp`;
-const MANIFEST_PATH = fileURLToPath(new URL('../assets/model-pages.json', import.meta.url));
 const TIMEOUT_MS = 20000;
-
-async function ensureSitemap(updatedAt) {
-  let modelPages = [];
-  try {
-    const manifest = JSON.parse(await readFile(MANIFEST_PATH, 'utf8'));
-    if (Array.isArray(manifest.pages)) modelPages = manifest.pages;
-  } catch {
-    modelPages = [];
-  }
-  const content = renderSitemap(updatedAt, modelPages);
-  let existing = null;
-  try {
-    existing = await readFile(SITEMAP_PATH, 'utf8');
-  } catch {
-    existing = null;
-  }
-  if (existing === content) return;
-  await writeFile(SITEMAP_TMP_PATH, content, 'utf8');
-  await rename(SITEMAP_TMP_PATH, SITEMAP_PATH);
-  console.log('Wrote sitemap.xml');
-}
 
 async function fetchJson(url, timeoutMs = TIMEOUT_MS) {
   const res = await fetch(url, {
@@ -101,14 +76,12 @@ async function main() {
     .join(', ');
 
   if (previous && existing && stableView(previous) === stableView(dataset)) {
-    await ensureSitemap(previous.updatedAt ?? dataset.updatedAt);
     console.log(`No changes (${dataset.models.length} models; ${sourceSummary})`);
     return;
   }
 
   await writeFile(TMP_PATH, output, 'utf8');
   await rename(TMP_PATH, DATA_PATH);
-  await ensureSitemap(dataset.updatedAt);
   console.log(
     `Wrote ${dataset.models.length} models; ranking sizes: ` +
       Object.entries(dataset.rankings)

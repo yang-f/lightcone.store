@@ -230,7 +230,6 @@ ${renderThemeScript()}
     <meta property="og:locale:alternate" content="zh_CN">
     <link rel="canonical" href="${esc(canonical)}">
     <link rel="alternate" hreflang="en" href="${esc(canonical)}">
-    <link rel="alternate" hreflang="zh-CN" href="${esc(canonical)}">
     <link rel="alternate" hreflang="x-default" href="${esc(canonical)}">
     <meta property="og:url" content="${esc(canonical)}">
     <meta property="og:image" content="https://lightcone.store/assets/og-image.png">
@@ -246,7 +245,7 @@ ${renderThemeScript()}
     <link rel="icon" href="${prefix}assets/favicon.svg?v=term3" type="image/svg+xml">
     <link rel="alternate icon" href="${prefix}favicon.ico?v=term3">
     <link rel="apple-touch-icon" href="${prefix}assets/apple-touch-icon.png?v=term3">
-    <link rel="stylesheet" href="${prefix}assets/styles.css?v=tools3">
+    <link rel="stylesheet" href="${prefix}assets/styles.css?v=tools4">
     <script type="application/ld+json">
 ${jsonLdSafe}
     </script>
@@ -284,10 +283,10 @@ ${nav}
 function renderFooter(prefix = '') {
   return `    <footer class="site-footer">
         <div class="container">
-            <p><span data-i18n="footer.index">© 2026 LightCone · Sources: OpenRouter, Hugging Face</span> · <a href="${prefix || '/'}" data-i18n="nav.rankings">Rankings</a> · <a href="${prefix}models.html" data-i18n="nav.models">Models</a> · <a href="${prefix}tools.html" data-i18n="nav.tools">Tools</a> · <a href="${prefix}news.html" data-i18n="nav.news">AI News</a> · <span data-i18n="footer.contact">Contact</span>: <a href="mailto:yangf.code@gmail.com">yangf.code@gmail.com</a> · <a href="${prefix}llms.txt">llms.txt</a></p>
+            <p><span data-i18n="footer.index">© 2026 LightCone · Sources: OpenRouter, Hugging Face</span> · <a href="${prefix || '/'}" data-i18n="nav.rankings">Rankings</a> · <a href="${prefix}models.html" data-i18n="nav.models">Models</a> · <a href="${prefix}models-directory.html" data-i18n="footer.directory">Model Directory</a> · <a href="${prefix}tools.html" data-i18n="nav.tools">Tools</a> · <a href="${prefix}news.html" data-i18n="nav.news">AI News</a> · <span data-i18n="footer.contact">Contact</span>: <a href="mailto:yangf.code@gmail.com">yangf.code@gmail.com</a> · <a href="${prefix}llms.txt">llms.txt</a></p>
         </div>
     </footer>
-    <script src="${prefix}assets/i18n.js?v=en10" defer></script>
+    <script src="${prefix}assets/i18n.js?v=en12" defer></script>
     <script src="${prefix}assets/compare-store.js?v=tools1" defer></script>
     <script src="${prefix}assets/compare-actions.js?v=tools1" defer></script>
     <script src="${prefix}assets/page.js?v=tools1" defer></script>`;
@@ -304,6 +303,7 @@ function wrapPage({
   prefix = '',
   active = 'tools',
   body,
+  extraScripts = '',
 }) {
   return `<!DOCTYPE html>
 <html lang="en" data-title-en="${esc(titleEn)}" data-title-zh="${esc(titleZh)}" data-desc-en="${esc(descEn)}" data-desc-zh="${esc(descZh)}">
@@ -320,6 +320,7 @@ ${body}
     </main>
 
 ${renderFooter(prefix)}
+${extraScripts}
 </body>
 </html>
 `;
@@ -736,6 +737,357 @@ ${rows}
   };
 }
 
+const VRAM_PRESETS = [
+  { key: '7b', labelEn: '7B dense (Qwen-style)', params: 7.6, layers: 28, kvHeads: 4, headDim: 128 },
+  { key: '8b', labelEn: '8B dense (Llama-style)', params: 8, layers: 32, kvHeads: 8, headDim: 128 },
+  { key: '14b', labelEn: '14B dense', params: 14.7, layers: 48, kvHeads: 8, headDim: 128 },
+  { key: '32b', labelEn: '32B dense', params: 32.5, layers: 64, kvHeads: 8, headDim: 128 },
+  { key: '70b', labelEn: '70B dense (Llama 3.3-style)', params: 70, layers: 80, kvHeads: 8, headDim: 128 },
+  { key: '405b', labelEn: '405B dense (Llama 3.1-style)', params: 405, layers: 126, kvHeads: 8, headDim: 128 },
+];
+const VRAM_QUANTS = [
+  { key: 'fp16', bytes: 2 },
+  { key: 'fp8', bytes: 1 },
+  { key: 'q6', bytes: 0.8 },
+  { key: 'q5', bytes: 0.68 },
+  { key: 'q4', bytes: 0.56 },
+  { key: 'q3', bytes: 0.43 },
+  { key: 'q2', bytes: 0.3 },
+];
+const VRAM_GUIDE_TIERS = [8, 12, 16, 24, 32, 48, 80];
+
+function fmtGB(value) {
+  if (typeof value !== 'number' || !Number.isFinite(value)) return '—';
+  return `${value.toFixed(value < 10 ? 2 : 1)} GB`;
+}
+
+function vramEstimate({ params, layers, kvHeads, headDim, quantBytes, context, kvBytes = 2, overhead = 1 }) {
+  const weights = params * quantBytes;
+  const kvPerToken = (2 * layers * kvHeads * headDim * kvBytes) / 1e9;
+  const kvCache = kvPerToken * context;
+  const total = weights + kvCache + overhead;
+  return { weights, kvPerToken, kvCache, overhead, total };
+}
+
+function renderDirectoryPage(dataset, models, slugMap) {
+  const sorted = [...models].sort(
+    (a, b) => a.provider.localeCompare(b.provider) || a.name.localeCompare(b.name),
+  );
+  const providers = [...new Set(sorted.map((model) => model.provider))].sort((a, b) => a.localeCompare(b));
+  const date = fmtDate(dataset.updatedAt);
+  const titleEn = 'All AI Models Directory - Pricing, Context & Providers | LightCone';
+  const titleZh = '全部 AI 模型目录 - 价格、上下文与提供商 | LightCone';
+  const descEn = `Browse all ${sorted.length} AI models in the LightCone index grouped by provider, with API pricing, context windows, modalities, and capability tags. Updated ${date}.`;
+  const descZh = `按提供商浏览 LightCone 索引中的全部 ${sorted.length} 个 AI 模型，包含 API 价格、上下文窗口、模态与能力标签。更新于 ${date}。`;
+  const canonical = 'https://lightcone.store/models-directory.html';
+  const providerOptions = providers
+    .map((provider) => `<option value="${esc(provider)}">${esc(provider)}</option>`)
+    .join('\n');
+
+  const rows = sorted
+    .map((model) => {
+      const slug = slugMap.get(model.id);
+      const modelHref = slug
+        ? `models/${slug}.html`
+        : `models.html?q=${encodeURIComponent(model.id)}#models`;
+      const search = `${model.name} ${model.id} ${model.provider}`.toLowerCase();
+      return `<tr data-directory-row data-search="${esc(search)}" data-provider="${esc(model.provider)}" data-open="${model.isOpenWeights ? '1' : '0'}" data-free="${isFree(model) ? '1' : '0'}">
+          <td data-label="${esc(T_LABELS.model)}"><a class="model-name" href="${esc(modelHref)}">${esc(model.name)}</a><div class="model-id">${esc(model.id)}</div><div class="model-id"><a href="${esc(model.url)}" target="_blank" rel="noopener">OpenRouter ↗</a></div></td>
+          <td data-label="${esc(T_LABELS.provider)}">${esc(model.provider)}</td>
+          <td data-label="${esc(T_LABELS.context)}">${esc(fmtTokens(model.contextLength))}</td>
+          <td data-label="${esc(T_LABELS.input)}" class="price">${esc(fmtPrice(model.pricing.inputPerM))}</td>
+          <td data-label="${esc(T_LABELS.output)}" class="price">${esc(fmtPrice(model.pricing.outputPerM))}</td>
+          <td data-label="${esc(T_LABELS.tags)}">${tagsHtml(model)}</td>
+          <td data-label="${esc(T_LABELS.compare)}"><button type="button" class="row-btn compare-toggle" data-compare-id="${esc(model.id)}">Compare</button></td>
+      </tr>`;
+    })
+    .join('\n');
+
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://lightcone.store/' },
+          { '@type': 'ListItem', position: 2, name: 'Tools', item: 'https://lightcone.store/tools.html' },
+          { '@type': 'ListItem', position: 3, name: 'Model Directory', item: canonical },
+        ],
+      },
+      {
+        '@type': 'CollectionPage',
+        name: titleEn,
+        description: descEn,
+        url: canonical,
+        inLanguage: ['en', 'zh-CN'],
+        isPartOf: { '@type': 'WebSite', name: 'LightCone', url: 'https://lightcone.store/' },
+        publisher: { '@type': 'Organization', name: 'LightCone', url: 'https://lightcone.store/' },
+      },
+    ],
+  };
+
+  const body = `        <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <a href="./" data-i18n="nav.home">Home</a><span>/</span><a href="tools.html" data-i18n="nav.tools">Tools</a><span>/</span><span data-i18n="directory.title">All AI Models Directory</span>
+        </nav>
+
+        <section class="panel tool-hero">
+            <div class="hero-eyebrow"><span class="pulse-dot"></span> <span data-i18n="directory.eyebrow">MODEL DIRECTORY</span></div>
+            <h1 class="hero-title" data-i18n="directory.title">All AI Models Directory</h1>
+            <p class="section-hint" data-i18n="directory.hint">Browse every model in the LightCone index grouped by provider. Search or filter to find pricing, context, and capability details.</p>
+            <div class="model-actions">
+                <a class="btn" href="models.html" data-i18n="landing.compareModels">Compare models side by side →</a>
+                <a class="btn" href="best-llm.html" data-i18n="landing.viewSelector">Open interactive selector →</a>
+                <a class="btn" href="llm-cost-calculator.html" data-i18n="landing.cta.cost">Estimate your API cost →</a>
+            </div>
+        </section>
+
+        <section class="panel">
+            <div class="section-head"><h2 data-i18n="directory.title">All AI Models Directory</h2><span id="directoryCount" class="section-meta" ${biAttrs(`${sorted.length} models`, `共 ${sorted.length} 个模型`)}>${sorted.length} models</span></div>
+            <div class="best-controls">
+                <input id="directorySearch" class="search-input" type="search" style="max-width:340px" placeholder="Search model, ID, or provider…" data-i18n-placeholder="directory.searchPlaceholder">
+                <select id="directoryProvider" class="select" aria-label="Provider">
+                    <option value="all" data-i18n="directory.allProviders">All providers</option>
+${providerOptions}
+                </select>
+                <label class="checkbox"><input id="directoryOpen" type="checkbox"> <span data-i18n="filter.open">Open weights</span></label>
+                <label class="checkbox"><input id="directoryFree" type="checkbox"> <span data-i18n="filter.free">Free</span></label>
+            </div>
+            <div id="directoryEmpty" class="empty-item" hidden data-i18n="directory.empty">No matching models.</div>
+            <div class="table-wrap" style="margin-top:12px">
+                <table class="models-table">
+                    <thead>
+                        <tr>
+                            <th data-i18n="best.table.model">Model</th>
+                            <th data-i18n="best.table.provider">Provider</th>
+                            <th data-i18n="best.table.context">Context</th>
+                            <th data-i18n="best.table.input">Input / 1M</th>
+                            <th data-i18n="best.table.output">Output / 1M</th>
+                            <th data-i18n="best.table.tags">Tags</th>
+                            <th data-i18n="best.table.compare">Compare</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+${rows}
+                    </tbody>
+                </table>
+            </div>
+        </section>`;
+
+  return {
+    html: wrapPage({
+      titleEn,
+      titleZh,
+      descEn,
+      descZh,
+      canonical,
+      keywords:
+        'all ai models, ai model directory, llm directory, ai model list, model pricing list, openrouter models list, llm providers, ai model index',
+      jsonLd,
+      prefix: '',
+      active: 'tools',
+      body,
+      extraScripts: '    <script src="assets/models-directory.js?v=tools1" defer></script>',
+    }),
+    manifest: { path: '/models-directory.html', priority: '0.8', type: 'directory' },
+  };
+}
+
+const T_LABELS = {
+  model: 'Model',
+  provider: 'Provider',
+  context: 'Context',
+  input: 'Input / 1M',
+  output: 'Output / 1M',
+  tags: 'Tags',
+  compare: 'Compare',
+};
+
+function renderVramGuidePage(tier, dataset) {
+  const base8 = VRAM_PRESETS.find((item) => item.key === '8b');
+  const base70 = VRAM_PRESETS.find((item) => item.key === '70b');
+  const q4 = VRAM_QUANTS.find((item) => item.key === 'q4').bytes;
+  const context = 8192;
+  const est8 = vramEstimate({ ...base8, quantBytes: q4, context });
+  const est70 = vramEstimate({ ...base70, quantBytes: q4, context });
+  const titleEn = `Can I Run an LLM on ${tier}GB VRAM? Model & Quantization Guide | LightCone`;
+  const titleZh = `${tier}GB 显存能运行什么 LLM？模型规模与量化指南 | LightCone`;
+  const descEn = `See which local LLM sizes and quantization levels fit in ${tier}GB of GPU VRAM at an 8K context. Includes 7B/8B/14B/32B/70B estimates, max context, and FAQ.`;
+  const descZh = `查看 ${tier}GB GPU 显存、8K 上下文下可运行的本地 LLM 规模与量化配置，包含 7B/8B/14B/32B/70B 估算、最大上下文与常见问题。`;
+  const canonical = `https://lightcone.store/can-i-run-llm-on-${tier}gb-vram.html`;
+  const fits8 = est8.total <= tier;
+  const fits70 = est70.total <= tier;
+  const maxCtx8 = tier - est8.weights - est8.overhead > 0
+    ? Math.floor((tier - est8.weights - est8.overhead) / est8.kvPerToken)
+    : 0;
+
+  const presetRows = VRAM_PRESETS.map((preset) => {
+    const est = vramEstimate({ ...preset, quantBytes: q4, context });
+    const maxContext =
+      tier - est.weights - est.overhead > 0
+        ? Math.floor((tier - est.weights - est.overhead) / est.kvPerToken)
+        : 0;
+    const fits = est.total <= tier;
+    return `<tr>
+          <td data-label="${T_LABELS.model}"><span data-i18n="local.preset.${preset.key}">${esc(preset.labelEn)}</span></td>
+          <td data-label="Required VRAM" class="price">${esc(fmtGB(est.total))}</td>
+          <td data-label="Max context">${maxContext > 0 ? `${esc(fmtTokens(maxContext))} tokens` : '—'}</td>
+          <td data-label="Status"><span class="tag ${fits ? 'fit' : 'no-fit'}" data-i18n="${fits ? 'vramGuide.fits' : 'vramGuide.noFit'}">${fits ? 'Fits' : 'Too small'}</span></td>
+      </tr>`;
+  }).join('\n');
+
+  const quantRows = VRAM_QUANTS.map((quant) => {
+    const est = vramEstimate({ ...base8, quantBytes: quant.bytes, context });
+    const fits = est.total <= tier;
+    return `<tr>
+          <td data-label="Quantization"><span data-i18n="local.quant.${quant.key}">${quant.key}</span></td>
+          <td data-label="Required VRAM" class="price">${esc(fmtGB(est.total))}</td>
+          <td data-label="Status"><span class="tag ${fits ? 'fit' : 'no-fit'}" data-i18n="${fits ? 'vramGuide.fits' : 'vramGuide.noFit'}">${fits ? 'Fits' : 'Too small'}</span></td>
+      </tr>`;
+  }).join('\n');
+
+  const introEn = `With ${tier} GB of GPU VRAM, an 8B dense model at Q4_K_M and an 8K context is estimated to need ${fmtGB(est8.total)} including 1 GB runtime overhead, so it ${fits8 ? 'fits' : 'does not fit'} in ${tier} GB. A 70B dense model at the same settings is estimated at ${fmtGB(est70.total)} and ${fits70 ? 'fits' : 'does not fit'}. Use the interactive calculator for exact model architectures, quantization levels, concurrency, and context lengths.`;
+  const introZh = `在 ${tier} GB GPU 显存下，8B 稠密模型使用 Q4_K_M 量化、8K 上下文时预计需要 ${fmtGB(est8.total)}（含 1 GB 运行时开销），${fits8 ? '可以运行' : '无法舒适运行'}；70B 稠密模型在相同设置下预计需要 ${fmtGB(est70.total)}，${fits70 ? '可以运行' : '无法运行'}。你可以使用交互式计算器调整具体架构、量化精度、并发与上下文长度。`;
+
+  const faq = [
+    {
+      q: `Can I run a 70B model on ${tier}GB VRAM?`,
+      a: fits70
+        ? `Yes, a 70B dense model at Q4_K_M with an 8K context is estimated at ${fmtGB(est70.total)} including 1 GB overhead, which fits in ${tier} GB. Longer context or higher concurrency may need more memory.`
+        : `Not comfortably at Q4_K_M with an 8K context: the estimate is ${fmtGB(est70.total)} including 1 GB overhead, above ${tier} GB. Use a smaller model, lower quantization/context, or more VRAM.`,
+      qZh: `${tier}GB 显存能运行 70B 模型吗？`,
+      aZh: fits70
+        ? `可以。70B 稠密模型在 Q4_K_M 量化、8K 上下文下预计需要 ${fmtGB(est70.total)}（含 1 GB 开销），可放入 ${tier} GB 显存。更长上下文或更高并发可能需要更多显存。`
+        : `在 Q4_K_M 量化、8K 上下文下无法舒适运行：预计需要 ${fmtGB(est70.total)}（含 1 GB 开销），超过 ${tier} GB。需要更小模型、更低量化/上下文或更多显存。`,
+    },
+    {
+      q: `How much VRAM does an 8B model need?`,
+      a: `A typical 8B dense model at Q4_K_M with an 8K context is estimated at ${fmtGB(est8.total)} including 1 GB overhead, and it ${fits8 ? 'fits' : 'does not fit'} in ${tier} GB.`,
+      qZh: `8B 模型需要多少显存？`,
+      aZh: `典型 8B 稠密模型在 Q4_K_M 量化、8K 上下文下预计需要 ${fmtGB(est8.total)}（含 1 GB 开销），在 ${tier} GB 显存下${fits8 ? '可以运行' : '无法运行'}。`,
+    },
+    {
+      q: `What context length can I use with 8B Q4 in ${tier}GB VRAM?`,
+      a: maxCtx8 > 0
+        ? `For an 8B dense model at Q4_K_M, ${tier} GB leaves room for roughly ${fmtTokens(maxCtx8)} tokens at concurrency 1, including 1 GB runtime overhead.`
+        : `An 8B dense model at Q4_K_M with 1 GB runtime overhead does not fit in ${tier} GB in this estimate.`,
+      qZh: `在 ${tier}GB 显存下，8B Q4 模型最大能用多长上下文？`,
+      aZh: maxCtx8 > 0
+        ? `对于 8B 稠密模型（Q4_K_M），${tier} GB 显存、并发为 1 时预计可支持约 ${fmtTokens(maxCtx8)} tokens 上下文（含 1 GB 运行时开销）。`
+        : `按当前估算，8B 稠密模型（Q4_K_M）加上 1 GB 运行时开销无法放入 ${tier} GB 显存。`,
+    },
+  ];
+
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://lightcone.store/' },
+          { '@type': 'ListItem', position: 2, name: 'Tools', item: 'https://lightcone.store/tools.html' },
+          { '@type': 'ListItem', position: 3, name: `Can I run an LLM on ${tier}GB VRAM?`, item: canonical },
+        ],
+      },
+      {
+        '@type': 'WebPage',
+        name: titleEn,
+        description: descEn,
+        url: canonical,
+        inLanguage: ['en', 'zh-CN'],
+        isPartOf: { '@type': 'WebSite', name: 'LightCone', url: 'https://lightcone.store/' },
+      },
+      {
+        '@type': 'FAQPage',
+        mainEntity: faq.map((item) => ({
+          '@type': 'Question',
+          name: item.q,
+          acceptedAnswer: { '@type': 'Answer', text: item.a },
+        })),
+      },
+    ],
+  };
+
+  const body = `        <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <a href="./" data-i18n="nav.home">Home</a><span>/</span><a href="tools.html" data-i18n="nav.tools">Tools</a><span>/</span><a href="vram-calculator.html" data-i18n="local.title">Local LLM VRAM Calculator</a><span>/</span><span>${tier} GB VRAM</span>
+        </nav>
+
+        <section class="panel tool-hero">
+            <div class="hero-eyebrow"><span class="pulse-dot"></span> <span data-i18n="vramGuide.eyebrow">VRAM GUIDE</span></div>
+            <h1 class="hero-title" ${biAttrs(`Can I Run an LLM on ${tier}GB VRAM?`, `${tier}GB 显存能运行什么 LLM？`)}>Can I Run an LLM on ${tier}GB VRAM?</h1>
+            <p class="section-hint" ${biAttrs(introEn, introZh)}>${esc(introEn)}</p>
+            <div class="model-actions">
+                <a class="btn" href="vram-calculator.html" data-i18n="vramGuide.cta.calculator">Open VRAM calculator →</a>
+                <a class="btn" href="best-open-source-llm.html" data-i18n="tools.landing.oss">Best Open-Source LLM</a>
+                <a class="btn" href="models-directory.html" data-i18n="model.related.directory">All Models Directory</a>
+            </div>
+        </section>
+
+        <section class="panel">
+            <div class="section-head"><h2 data-i18n="vramGuide.table.required">Required VRAM (Q4_K_M, 8K context)</h2></div>
+            <div class="table-wrap">
+                <table class="models-table">
+                    <thead>
+                        <tr>
+                            <th data-i18n="vramGuide.table.model">Architecture / model size</th>
+                            <th data-i18n="vramGuide.table.required">Required VRAM (Q4_K_M, 8K context)</th>
+                            <th ${biAttrs(`Max context in ${tier} GB`, `${tier} GB 显存下最大上下文`)}>Max context in ${tier} GB</th>
+                            <th data-i18n="vramGuide.table.status">Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+${presetRows}
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="panel">
+            <div class="section-head"><h2 data-i18n="vramGuide.quant.title">8B model by quantization (8K context)</h2></div>
+            <div class="table-wrap">
+                <table class="models-table">
+                    <thead>
+                        <tr>
+                            <th data-i18n="vramGuide.quant.quant">Quantization</th>
+                            <th data-i18n="vramGuide.quant.vram">Required VRAM</th>
+                            <th ${biAttrs(`Fits in ${tier} GB`, `${tier} GB 是否可运行`)}>Fits in ${tier} GB</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+${quantRows}
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="panel">
+            <div class="section-head"><h2 data-i18n="vramGuide.faq.title">FAQ</h2></div>
+            <div class="faq-list">
+                ${faq.map((item) => `<div class="faq-item"><h3 ${biAttrs(item.q, item.qZh)}>${esc(item.q)}</h3><p ${biAttrs(item.a, item.aZh)}>${esc(item.a)}</p></div>`).join('\n')}
+            </div>
+        </section>`;
+
+  return {
+    html: wrapPage({
+      titleEn,
+      titleZh,
+      descEn,
+      descZh,
+      canonical,
+      keywords: `can i run llm on ${tier}gb vram, ${tier}gb vram llm, ${tier}gb vram ai model, local llm vram, vram calculator, run llm locally`,
+      jsonLd,
+      prefix: '',
+      active: 'tools',
+      body,
+    }),
+    manifest: {
+      path: `/can-i-run-llm-on-${tier}gb-vram.html`,
+      priority: '0.8',
+      type: 'vram-guide',
+      tier,
+    },
+  };
+}
+
 function selectCompareModels(dataset, byId) {
   const scores = new Map();
   const weights = { usage: 1.2, coding: 1.0, intelligence: 1.0, longContext: 0.35, lowPrice: 0.25 };
@@ -1097,6 +1449,18 @@ async function main() {
   const free = renderFreePage(dataset, models, slugMap);
   await writeIfChanged(`${ROOT}free-llm-api.html`, free.html);
 
+  // Model directory page.
+  const directory = renderDirectoryPage(dataset, models, slugMap);
+  await writeIfChanged(`${ROOT}models-directory.html`, directory.html);
+  extraPages.push(directory.manifest);
+
+  // VRAM scenario guide pages.
+  for (const tier of VRAM_GUIDE_TIERS) {
+    const guide = renderVramGuidePage(tier, dataset);
+    await writeIfChanged(`${ROOT}can-i-run-llm-on-${tier}gb-vram.html`, guide.html);
+    extraPages.push(guide.manifest);
+  }
+
   // Comparison pages.
   const compareModels = selectCompareModels(dataset, byId);
   await mkdir(COMPARE_DIR, { recursive: true });
@@ -1133,6 +1497,7 @@ async function main() {
   await writeIfChanged(TOOL_MANIFEST_PATH, `${JSON.stringify(manifest, null, 2)}\n`);
   console.log(
     `Built ${LANDING_PAGES.length} best-LLM landing pages, free page (${free.freeCount} models), ` +
+      `model directory, ${VRAM_GUIDE_TIERS.length} VRAM guides, ` +
       `${pairs.length} comparison pages from ${compareModels.map((m) => m.id).join(', ')}`,
   );
 }

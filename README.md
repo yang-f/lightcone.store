@@ -35,6 +35,8 @@
 ├── best-open-source-llm.html
 ├── best-long-context-llm.html
 ├── free-llm-api.html              # 免费 LLM API 列表（自动生成）
+├── models-directory.html          # 全部模型目录（自动生成）
+├── can-i-run-llm-on-*-vram.html   # 按显存规格的本地运行指南（自动生成）
 ├── compare-models.html            # 模型对比索引（自动生成）
 ├── compare/                       # A vs B 静态模型对比页（自动生成）
 ├── open-source.html               # 开源趋势页
@@ -53,6 +55,7 @@
 │   ├── page.js                    # 工具/静态页主题切换
 │   ├── best-llm.js                # 模型选型器交互逻辑
 │   ├── cost-calculator.js         # Token 与成本计算器逻辑
+│   ├── models-directory.js        # 模型目录搜索与筛选
 │   ├── vram-calculator.js         # 本地 LLM 显存计算逻辑
 │   ├── news.json                  # 当天 AI 新闻（含中文摘要）
 │   ├── news-index.json            # 新闻归档日期索引

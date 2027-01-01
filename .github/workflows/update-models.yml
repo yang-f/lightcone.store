@@ -26,10 +26,10 @@ jobs:
       - run: node scripts/build-tool-pages.mjs
       - run: node scripts/build-sitemap.mjs
       - run: |
-          if [ -n "$(git status --porcelain -- assets/models.json assets/model-pages.json assets/tool-pages.json models best-llm-for-coding.html best-llm-for-reasoning.html best-open-source-llm.html best-long-context-llm.html free-llm-api.html compare-models.html compare sitemap.xml)" ]; then
+          if [ -n "$(git status --porcelain -- assets/models.json assets/model-pages.json assets/tool-pages.json models best-llm-for-coding.html best-llm-for-reasoning.html best-open-source-llm.html best-long-context-llm.html free-llm-api.html models-directory.html can-i-run-llm-on-8gb-vram.html can-i-run-llm-on-12gb-vram.html can-i-run-llm-on-16gb-vram.html can-i-run-llm-on-24gb-vram.html can-i-run-llm-on-32gb-vram.html can-i-run-llm-on-48gb-vram.html can-i-run-llm-on-80gb-vram.html compare-models.html compare sitemap.xml)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add -- assets/models.json assets/model-pages.json assets/tool-pages.json models best-llm-for-coding.html best-llm-for-reasoning.html best-open-source-llm.html best-long-context-llm.html free-llm-api.html compare-models.html compare sitemap.xml
+            git add -- assets/models.json assets/model-pages.json assets/tool-pages.json models best-llm-for-coding.html best-llm-for-reasoning.html best-open-source-llm.html best-long-context-llm.html free-llm-api.html models-directory.html can-i-run-llm-on-8gb-vram.html can-i-run-llm-on-12gb-vram.html can-i-run-llm-on-16gb-vram.html can-i-run-llm-on-24gb-vram.html can-i-run-llm-on-32gb-vram.html can-i-run-llm-on-48gb-vram.html can-i-run-llm-on-80gb-vram.html compare-models.html compare sitemap.xml
             git commit -m "chore(data): refresh AI model data and generated pages"
             git push
           else

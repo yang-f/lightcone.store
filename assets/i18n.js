@@ -94,6 +94,7 @@
     'footer.news': { en: '© 2026 LightCone · Sources: public RSS · Chinese summaries by OpenCode', zh: '© 2026 LightCone · 数据来源：公开 RSS · OpenCode 中文摘要' },
     'footer.modelIndex': { en: 'Model Index', zh: '模型索引' },
     'footer.contact': { en: 'Contact', zh: '联系' },
+    'footer.directory': { en: 'Model Directory', zh: '模型目录' },
 
     'hero.eyebrow': { en: 'LIVE AI MODEL INDEX', zh: '实时 AI 模型索引' },
     'hero.titleAccent': { en: 'AI Model Index', zh: 'AI 模型索引' },
@@ -209,6 +210,7 @@
       zh: '价格单位：USD / 百万 token；混合价 = 0.75 × 输入价 + 0.25 × 输出价。能力指数来自 Artificial Analysis（部分模型有）。',
     },
     'models.searchPlaceholder': { en: 'Search model name, ID, or provider…', zh: '搜索模型名称、ID 或提供商…' },
+    'models.directory': { en: 'Browse model directory →', zh: '查看模型目录 →' },
     'modality.all': { en: 'All modalities', zh: '全部模态' },
     'modality.text': { en: 'Text input', zh: '文本输入' },
     'modality.image': { en: 'Image input', zh: '图像输入' },
@@ -332,6 +334,8 @@
     'model.similar.aiCoding': { en: 'AI / Coding', zh: 'AI / 编程' },
     'model.similar.compare': { en: 'Compare', zh: '对比' },
     'model.faq.title': { en: 'FAQ', zh: '常见问题' },
+    'model.related.title': { en: 'Related tools & rankings', zh: '相关工具与榜单' },
+    'model.related.directory': { en: 'All Models Directory', zh: '全部模型目录' },
 
     'table.usage': { en: 'Usage', zh: '用量' },
 
@@ -365,6 +369,12 @@
       zh: '估算在指定量化精度、上下文长度与并发下，本地运行开源 LLM 所需的 GPU 显存。',
     },
     'tools.local.cta': { en: 'Open VRAM calculator →', zh: '打开显存计算器 →' },
+    'tools.directory.title': { en: 'All Models Directory', zh: '全部模型目录' },
+    'tools.directory.desc': {
+      en: 'Browse all 480+ AI models grouped by provider, with search, filters, pricing, context, and direct links.',
+      zh: '按提供商浏览全部 480+ 个 AI 模型，支持搜索、筛选、价格、上下文与直达链接。',
+    },
+    'tools.directory.cta': { en: 'Browse directory →', zh: '查看模型目录 →' },
     'tools.compare.title': { en: 'AI Model Comparisons', zh: 'AI 模型对比' },
     'tools.compare.desc': {
       en: 'Side-by-side pricing, context, and benchmark comparisons for popular model pairs.',
@@ -584,6 +594,36 @@
       en: 'Weight quantization mainly reduces model weight memory. KV cache is controlled separately by context length, concurrency, layers, KV heads, and KV cache precision.',
       zh: '权重量化主要降低模型权重占用；KV 缓存由上下文长度、并发数、层数、KV 头数和 KV 缓存精度单独决定。',
     },
+
+    'directory.eyebrow': { en: 'MODEL DIRECTORY', zh: '模型目录' },
+    'directory.title': { en: 'All AI Models Directory', zh: '全部 AI 模型目录' },
+    'directory.hint': {
+      en: 'Browse every model in the LightCone index grouped by provider. Search or filter to find pricing, context, and capability details.',
+      zh: '按提供商浏览 LightCone 索引中的全部模型，可搜索或筛选价格、上下文与能力信息。',
+    },
+    'directory.searchPlaceholder': { en: 'Search model, ID, or provider…', zh: '搜索模型、ID 或提供商…' },
+    'directory.allProviders': { en: 'All providers', zh: '全部提供商' },
+    'directory.count': { en: '{n} models', zh: '共 {n} 个模型' },
+    'directory.empty': { en: 'No matching models.', zh: '没有匹配的模型。' },
+
+    'local.guides.title': { en: 'VRAM guides by GPU size', zh: '按 GPU 显存规格查看' },
+    'local.guides.hint': {
+      en: 'See which model sizes and quantization levels fit common GPU VRAM sizes.',
+      zh: '查看常见 GPU 显存规格可运行的模型规模与量化配置。',
+    },
+    'vramGuide.eyebrow': { en: 'VRAM GUIDE', zh: '显存指南' },
+    'vramGuide.table.model': { en: 'Architecture / model size', zh: '架构 / 模型规模' },
+    'vramGuide.table.required': { en: 'Required VRAM (Q4_K_M, 8K context)', zh: '所需显存（Q4_K_M，8K 上下文）' },
+    'vramGuide.table.maxContext': { en: 'Max context in {vram} GB', zh: '{vram} GB 显存下最大上下文' },
+    'vramGuide.table.status': { en: 'Status', zh: '状态' },
+    'vramGuide.fits': { en: 'Fits', zh: '可运行' },
+    'vramGuide.noFit': { en: 'Too small', zh: '显存不足' },
+    'vramGuide.quant.title': { en: '8B model by quantization (8K context)', zh: '8B 模型不同量化精度（8K 上下文）' },
+    'vramGuide.quant.quant': { en: 'Quantization', zh: '量化精度' },
+    'vramGuide.quant.vram': { en: 'Required VRAM', zh: '所需显存' },
+    'vramGuide.quant.status': { en: 'Fits in {vram} GB', zh: '{vram} GB 是否可运行' },
+    'vramGuide.cta.calculator': { en: 'Open VRAM calculator →', zh: '打开显存计算器 →' },
+    'vramGuide.faq.title': { en: 'FAQ', zh: '常见问题' },
 
     'category.模型': { en: 'Model', zh: '模型' },
     'category.研究': { en: 'Research', zh: '研究' },

@@ -35,7 +35,6 @@
     <meta property="og:locale:alternate" content="zh_CN">
     <link rel="canonical" href="https://lightcone.store/vram-calculator.html">
     <link rel="alternate" hreflang="en" href="https://lightcone.store/vram-calculator.html">
-    <link rel="alternate" hreflang="zh-CN" href="https://lightcone.store/vram-calculator.html">
     <link rel="alternate" hreflang="x-default" href="https://lightcone.store/vram-calculator.html">
     <meta property="og:url" content="https://lightcone.store/vram-calculator.html">
     <meta property="og:image" content="https://lightcone.store/assets/og-image.png">
@@ -51,7 +50,7 @@
     <link rel="icon" href="/assets/favicon.svg?v=term3" type="image/svg+xml">
     <link rel="alternate icon" href="/favicon.ico?v=term3">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=term3">
-    <link rel="stylesheet" href="assets/styles.css?v=tools3">
+    <link rel="stylesheet" href="assets/styles.css?v=tools4">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -233,6 +232,20 @@
         </section>
 
         <section class="panel">
+            <div class="section-head"><h2 data-i18n="local.guides.title">VRAM guides by GPU size</h2></div>
+            <p class="section-hint" data-i18n="local.guides.hint">See which model sizes and quantization levels fit common GPU VRAM sizes.</p>
+            <div class="model-actions">
+                <a class="btn" href="can-i-run-llm-on-8gb-vram.html">8 GB VRAM</a>
+                <a class="btn" href="can-i-run-llm-on-12gb-vram.html">12 GB VRAM</a>
+                <a class="btn" href="can-i-run-llm-on-16gb-vram.html">16 GB VRAM</a>
+                <a class="btn" href="can-i-run-llm-on-24gb-vram.html">24 GB VRAM</a>
+                <a class="btn" href="can-i-run-llm-on-32gb-vram.html">32 GB VRAM</a>
+                <a class="btn" href="can-i-run-llm-on-48gb-vram.html">48 GB VRAM</a>
+                <a class="btn" href="can-i-run-llm-on-80gb-vram.html">80 GB VRAM</a>
+            </div>
+        </section>
+
+        <section class="panel">
             <div class="section-head"><h2 data-i18n="local.faq.title">FAQ</h2></div>
             <div class="faq-list">
                 <div class="faq-item"><h3 data-i18n="local.faq.q1">How is local LLM VRAM usage calculated?</h3><p data-i18n="local.faq.a1">Weights = parameters × bytes per parameter. KV cache ≈ 2 × layers × KV heads × head dimension × KV bytes × context length × concurrent sequences. Runtime overhead is added on top.</p></div>
@@ -244,10 +257,10 @@
 
     <footer class="site-footer">
         <div class="container">
-            <p><span data-i18n="footer.index">© 2026 LightCone · Sources: OpenRouter, Hugging Face</span> · <a href="/" data-i18n="nav.rankings">Rankings</a> · <a href="models.html" data-i18n="nav.models">Models</a> · <a href="tools.html" data-i18n="nav.tools">Tools</a> · <a href="news.html" data-i18n="nav.news">AI News</a> · <span data-i18n="footer.contact">Contact</span>: <a href="mailto:yangf.code@gmail.com">yangf.code@gmail.com</a> · <a href="llms.txt">llms.txt</a></p>
+            <p><span data-i18n="footer.index">© 2026 LightCone · Sources: OpenRouter, Hugging Face</span> · <a href="/" data-i18n="nav.rankings">Rankings</a> · <a href="models.html" data-i18n="nav.models">Models</a> · <a href="models-directory.html" data-i18n="footer.directory">Model Directory</a> · <a href="tools.html" data-i18n="nav.tools">Tools</a> · <a href="news.html" data-i18n="nav.news">AI News</a> · <span data-i18n="footer.contact">Contact</span>: <a href="mailto:yangf.code@gmail.com">yangf.code@gmail.com</a> · <a href="llms.txt">llms.txt</a></p>
         </div>
     </footer>
-    <script src="assets/i18n.js?v=en10" defer></script>
+    <script src="assets/i18n.js?v=en12" defer></script>
     <script src="assets/page.js?v=tools1" defer></script>
     <script src="assets/vram-calculator.js?v=tools1" defer></script>
 </body>

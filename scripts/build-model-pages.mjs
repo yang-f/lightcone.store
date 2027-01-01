@@ -318,6 +318,19 @@ function renderPage(model, { slug, similar, updatedAt }) {
     ],
   };
   const jsonLdSafe = JSON.stringify(jsonLd, null, 2).replace(/</g, '\\u003c');
+  const relatedLinks = [];
+  if (free) relatedLinks.push(['free-llm-api.html', 'tools.landing.free', 'Best Free LLM API']);
+  if (model.isOpenWeights) relatedLinks.push(['best-open-source-llm.html', 'tools.landing.oss', 'Best Open-Source LLM']);
+  if (model.benchmarks?.codingAgentIndex != null) relatedLinks.push(['best-llm-for-coding.html', 'tools.landing.coding', 'Best LLM for Coding']);
+  if (model.benchmarks?.intelligenceIndex != null) relatedLinks.push(['best-llm-for-reasoning.html', 'tools.landing.reasoning', 'Best LLM for Reasoning']);
+  if ((model.contextLength || 0) >= 200000) relatedLinks.push(['best-long-context-llm.html', 'tools.landing.longContext', 'Best Long-Context LLM']);
+  relatedLinks.push(['llm-cost-calculator.html', 'tools.cost.title', 'LLM Cost Calculator']);
+  if (model.isOpenWeights) relatedLinks.push(['vram-calculator.html', 'tools.local.title', 'Local LLM VRAM Calculator']);
+  relatedLinks.push(['compare-models.html', 'tools.compare.title', 'AI Model Comparisons']);
+  relatedLinks.push(['models-directory.html', 'model.related.directory', 'All Models Directory']);
+  const relatedHtml = relatedLinks
+    .map(([file, key, label]) => `<a class="btn" href="../${file}" data-i18n="${key}">${esc(label)}</a>`)
+    .join('\n                ');
 
   return `<!DOCTYPE html>
 <html lang="en" data-title-en="${esc(titleEn)}" data-title-zh="${esc(titleZh)}" data-desc-en="${esc(descriptionEn)}" data-desc-zh="${esc(descriptionZh)}">
@@ -367,7 +380,7 @@ function renderPage(model, { slug, similar, updatedAt }) {
     <link rel="icon" href="../assets/favicon.svg?v=term3" type="image/svg+xml">
     <link rel="alternate icon" href="../favicon.ico?v=term3">
     <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png?v=term3">
-    <link rel="stylesheet" href="../assets/styles.css?v=tools3">
+    <link rel="stylesheet" href="../assets/styles.css?v=tools4">
     <script type="application/ld+json">
 ${jsonLdSafe}
     </script>
@@ -468,14 +481,21 @@ ${similarRows}
                 ${faq.map((item) => `<div class="faq-item"><h3 ${biAttrs(item.q, item.qZh)}>${esc(item.q)}</h3><p ${biAttrs(item.a, item.aZh)}>${esc(item.a)}</p></div>`).join('\n')}
             </div>
         </section>
+
+        <section class="panel">
+            <div class="section-head"><h2 data-i18n="model.related.title">Related tools &amp; rankings</h2></div>
+            <div class="model-actions">
+                ${relatedHtml}
+            </div>
+        </section>
     </main>
 
     <footer class="site-footer">
         <div class="container">
-            <p><span data-i18n="footer.index">© 2026 LightCone · Sources: OpenRouter, Hugging Face</span> · <a href="../" data-i18n="nav.rankings">Rankings</a> · <a href="../models.html" data-i18n="nav.models">Models</a> · <a href="../news.html" data-i18n="nav.news">AI News</a> · <span data-i18n="footer.contact">Contact</span>: <a href="mailto:yangf.code@gmail.com">yangf.code@gmail.com</a> · <a href="../llms.txt">llms.txt</a></p>
+            <p><span data-i18n="footer.index">© 2026 LightCone · Sources: OpenRouter, Hugging Face</span> · <a href="../" data-i18n="nav.rankings">Rankings</a> · <a href="../models.html" data-i18n="nav.models">Models</a> · <a href="../models-directory.html" data-i18n="footer.directory">Model Directory</a> · <a href="../news.html" data-i18n="nav.news">AI News</a> · <span data-i18n="footer.contact">Contact</span>: <a href="mailto:yangf.code@gmail.com">yangf.code@gmail.com</a> · <a href="../llms.txt">llms.txt</a></p>
         </div>
     </footer>
-    <script src="../assets/i18n.js?v=en10" defer></script>
+    <script src="../assets/i18n.js?v=en12" defer></script>
     <script src="../assets/model.js?v=split2" defer></script>
 </body>
 </html>

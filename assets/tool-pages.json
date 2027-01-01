@@ -344,6 +344,53 @@
       "key": "longContext"
     },
     {
+      "path": "/models-directory.html",
+      "priority": "0.8",
+      "type": "directory"
+    },
+    {
+      "path": "/can-i-run-llm-on-8gb-vram.html",
+      "priority": "0.8",
+      "type": "vram-guide",
+      "tier": 8
+    },
+    {
+      "path": "/can-i-run-llm-on-12gb-vram.html",
+      "priority": "0.8",
+      "type": "vram-guide",
+      "tier": 12
+    },
+    {
+      "path": "/can-i-run-llm-on-16gb-vram.html",
+      "priority": "0.8",
+      "type": "vram-guide",
+      "tier": 16
+    },
+    {
+      "path": "/can-i-run-llm-on-24gb-vram.html",
+      "priority": "0.8",
+      "type": "vram-guide",
+      "tier": 24
+    },
+    {
+      "path": "/can-i-run-llm-on-32gb-vram.html",
+      "priority": "0.8",
+      "type": "vram-guide",
+      "tier": 32
+    },
+    {
+      "path": "/can-i-run-llm-on-48gb-vram.html",
+      "priority": "0.8",
+      "type": "vram-guide",
+      "tier": 48
+    },
+    {
+      "path": "/can-i-run-llm-on-80gb-vram.html",
+      "priority": "0.8",
+      "type": "vram-guide",
+      "tier": 80
+    },
+    {
       "path": "/compare/anthropic-claude-opus-5-6-vs-google-gemini-4-neon.html",
       "priority": "0.7",
       "type": "compare",

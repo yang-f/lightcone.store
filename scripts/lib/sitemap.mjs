@@ -11,24 +11,51 @@ export const STATIC_PAGES = [
   { path: '/open-source.html', priority: '0.7' },
 ];
 
-export function renderSitemap(updatedAt, modelPages = [], extraPages = []) {
-  const lastmod =
-    typeof updatedAt === 'string' ? updatedAt.slice(0, 10) : new Date().toISOString().slice(0, 10);
+function normalizeDate(value, fallback) {
+  if (typeof value !== 'string') return fallback;
+  const date = value.slice(0, 10);
+  return /^\d{4}-\d{2}-\d{2}$/.test(date) ? date : fallback;
+}
+
+export function renderSitemap(
+  updatedAt,
+  modelPages = [],
+  extraPages = [],
+  lastmodOverrides = {},
+) {
+  const fallbackDate =
+    typeof updatedAt === 'string'
+      ? updatedAt.slice(0, 10)
+      : new Date().toISOString().slice(0, 10);
   const entries = new Map();
   for (const page of STATIC_PAGES) {
-    entries.set(page.path, { path: page.path, priority: page.priority });
+    entries.set(page.path, {
+      path: page.path,
+      priority: page.priority,
+      lastmod: normalizeDate(lastmodOverrides[page.path], fallbackDate),
+    });
   }
   for (const page of modelPages) {
-    entries.set(`/models/${page.slug}.html`, { path: `/models/${page.slug}.html`, priority: '0.7' });
+    if (!page || !page.slug) continue;
+    const path = `/models/${page.slug}.html`;
+    entries.set(path, {
+      path,
+      priority: page.priority || '0.7',
+      lastmod: normalizeDate(page.lastmod || page.updatedAt, fallbackDate),
+    });
   }
   for (const page of extraPages) {
     if (!page || !page.path) continue;
     const path = page.path.startsWith('/') ? page.path : `/${page.path}`;
-    entries.set(path, { path, priority: page.priority || '0.7' });
+    entries.set(path, {
+      path,
+      priority: page.priority || '0.7',
+      lastmod: normalizeDate(page.lastmod || page.updatedAt, fallbackDate),
+    });
   }
   const body = [...entries.values()]
     .map(
-      ({ path, priority }) => `  <url>
+      ({ path, priority, lastmod }) => `  <url>
     <loc>https://lightcone.store${path}</loc>
     <lastmod>${lastmod}</lastmod>
     <changefreq>daily</changefreq>

@@ -46,7 +46,6 @@
     <meta name="twitter:image" content="https://lightcone.store/assets/og-image.png">
     <meta name="twitter:image:alt" content="LightCone AI Model Pricing Comparison and LLM API Cost Calculator">
     <link rel="alternate" hreflang="en" href="https://lightcone.store/models.html">
-    <link rel="alternate" hreflang="zh-CN" href="https://lightcone.store/models.html">
     <link rel="alternate" hreflang="x-default" href="https://lightcone.store/models.html">
     <link rel="alternate" type="application/json" href="/assets/models.json" title="LightCone AI 模型数据">
     <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
@@ -55,7 +54,7 @@
     <link rel="alternate icon" href="/favicon.ico?v=term3">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=term3">
     <link rel="preload" as="fetch" href="assets/models.json" crossorigin="anonymous">
-    <link rel="stylesheet" href="assets/styles.css?v=tools3">
+    <link rel="stylesheet" href="assets/styles.css?v=tools4">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -164,7 +163,10 @@
             <section id="models" class="panel">
                 <div class="section-head">
                     <h2 data-i18n="models.title">AI Model Pricing Comparison</h2>
-                    <span id="modelStatus" class="status-badge" hidden></span>
+                    <div class="model-actions" style="margin-top:0">
+                        <span id="modelStatus" class="status-badge" hidden></span>
+                        <a class="btn" href="models-directory.html" data-i18n="models.directory">Browse model directory →</a>
+                    </div>
                 </div>
                 <p class="section-hint" data-i18n="models.hint">Prices in USD / 1M tokens; blended = 0.75 × input + 0.25 × output. Capability indices from Artificial Analysis (partial coverage).</p>
                 <div class="model-controls">
@@ -221,7 +223,7 @@
         </div>
     </footer>
 
-    <script src="assets/i18n.js?v=en10" defer></script>
+    <script src="assets/i18n.js?v=en12" defer></script>
     <script src="assets/compare-store.js?v=tools1" defer></script>
     <script src="assets/app.js?v=split2" defer></script>
 </body>

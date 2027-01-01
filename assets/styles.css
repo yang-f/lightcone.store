@@ -1304,3 +1304,6 @@ main.page-main { padding-bottom: 24px; }
     min-width: 92px;
   }
 }
+
+/* Ensure hero link stays readable on hover in both light and dark themes */
+.hero-link:hover { color: var(--text); }

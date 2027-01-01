@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en" data-title-en="Can I Run an LLM on 12GB VRAM? Model &amp; Quantization Guide | LightCone" data-title-zh="12GB 显存能运行什么 LLM？模型规模与量化指南 | LightCone" data-desc-en="See which local LLM sizes and quantization levels fit in 12GB of GPU VRAM at an 8K context. Includes 7B/8B/14B/32B/70B estimates, max context, and FAQ." data-desc-zh="查看 12GB GPU 显存、8K 上下文下可运行的本地 LLM 规模与量化配置，包含 7B/8B/14B/32B/70B 估算、最大上下文与常见问题。">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-25YLPBS239"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-25YLPBS239');
+    </script>
+    <!-- End Google tag (gtag.js) -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="See which local LLM sizes and quantization levels fit in 12GB of GPU VRAM at an 8K context. Includes 7B/8B/14B/32B/70B estimates, max context, and FAQ.">
+    <meta name="keywords" content="can i run llm on 12gb vram, 12gb vram llm, 12gb vram ai model, local llm vram, vram calculator, run llm locally">
+    <meta name="author" content="LightCone">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#ffffff">
+    <script>
+        (function () {
+            try {
+                if (localStorage.getItem('lightcone.theme') === 'dark') {
+                    document.documentElement.setAttribute('data-theme', 'dark');
+                }
+            } catch (e) {}
+        })();
+    </script>
+    <meta property="og:title" content="Can I Run an LLM on 12GB VRAM? Model &amp; Quantization Guide | LightCone">
+    <meta property="og:description" content="See which local LLM sizes and quantization levels fit in 12GB of GPU VRAM at an 8K context. Includes 7B/8B/14B/32B/70B estimates, max context, and FAQ.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="LightCone">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="zh_CN">
+    <link rel="canonical" href="https://lightcone.store/can-i-run-llm-on-12gb-vram.html">
+    <link rel="alternate" hreflang="en" href="https://lightcone.store/can-i-run-llm-on-12gb-vram.html">
+    <link rel="alternate" hreflang="x-default" href="https://lightcone.store/can-i-run-llm-on-12gb-vram.html">
+    <meta property="og:url" content="https://lightcone.store/can-i-run-llm-on-12gb-vram.html">
+    <meta property="og:image" content="https://lightcone.store/assets/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:alt" content="Can I Run an LLM on 12GB VRAM? Model &amp; Quantization Guide | LightCone">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Can I Run an LLM on 12GB VRAM? Model &amp; Quantization Guide | LightCone">
+    <meta name="twitter:description" content="See which local LLM sizes and quantization levels fit in 12GB of GPU VRAM at an 8K context. Includes 7B/8B/14B/32B/70B estimates, max context, and FAQ.">
+    <meta name="twitter:image" content="https://lightcone.store/assets/og-image.png">
+    <title>Can I Run an LLM on 12GB VRAM? Model &amp; Quantization Guide | LightCone</title>
+    <link rel="icon" href="assets/favicon.svg?v=term3" type="image/svg+xml">
+    <link rel="alternate icon" href="favicon.ico?v=term3">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=term3">
+    <link rel="stylesheet" href="assets/styles.css?v=tools4">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://lightcone.store/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Tools",
+          "item": "https://lightcone.store/tools.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Can I run an LLM on 12GB VRAM?",
+          "item": "https://lightcone.store/can-i-run-llm-on-12gb-vram.html"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "name": "Can I Run an LLM on 12GB VRAM? Model & Quantization Guide | LightCone",
+      "description": "See which local LLM sizes and quantization levels fit in 12GB of GPU VRAM at an 8K context. Includes 7B/8B/14B/32B/70B estimates, max context, and FAQ.",
+      "url": "https://lightcone.store/can-i-run-llm-on-12gb-vram.html",
+      "inLanguage": [
+        "en",
+        "zh-CN"
+      ],
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "LightCone",
+        "url": "https://lightcone.store/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I run a 70B model on 12GB VRAM?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not comfortably at Q4_K_M with an 8K context: the estimate is 42.9 GB including 1 GB overhead, above 12 GB. Use a smaller model, lower quantization/context, or more VRAM."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much VRAM does an 8B model need?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A typical 8B dense model at Q4_K_M with an 8K context is estimated at 6.55 GB including 1 GB overhead, and it fits in 12 GB."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What context length can I use with 8B Q4 in 12GB VRAM?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For an 8B dense model at Q4_K_M, 12 GB leaves room for roughly 49.7K tokens at concurrency 1, including 1 GB runtime overhead."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+</head>
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MFF6LK3V"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="logo"><a class="logo-home" href="" aria-label="Back to LightCone home" data-i18n-aria="nav.homeAria"><img src="assets/logo.svg?v=term3" alt="LightCone logo" width="36" height="36" style="vertical-align:middle"> <span class="brand">LightCone</span></a></div>
+            <nav class="site-nav" aria-label="Page navigation">
+                <a href="/" data-i18n="nav.rankings">Rankings</a>
+                <a href="models.html" data-i18n="nav.models">Models</a>
+                <a href="open-source.html" data-i18n="nav.oss">Open Source</a>
+                <a href="tools.html" class="active" aria-current="page" data-i18n="nav.tools">Tools</a>
+                <a href="news.html" data-i18n="nav.news">AI News</a>
+            </nav>
+            <div class="controls">
+                <button id="langToggle" class="btn lang-toggle" type="button" aria-label="Switch to Chinese" title="Switch to Chinese">ZH</button>
+                <button id="themeToggle" class="btn theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch to dark theme">☾</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container page-main">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <a href="./" data-i18n="nav.home">Home</a><span>/</span><a href="tools.html" data-i18n="nav.tools">Tools</a><span>/</span><a href="vram-calculator.html" data-i18n="local.title">Local LLM VRAM Calculator</a><span>/</span><span>12 GB VRAM</span>
+        </nav>
+
+        <section class="panel tool-hero">
+            <div class="hero-eyebrow"><span class="pulse-dot"></span> <span data-i18n="vramGuide.eyebrow">VRAM GUIDE</span></div>
+            <h1 class="hero-title" data-i18n-en="Can I Run an LLM on 12GB VRAM?" data-i18n-zh="12GB 显存能运行什么 LLM？">Can I Run an LLM on 12GB VRAM?</h1>
+            <p class="section-hint" data-i18n-en="With 12 GB of GPU VRAM, an 8B dense model at Q4_K_M and an 8K context is estimated to need 6.55 GB including 1 GB runtime overhead, so it fits in 12 GB. A 70B dense model at the same settings is estimated at 42.9 GB and does not fit. Use the interactive calculator for exact model architectures, quantization levels, concurrency, and context lengths." data-i18n-zh="在 12 GB GPU 显存下，8B 稠密模型使用 Q4_K_M 量化、8K 上下文时预计需要 6.55 GB（含 1 GB 运行时开销），可以运行；70B 稠密模型在相同设置下预计需要 42.9 GB，无法运行。你可以使用交互式计算器调整具体架构、量化精度、并发与上下文长度。">With 12 GB of GPU VRAM, an 8B dense model at Q4_K_M and an 8K context is estimated to need 6.55 GB including 1 GB runtime overhead, so it fits in 12 GB. A 70B dense model at the same settings is estimated at 42.9 GB and does not fit. Use the interactive calculator for exact model architectures, quantization levels, concurrency, and context lengths.</p>
+            <div class="model-actions">
+                <a class="btn" href="vram-calculator.html" data-i18n="vramGuide.cta.calculator">Open VRAM calculator →</a>
+                <a class="btn" href="best-open-source-llm.html" data-i18n="tools.landing.oss">Best Open-Source LLM</a>
+                <a class="btn" href="models-directory.html" data-i18n="model.related.directory">All Models Directory</a>
+            </div>
+        </section>
+
+        <section class="panel">
+            <div class="section-head"><h2 data-i18n="vramGuide.table.required">Required VRAM (Q4_K_M, 8K context)</h2></div>
+            <div class="table-wrap">
+                <table class="models-table">
+                    <thead>
+                        <tr>
+                            <th data-i18n="vramGuide.table.model">Architecture / model size</th>
+                            <th data-i18n="vramGuide.table.required">Required VRAM (Q4_K_M, 8K context)</th>
+                            <th data-i18n-en="Max context in 12 GB" data-i18n-zh="12 GB 显存下最大上下文">Max context in 12 GB</th>
+                            <th data-i18n="vramGuide.table.status">Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+<tr>
+          <td data-label="Model"><span data-i18n="local.preset.7b">7B dense (Qwen-style)</span></td>
+          <td data-label="Required VRAM" class="price">5.73 GB</td>
+          <td data-label="Max context">117.6K tokens</td>
+          <td data-label="Status"><span class="tag fit" data-i18n="vramGuide.fits">Fits</span></td>
+      </tr>
+<tr>
+          <td data-label="Model"><span data-i18n="local.preset.8b">8B dense (Llama-style)</span></td>
+          <td data-label="Required VRAM" class="price">6.55 GB</td>
+          <td data-label="Max context">49.7K tokens</td>
+          <td data-label="Status"><span class="tag fit" data-i18n="vramGuide.fits">Fits</span></td>
+      </tr>
+<tr>
+          <td data-label="Model"><span data-i18n="local.preset.14b">14B dense</span></td>
+          <td data-label="Required VRAM" class="price">10.8 GB</td>
+          <td data-label="Max context">14.1K tokens</td>
+          <td data-label="Status"><span class="tag fit" data-i18n="vramGuide.fits">Fits</span></td>
+      </tr>
+<tr>
+          <td data-label="Model"><span data-i18n="local.preset.32b">32B dense</span></td>
+          <td data-label="Required VRAM" class="price">21.3 GB</td>
+          <td data-label="Max context">—</td>
+          <td data-label="Status"><span class="tag no-fit" data-i18n="vramGuide.noFit">Too small</span></td>
+      </tr>
+<tr>
+          <td data-label="Model"><span data-i18n="local.preset.70b">70B dense (Llama 3.3-style)</span></td>
+          <td data-label="Required VRAM" class="price">42.9 GB</td>
+          <td data-label="Max context">—</td>
+          <td data-label="Status"><span class="tag no-fit" data-i18n="vramGuide.noFit">Too small</span></td>
+      </tr>
+<tr>
+          <td data-label="Model"><span data-i18n="local.preset.405b">405B dense (Llama 3.1-style)</span></td>
+          <td data-label="Required VRAM" class="price">232.0 GB</td>
+          <td data-label="Max context">—</td>
+          <td data-label="Status"><span class="tag no-fit" data-i18n="vramGuide.noFit">Too small</span></td>
+      </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="panel">
+            <div class="section-head"><h2 data-i18n="vramGuide.quant.title">8B model by quantization (8K context)</h2></div>
+            <div class="table-wrap">
+                <table class="models-table">
+                    <thead>
+                        <tr>
+                            <th data-i18n="vramGuide.quant.quant">Quantization</th>
+                            <th data-i18n="vramGuide.quant.vram">Required VRAM</th>
+                            <th data-i18n-en="Fits in 12 GB" data-i18n-zh="12 GB 是否可运行">Fits in 12 GB</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+<tr>
+          <td data-label="Quantization"><span data-i18n="local.quant.fp16">fp16</span></td>
+          <td data-label="Required VRAM" class="price">18.1 GB</td>
+          <td data-label="Status"><span class="tag no-fit" data-i18n="vramGuide.noFit">Too small</span></td>
+      </tr>
+<tr>
+          <td data-label="Quantization"><span data-i18n="local.quant.fp8">fp8</span></td>
+          <td data-label="Required VRAM" class="price">10.1 GB</td>
+          <td data-label="Status"><span class="tag fit" data-i18n="vramGuide.fits">Fits</span></td>
+      </tr>
+<tr>
+          <td data-label="Quantization"><span data-i18n="local.quant.q6">q6</span></td>
+          <td data-label="Required VRAM" class="price">8.47 GB</td>
+          <td data-label="Status"><span class="tag fit" data-i18n="vramGuide.fits">Fits</span></td>
+      </tr>
+<tr>
+          <td data-label="Quantization"><span data-i18n="local.quant.q5">q5</span></td>
+          <td data-label="Required VRAM" class="price">7.51 GB</td>
+          <td data-label="Status"><span class="tag fit" data-i18n="vramGuide.fits">Fits</span></td>
+      </tr>
+<tr>
+          <td data-label="Quantization"><span data-i18n="local.quant.q4">q4</span></td>
+          <td data-label="Required VRAM" class="price">6.55 GB</td>
+          <td data-label="Status"><span class="tag fit" data-i18n="vramGuide.fits">Fits</span></td>
+      </tr>
+<tr>
+          <td data-label="Quantization"><span data-i18n="local.quant.q3">q3</span></td>
+          <td data-label="Required VRAM" class="price">5.51 GB</td>
+          <td data-label="Status"><span class="tag fit" data-i18n="vramGuide.fits">Fits</span></td>
+      </tr>
+<tr>
+          <td data-label="Quantization"><span data-i18n="local.quant.q2">q2</span></td>
+          <td data-label="Required VRAM" class="price">4.47 GB</td>
+          <td data-label="Status"><span class="tag fit" data-i18n="vramGuide.fits">Fits</span></td>
+      </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="panel">
+            <div class="section-head"><h2 data-i18n="vramGuide.faq.title">FAQ</h2></div>
+            <div class="faq-list">
+                <div class="faq-item"><h3 data-i18n-en="Can I run a 70B model on 12GB VRAM?" data-i18n-zh="12GB 显存能运行 70B 模型吗？">Can I run a 70B model on 12GB VRAM?</h3><p data-i18n-en="Not comfortably at Q4_K_M with an 8K context: the estimate is 42.9 GB including 1 GB overhead, above 12 GB. Use a smaller model, lower quantization/context, or more VRAM." data-i18n-zh="在 Q4_K_M 量化、8K 上下文下无法舒适运行：预计需要 42.9 GB（含 1 GB 开销），超过 12 GB。需要更小模型、更低量化/上下文或更多显存。">Not comfortably at Q4_K_M with an 8K context: the estimate is 42.9 GB including 1 GB overhead, above 12 GB. Use a smaller model, lower quantization/context, or more VRAM.</p></div>
+<div class="faq-item"><h3 data-i18n-en="How much VRAM does an 8B model need?" data-i18n-zh="8B 模型需要多少显存？">How much VRAM does an 8B model need?</h3><p data-i18n-en="A typical 8B dense model at Q4_K_M with an 8K context is estimated at 6.55 GB including 1 GB overhead, and it fits in 12 GB." data-i18n-zh="典型 8B 稠密模型在 Q4_K_M 量化、8K 上下文下预计需要 6.55 GB（含 1 GB 开销），在 12 GB 显存下可以运行。">A typical 8B dense model at Q4_K_M with an 8K context is estimated at 6.55 GB including 1 GB overhead, and it fits in 12 GB.</p></div>
+<div class="faq-item"><h3 data-i18n-en="What context length can I use with 8B Q4 in 12GB VRAM?" data-i18n-zh="在 12GB 显存下，8B Q4 模型最大能用多长上下文？">What context length can I use with 8B Q4 in 12GB VRAM?</h3><p data-i18n-en="For an 8B dense model at Q4_K_M, 12 GB leaves room for roughly 49.7K tokens at concurrency 1, including 1 GB runtime overhead." data-i18n-zh="对于 8B 稠密模型（Q4_K_M），12 GB 显存、并发为 1 时预计可支持约 49.7K tokens 上下文（含 1 GB 运行时开销）。">For an 8B dense model at Q4_K_M, 12 GB leaves room for roughly 49.7K tokens at concurrency 1, including 1 GB runtime overhead.</p></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p><span data-i18n="footer.index">© 2026 LightCone · Sources: OpenRouter, Hugging Face</span> · <a href="/" data-i18n="nav.rankings">Rankings</a> · <a href="models.html" data-i18n="nav.models">Models</a> · <a href="models-directory.html" data-i18n="footer.directory">Model Directory</a> · <a href="tools.html" data-i18n="nav.tools">Tools</a> · <a href="news.html" data-i18n="nav.news">AI News</a> · <span data-i18n="footer.contact">Contact</span>: <a href="mailto:yangf.code@gmail.com">yangf.code@gmail.com</a> · <a href="llms.txt">llms.txt</a></p>
+        </div>
+    </footer>
+    <script src="assets/i18n.js?v=en12" defer></script>
+    <script src="assets/compare-store.js?v=tools1" defer></script>
+    <script src="assets/compare-actions.js?v=tools1" defer></script>
+    <script src="assets/page.js?v=tools1" defer></script>
+
+</body>
+</html>

@@ -27,7 +27,8 @@ const OPENCODE_TIMEOUT_MS = 90000;
 const OPENCODE_MODELS = (
   process.env.OPENCODE_MODELS ||
   [
-    process.env.OPENCODE_MODEL || 'opencode/deepseek-v4.1-flash-free',
+    process.env.OPENCODE_MODEL || 'opencode/minimax-m2.5-free',
+    'opencode/deepseek-v4.1-flash-free',
     'opencode/big-pickle',
     'opencode/flint-v1.1-free',
   ].join(',')

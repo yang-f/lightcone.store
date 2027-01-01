@@ -105,7 +105,7 @@ node scripts/update-news.mjs
 ```
 
 - 抓取 OpenAI、DeepMind、Hugging Face、The Verge、TechCrunch、MIT Technology Review、Google News 的公开 RSS
-- 按顺序尝试 `opencode/deepseek-v4.1-flash-free`、`opencode/big-pickle`、`opencode/flint-v1.1-free` 等免费 OpenCode 模型（可用 `OPENCODE_MODELS` 覆盖）：先翻译成中文，再生成 100–120 字中文摘要
+- 按顺序尝试 `opencode/minimax-m2.5-free`、`opencode/deepseek-v4.1-flash-free`、`opencode/big-pickle`、`opencode/flint-v1.1-free` 等免费 OpenCode 模型（可用 `OPENCODE_MODELS` 覆盖）：先翻译成中文，再生成 100–120 字中文摘要
 - 所有模型都失败时脚本非零退出并保留旧数据，避免把英文原文发布到页面
 - 本地调试可设置 `NEWS_SKIP_OPENCODE=1` 使用原始 RSS 内容兜底
 - 输出 `assets/news.json`、`assets/news/YYYY-MM-DD.json` 与 `assets/news-index.json`

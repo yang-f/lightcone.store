@@ -29,7 +29,7 @@ jobs:
       - name: Fetch and summarize AI news
         run: node scripts/update-news.mjs
         env:
-          OPENCODE_MODEL: opencode/deepseek-v4.1-flash-free
+          OPENCODE_MODEL: opencode/minimax-m2.5-free
       - name: Commit news updates
         run: |
           if [ -n "$(git status --porcelain -- assets/news.json assets/news assets/news-index.json)" ]; then

@@ -1,26 +1,26 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T12:24:42.474Z",
+  "updatedAt": "2027-01-01T15:20:33.289Z",
   "sources": [
     {
       "id": "openrouter-models",
       "name": "OpenRouter Models API",
       "url": "https://openrouter.ai/api/v1/models",
-      "fetchedAt": "2027-01-01T12:24:42.474Z",
+      "fetchedAt": "2027-01-01T15:20:33.289Z",
       "status": "ok"
     },
     {
       "id": "openrouter-usage",
       "name": "OpenRouter Usage Stats",
       "url": "https://openrouter.ai/api/frontend/v1/public/stats/rankings/models",
-      "fetchedAt": "2027-01-01T12:24:42.474Z",
+      "fetchedAt": "2027-01-01T15:20:33.289Z",
       "status": "ok"
     },
     {
       "id": "huggingface-trending",
       "name": "Hugging Face Trending Models",
       "url": "https://huggingface.co/api/models?sort=trendingScore&limit=30",
-      "fetchedAt": "2027-01-01T12:24:42.474Z",
+      "fetchedAt": "2027-01-01T15:20:33.289Z",
       "status": "ok"
     }
   ],
@@ -5262,10 +5262,10 @@
         "text"
       ],
       "pricing": {
-        "inputPerM": 0.032878,
-        "outputPerM": 0.120553,
-        "cacheReadPerM": 0.009225,
-        "blendedPerM": 0.054797
+        "inputPerM": 0.0455,
+        "outputPerM": 0.221,
+        "cacheReadPerM": 0.02275,
+        "blendedPerM": 0.089375
       },
       "isOpenWeights": true,
       "supportsTools": true,
@@ -5364,10 +5364,10 @@
         "text"
       ],
       "pricing": {
-        "inputPerM": 0.059,
-        "outputPerM": 0.098,
-        "cacheReadPerM": 0.029,
-        "blendedPerM": 0.06875
+        "inputPerM": 0.041,
+        "outputPerM": 0.069,
+        "cacheReadPerM": 0.021,
+        "blendedPerM": 0.048
       },
       "isOpenWeights": true,
       "supportsTools": true,
@@ -6730,10 +6730,10 @@
         "text"
       ],
       "pricing": {
-        "inputPerM": 0.15,
-        "outputPerM": 0.6,
-        "cacheReadPerM": 0.015,
-        "blendedPerM": 0.2625
+        "inputPerM": 0.075,
+        "outputPerM": 0.3,
+        "cacheReadPerM": 0.0075,
+        "blendedPerM": 0.13125
       },
       "isOpenWeights": true,
       "supportsTools": true,
@@ -13736,6 +13736,35 @@
       }
     },
     {
+      "id": "river/river-1-base",
+      "name": "River: River-1 Base",
+      "provider": "River",
+      "url": "https://openrouter.ai/river/river-1-base",
+      "created": "2027-01-01",
+      "contextLength": 1048576,
+      "maxOutput": 131072,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "pricing": {
+        "inputPerM": 1,
+        "outputPerM": 5,
+        "cacheReadPerM": 0.1,
+        "blendedPerM": 2
+      },
+      "isOpenWeights": true,
+      "supportsTools": false,
+      "supportsReasoning": false,
+      "benchmarks": {
+        "intelligenceIndex": null,
+        "codingAgentIndex": null
+      },
+      "usage": null
+    },
+    {
       "id": "sakana/fugu-max",
       "name": "Sakana: Fugu Max",
       "provider": "Sakana",
@@ -15998,9 +16027,9 @@
       "id": "TelegramMessenger/TinyASR",
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "author": "TelegramMessenger",
-      "likes": 3931,
-      "downloads": 0,
-      "trendingScore": 3218,
+      "likes": 4008,
+      "downloads": 284439,
+      "trendingScore": 3284,
       "pipelineTag": "automatic-speech-recognition",
       "lastModified": null
     },
@@ -16008,9 +16037,9 @@
       "id": "openbmb/MiniCPM-o-5_5",
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
       "author": "openbmb",
-      "likes": 997,
-      "downloads": 3182,
-      "trendingScore": 837,
+      "likes": 1014,
+      "downloads": 6204,
+      "trendingScore": 854,
       "pipelineTag": "any-to-any",
       "lastModified": null
     },
@@ -16018,9 +16047,9 @@
       "id": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "author": "Qwen",
-      "likes": 12746,
-      "downloads": 639930,
-      "trendingScore": 608,
+      "likes": 12760,
+      "downloads": 657885,
+      "trendingScore": 605,
       "pipelineTag": "image-text-to-text",
       "lastModified": null
     },
@@ -16028,9 +16057,9 @@
       "id": "sand-ai/MAGI-2",
       "url": "https://huggingface.co/sand-ai/MAGI-2",
       "author": "sand-ai",
-      "likes": 704,
-      "downloads": 1919,
-      "trendingScore": 557,
+      "likes": 711,
+      "downloads": 3198,
+      "trendingScore": 564,
       "pipelineTag": "text-to-video",
       "lastModified": null
     },
@@ -16038,9 +16067,9 @@
       "id": "FermionResearch/Neutrino-2",
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "author": "FermionResearch",
-      "likes": 1261,
-      "downloads": 21384,
-      "trendingScore": 522,
+      "likes": 1262,
+      "downloads": 22745,
+      "trendingScore": 505,
       "pipelineTag": "text-generation",
       "lastModified": null
     },
@@ -16048,8 +16077,8 @@
       "id": "neuphonic/neutts-mini-1",
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "author": "neuphonic",
-      "likes": 1035,
-      "downloads": 22587,
+      "likes": 1045,
+      "downloads": 24637,
       "trendingScore": 496,
       "pipelineTag": "text-to-speech",
       "lastModified": null
@@ -16058,19 +16087,9 @@
       "id": "meta-models/Muse-Glimmer-1.5-30B",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "author": "meta-models",
-      "likes": 2620,
-      "downloads": 115570,
-      "trendingScore": 467,
-      "pipelineTag": "image-text-to-text",
-      "lastModified": null
-    },
-    {
-      "id": "inclusionAI/Ling-3.3-flash",
-      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
-      "author": "inclusionAI",
-      "likes": 675,
-      "downloads": 7607,
-      "trendingScore": 445,
+      "likes": 2627,
+      "downloads": 120281,
+      "trendingScore": 466,
       "pipelineTag": "image-text-to-text",
       "lastModified": null
     },
@@ -16078,9 +16097,9 @@
       "id": "unsloth/Qwen4-35B-A3B-GGUF",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
       "author": "unsloth",
-      "likes": 5490,
-      "downloads": 52172787,
-      "trendingScore": 434,
+      "likes": 5498,
+      "downloads": 53237403,
+      "trendingScore": 437,
       "pipelineTag": "image-text-to-text",
       "lastModified": null
     },
@@ -16088,19 +16107,29 @@
       "id": "Lightricks/LTX-2.5",
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "author": "Lightricks",
-      "likes": 18350,
+      "likes": 18368,
       "downloads": 3978334,
       "trendingScore": 384,
       "pipelineTag": "image-to-video",
       "lastModified": null
     },
     {
+      "id": "inclusionAI/Ling-3.3-flash",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "author": "inclusionAI",
+      "likes": 675,
+      "downloads": 8451,
+      "trendingScore": 380,
+      "pipelineTag": "image-text-to-text",
+      "lastModified": null
+    },
+    {
       "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "author": "mistralai",
-      "likes": 3319,
-      "downloads": 63506,
-      "trendingScore": 382,
+      "likes": 3329,
+      "downloads": 66182,
+      "trendingScore": 380,
       "pipelineTag": "image-text-to-text",
       "lastModified": null
     },
@@ -16108,9 +16137,9 @@
       "id": "zai-org/GLM-5.4",
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "author": "zai-org",
-      "likes": 1463,
-      "downloads": 26325,
-      "trendingScore": 378,
+      "likes": 1466,
+      "downloads": 28564,
+      "trendingScore": 376,
       "pipelineTag": "image-text-to-text",
       "lastModified": null
     },
@@ -16118,59 +16147,59 @@
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "author": "deepseek-ai",
-      "likes": 5758,
-      "downloads": 279586,
-      "trendingScore": 358,
+      "likes": 5763,
+      "downloads": 289252,
+      "trendingScore": 353,
       "pipelineTag": "image-text-to-text",
-      "lastModified": null
-    },
-    {
-      "id": "facebook/stem-fission",
-      "url": "https://huggingface.co/facebook/stem-fission",
-      "author": "facebook",
-      "likes": 404,
-      "downloads": 0,
-      "trendingScore": 303,
-      "pipelineTag": "audio-to-audio",
       "lastModified": null
     },
     {
       "id": "riverai-org/River-1-Base",
       "url": "https://huggingface.co/riverai-org/River-1-Base",
       "author": "riverai-org",
-      "likes": 301,
-      "downloads": 0,
-      "trendingScore": 288,
+      "likes": 327,
+      "downloads": 15,
+      "trendingScore": 314,
       "pipelineTag": "text-generation",
       "lastModified": null
     },
     {
-      "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-      "author": "nvidia",
-      "likes": 763,
-      "downloads": 227064,
-      "trendingScore": 242,
-      "pipelineTag": "text-generation",
+      "id": "facebook/stem-fission",
+      "url": "https://huggingface.co/facebook/stem-fission",
+      "author": "facebook",
+      "likes": 411,
+      "downloads": 54478,
+      "trendingScore": 310,
+      "pipelineTag": "audio-to-audio",
       "lastModified": null
     },
     {
       "id": "Agnes-AI/Agnes-3.1-Flash",
       "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash",
       "author": "Agnes-AI",
-      "likes": 252,
-      "downloads": 0,
-      "trendingScore": 239,
+      "likes": 268,
+      "downloads": 98,
+      "trendingScore": 254,
       "pipelineTag": "image-text-to-text",
+      "lastModified": null
+    },
+    {
+      "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "author": "nvidia",
+      "likes": 767,
+      "downloads": 243592,
+      "trendingScore": 238,
+      "pipelineTag": "text-generation",
       "lastModified": null
     },
     {
       "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "author": "AtomicChat",
-      "likes": 5563,
-      "downloads": 22086841,
-      "trendingScore": 228.2,
+      "likes": 5572,
+      "downloads": 22673218,
+      "trendingScore": 227.49999999999997,
       "pipelineTag": "image-text-to-text",
       "lastModified": null
     },
@@ -16178,9 +16207,9 @@
       "id": "oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
       "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
       "author": "oracomputing",
-      "likes": 399,
-      "downloads": 230707,
-      "trendingScore": 211,
+      "likes": 402,
+      "downloads": 256388,
+      "trendingScore": 213,
       "pipelineTag": "image-text-to-text",
       "lastModified": null
     },
@@ -16189,8 +16218,8 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "author": "nvidia",
       "likes": 1470,
-      "downloads": 29808,
-      "trendingScore": 209,
+      "downloads": 32667,
+      "trendingScore": 201,
       "pipelineTag": "text-generation",
       "lastModified": null
     },
@@ -16198,9 +16227,9 @@
       "id": "black-forest-labs/flux-3-image-klein-comfy",
       "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
       "author": "black-forest-labs",
-      "likes": 6478,
-      "downloads": 1256045,
-      "trendingScore": 200,
+      "likes": 6486,
+      "downloads": 1260314,
+      "trendingScore": 196,
       "pipelineTag": "image-to-image",
       "lastModified": null
     },
@@ -16209,8 +16238,8 @@
       "url": "https://huggingface.co/ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
       "author": "ISTA-DASLab",
       "likes": 522,
-      "downloads": 1293264,
-      "trendingScore": 194,
+      "downloads": 1403637,
+      "trendingScore": 188,
       "pipelineTag": "image-text-to-text",
       "lastModified": null
     },
@@ -16218,19 +16247,29 @@
       "id": "vllm-sr/mobius-1-flash",
       "url": "https://huggingface.co/vllm-sr/mobius-1-flash",
       "author": "vllm-sr",
-      "likes": 276,
-      "downloads": 1191,
-      "trendingScore": 178,
+      "likes": 281,
+      "downloads": 1377,
+      "trendingScore": 183,
       "pipelineTag": "zero-shot-classification",
+      "lastModified": null
+    },
+    {
+      "id": "Agnes-AI/Agnes-3.1-Pro",
+      "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro",
+      "author": "Agnes-AI",
+      "likes": 174,
+      "downloads": 65,
+      "trendingScore": 169,
+      "pipelineTag": "image-text-to-text",
       "lastModified": null
     },
     {
       "id": "tencent/Hy4.1-flash",
       "url": "https://huggingface.co/tencent/Hy4.1-flash",
       "author": "tencent",
-      "likes": 763,
-      "downloads": 12120,
-      "trendingScore": 177,
+      "likes": 764,
+      "downloads": 13063,
+      "trendingScore": 169,
       "pipelineTag": "image-text-to-text",
       "lastModified": null
     },
@@ -16238,9 +16277,9 @@
       "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
       "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
       "author": "AtomicChat",
-      "likes": 1511,
-      "downloads": 5681879,
-      "trendingScore": 171.5,
+      "likes": 1516,
+      "downloads": 5866419,
+      "trendingScore": 168.7,
       "pipelineTag": "image-text-to-text",
       "lastModified": null
     },
@@ -16248,9 +16287,9 @@
       "id": "facebook/sam-3d-body-dinov3",
       "url": "https://huggingface.co/facebook/sam-3d-body-dinov3",
       "author": "facebook",
-      "likes": 4424,
+      "likes": 4431,
       "downloads": 27144,
-      "trendingScore": 168,
+      "trendingScore": 166,
       "pipelineTag": null,
       "lastModified": null
     },
@@ -16258,8 +16297,8 @@
       "id": "inclusionAI/Agent-Venus-35BA3B",
       "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B",
       "author": "inclusionAI",
-      "likes": 435,
-      "downloads": 11008,
+      "likes": 439,
+      "downloads": 11356,
       "trendingScore": 166,
       "pipelineTag": "image-text-to-text",
       "lastModified": null
@@ -16268,9 +16307,9 @@
       "id": "LoyalAI/loyal-6gb",
       "url": "https://huggingface.co/LoyalAI/loyal-6gb",
       "author": "LoyalAI",
-      "likes": 1325,
-      "downloads": 627716,
-      "trendingScore": 163,
+      "likes": 1329,
+      "downloads": 638692,
+      "trendingScore": 159,
       "pipelineTag": "text-generation",
       "lastModified": null
     },
@@ -16278,20 +16317,10 @@
       "id": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
       "url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
       "author": "ISTA-DASLab",
-      "likes": 784,
-      "downloads": 1951602,
-      "trendingScore": 159,
+      "likes": 785,
+      "downloads": 2069251,
+      "trendingScore": 158,
       "pipelineTag": "image-text-to-text",
-      "lastModified": null
-    },
-    {
-      "id": "meta-llama/Meta-Llama-3-8B-Instruct",
-      "url": "https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct",
-      "author": "meta-llama",
-      "likes": 8633,
-      "downloads": 379067,
-      "trendingScore": 157,
-      "pipelineTag": "text-generation",
       "lastModified": null
     }
   ],
@@ -16330,10 +16359,10 @@
       "sao10k/l3-lunaris-8b",
       "thinkingmachines/inkling-2-mini",
       "openai/gpt-oss-20b:batch",
+      "google/gemma-4-31b-it",
       "qwen/qwen4-35b-a3b",
       "upstage/solar-mini-4-5",
       "google/gemma-4-26b-a4b-it:tee",
-      "google/gemma-4-26b-a4b-it",
       "openai/gpt-oss-20b",
       "qwen/qwen3.7-flash",
       "openai/gpt-oss-120b:batch",
@@ -16383,6 +16412,7 @@
       "openai/gpt-5.6-luna:batch"
     ],
     "newest": [
+      "river/river-1-base",
       "moonshotai/kimi-k3.2-flash",
       "tencent/hy4.1-flash",
       "tencent/hy4.1-flash:tee",
@@ -16401,8 +16431,7 @@
       "meta/muse-glimmer-1.5:tee",
       "mistralai/mistral-5-flash",
       "mistralai/mistral-5-nano",
-      "nex-agi/nex-ic",
-      "google/lyria-4"
+      "nex-agi/nex-ic"
     ],
     "openSourceTrending": [
       "TelegramMessenger/TinyASR",
@@ -16412,16 +16441,16 @@
       "FermionResearch/Neutrino-2",
       "neuphonic/neutts-mini-1",
       "meta-models/Muse-Glimmer-1.5-30B",
-      "inclusionAI/Ling-3.3-flash",
       "unsloth/Qwen4-35B-A3B-GGUF",
       "Lightricks/LTX-2.5",
+      "inclusionAI/Ling-3.3-flash",
       "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "zai-org/GLM-5.4",
       "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "facebook/stem-fission",
       "riverai-org/River-1-Base",
-      "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "facebook/stem-fission",
       "Agnes-AI/Agnes-3.1-Flash",
+      "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
       "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
       "nvidia/Nemotron-Labs-Cascade-3-30B-A3B"

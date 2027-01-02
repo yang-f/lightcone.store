@@ -23,18 +23,22 @@ const ARCHIVE_DIR = `${ROOT}assets/news`;
 const INDEX_PATH = `${ROOT}assets/news-index.json`;
 const INDEX_TMP_PATH = `${INDEX_PATH}.tmp`;
 const TIMEOUT_MS = 20000;
-const OPENCODE_TIMEOUT_MS = 90000;
+const OPENCODE_TIMEOUT_MS = 45000;
 const OPENCODE_MODELS = (
   process.env.OPENCODE_MODELS ||
   [
-    process.env.OPENCODE_MODEL || 'opencode/minimax-m2.5-free',
-    'opencode/big-pickle',
-    'opencode/flint-v1.1-free',
+    process.env.OPENCODE_MODEL || 'opencode/deepseek-v4.1-flash-free',
+    'opencode/hy4-flash-free',
+    'opencode/nemotron-3.5-lightning-free',
+    'opencode/mimo-v2.6-flash-free',
+    'opencode/muse-ember-1.1-free',
+    'opencode/crux-alpha-free',
   ].join(',')
 )
   .split(',')
   .map((model) => model.trim())
-  .filter(Boolean);
+  .filter(Boolean)
+  .filter((model, index, models) => models.indexOf(model) === index);
 
 function currentDateInShanghai(now = new Date()) {
   const parts = new Intl.DateTimeFormat('en-CA', {
@@ -80,20 +84,22 @@ function runOpencode(prompt, model) {
   return result.stdout;
 }
 
-function runOpencodeStage(prompt, parser, parserArg) {
+function runOpencodeStage(prompt, parser, parserArg, stageName = 'opencode') {
   let lastError = null;
   for (const model of OPENCODE_MODELS) {
+    console.log(`[info] ${stageName}: trying model ${model}`);
     try {
       const stdout = runOpencode(prompt, model);
       const parsed = parser(stdout, parserArg);
       if (!parsed) throw new Error('opencode output did not contain valid JSON');
+      console.log(`[info] ${stageName}: using model ${model}`);
       return { result: parsed, model };
     } catch (err) {
       lastError = err;
-      console.warn(`[warn] opencode model ${model} failed: ${err.message}`);
+      console.warn(`[warn] ${stageName}: model ${model} failed: ${err.message}`);
     }
   }
-  throw lastError || new Error('All opencode models failed');
+  throw lastError || new Error(`All opencode models failed for ${stageName}`);
 }
 
 async function writeJsonAtomic(path, tempPath, value) {
@@ -192,11 +198,13 @@ async function main() {
       buildTranslationPrompt(candidates),
       parseTranslationOutput,
       candidates,
+      'translation',
     );
     const summary = runOpencodeStage(
       buildChineseSummaryPrompt(translation.result),
       parseSummaryOutput,
       translation.result,
+      'summary',
     );
     items = summary.result;
     console.log(`opencode models used: translation=${translation.model}, summary=${summary.model}`);

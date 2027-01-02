@@ -1,26 +1,26 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T21:20:04.408Z",
+  "updatedAt": "2027-01-02T00:35:23.119Z",
   "sources": [
     {
       "id": "openrouter-models",
       "name": "OpenRouter Models API",
       "url": "https://openrouter.ai/api/v1/models",
-      "fetchedAt": "2027-01-01T21:20:04.408Z",
+      "fetchedAt": "2027-01-02T00:35:23.119Z",
       "status": "ok"
     },
     {
       "id": "openrouter-usage",
       "name": "OpenRouter Usage Stats",
       "url": "https://openrouter.ai/api/frontend/v1/public/stats/rankings/models",
-      "fetchedAt": "2027-01-01T21:20:04.408Z",
+      "fetchedAt": "2027-01-02T00:35:23.119Z",
       "status": "ok"
     },
     {
       "id": "huggingface-trending",
       "name": "Hugging Face Trending Models",
       "url": "https://huggingface.co/api/models?sort=trendingScore&limit=30",
-      "fetchedAt": "2027-01-01T21:20:04.408Z",
+      "fetchedAt": "2027-01-02T00:35:23.119Z",
       "status": "ok"
     }
   ],
@@ -922,8 +922,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 1416670063,
-        "requests": 114578
+        "tokens": 1600316447,
+        "requests": 114831
       }
     },
     {
@@ -954,8 +954,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 905587818,
-        "requests": 86397
+        "tokens": 910016745,
+        "requests": 86764
       }
     },
     {
@@ -986,8 +986,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 413596852,
-        "requests": 43031
+        "tokens": 396584290,
+        "requests": 43805
       }
     },
     {
@@ -1018,8 +1018,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 3186077264,
-        "requests": 209644
+        "tokens": 3297756939,
+        "requests": 217293
       }
     },
     {
@@ -1050,8 +1050,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 3198290154,
-        "requests": 174403
+        "tokens": 3361047559,
+        "requests": 179959
       }
     },
     {
@@ -1082,8 +1082,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 10632297,
-        "requests": 16855
+        "tokens": 11809433,
+        "requests": 17348
       }
     },
     {
@@ -1114,8 +1114,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 284793047188,
-        "requests": 3248163
+        "tokens": 260915398689,
+        "requests": 3046505
       }
     },
     {
@@ -1146,8 +1146,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 12367320,
-        "requests": 4848
+        "tokens": 12546159,
+        "requests": 4870
       }
     },
     {
@@ -1178,8 +1178,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 1698952826,
-        "requests": 12945
+        "tokens": 1483470134,
+        "requests": 11534
       }
     },
     {
@@ -1213,8 +1213,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 463236465,
-        "requests": 371040
+        "tokens": 494310456,
+        "requests": 374528
       }
     },
     {
@@ -1246,8 +1246,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 709416413,
-        "requests": 441139
+        "tokens": 718174496,
+        "requests": 460698
       }
     },
     {
@@ -1278,8 +1278,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 14927009824,
-        "requests": 7292756
+        "tokens": 14348545169,
+        "requests": 7184218
       }
     },
     {
@@ -1311,8 +1311,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 226989235,
-        "requests": 69863
+        "tokens": 189888715,
+        "requests": 71889
       }
     },
     {
@@ -1345,8 +1345,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 7893308324,
-        "requests": 320014
+        "tokens": 7888278320,
+        "requests": 318214
       }
     },
     {
@@ -1413,8 +1413,8 @@
         "codingAgentIndex": 52
       },
       "usage": {
-        "tokens": 14040327131,
-        "requests": 242441
+        "tokens": 14153417178,
+        "requests": 227299
       }
     },
     {
@@ -1481,8 +1481,8 @@
         "codingAgentIndex": 58
       },
       "usage": {
-        "tokens": 482277381879,
-        "requests": 8656110
+        "tokens": 480050285168,
+        "requests": 6613303
       }
     },
     {
@@ -1515,8 +1515,8 @@
         "codingAgentIndex": 58
       },
       "usage": {
-        "tokens": 296869725,
-        "requests": 51855
+        "tokens": 314804051,
+        "requests": 52619
       }
     },
     {
@@ -1549,8 +1549,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 63574374020,
-        "requests": 18180020
+        "tokens": 61919294408,
+        "requests": 17943488
       }
     },
     {
@@ -1617,8 +1617,8 @@
         "codingAgentIndex": 30
       },
       "usage": {
-        "tokens": 2684152164314,
-        "requests": 266519362
+        "tokens": 2653333285136,
+        "requests": 259592169
       }
     },
     {
@@ -1651,8 +1651,8 @@
         "codingAgentIndex": 30
       },
       "usage": {
-        "tokens": 28349337307,
-        "requests": 5784179
+        "tokens": 24220667061,
+        "requests": 4806760
       }
     },
     {
@@ -1746,7 +1746,10 @@
         "intelligenceIndex": null,
         "codingAgentIndex": null
       },
-      "usage": null
+      "usage": {
+        "tokens": 45099353,
+        "requests": 237
+      }
     },
     {
       "id": "anthropic/claude-opus-4.1",
@@ -1778,8 +1781,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 190240348,
-        "requests": 33908
+        "tokens": 362169204,
+        "requests": 43492
       }
     },
     {
@@ -1812,8 +1815,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 5532990269,
-        "requests": 450986
+        "tokens": 5588708776,
+        "requests": 442932
       }
     },
     {
@@ -1877,8 +1880,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 27050508186,
-        "requests": 1148693
+        "tokens": 26721310554,
+        "requests": 1175648
       }
     },
     {
@@ -1945,8 +1948,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 14904535750,
-        "requests": 669393
+        "tokens": 15197059393,
+        "requests": 665233
       }
     },
     {
@@ -2010,8 +2013,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 31012043432,
-        "requests": 1297841
+        "tokens": 30829585394,
+        "requests": 1271581
       }
     },
     {
@@ -2078,8 +2081,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 40577563185,
-        "requests": 1178060
+        "tokens": 40574948586,
+        "requests": 1702560
       }
     },
     {
@@ -2112,8 +2115,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 21741717,
-        "requests": 15812
+        "tokens": 17509331,
+        "requests": 7156
       }
     },
     {
@@ -2146,8 +2149,8 @@
         "codingAgentIndex": 58
       },
       "usage": {
-        "tokens": 4027023883474,
-        "requests": 43313005
+        "tokens": 4055567809287,
+        "requests": 44007837
       }
     },
     {
@@ -2180,8 +2183,8 @@
         "codingAgentIndex": 58
       },
       "usage": {
-        "tokens": 18034078792,
-        "requests": 656906
+        "tokens": 13741941230,
+        "requests": 494493
       }
     },
     {
@@ -2214,8 +2217,8 @@
         "codingAgentIndex": 60
       },
       "usage": {
-        "tokens": 1640806721362,
-        "requests": 14409351
+        "tokens": 1691417180320,
+        "requests": 15102934
       }
     },
     {
@@ -2248,8 +2251,8 @@
         "codingAgentIndex": 60
       },
       "usage": {
-        "tokens": 1536325849,
-        "requests": 410554
+        "tokens": 1650663726,
+        "requests": 325701
       }
     },
     {
@@ -2282,8 +2285,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 37383905304,
-        "requests": 5168551
+        "tokens": 38924148727,
+        "requests": 5246836
       }
     },
     {
@@ -2316,8 +2319,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 115656143240,
-        "requests": 9352184
+        "tokens": 115964559489,
+        "requests": 9382605
       }
     },
     {
@@ -2350,8 +2353,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 951911,
-        "requests": 165
+        "tokens": 948217,
+        "requests": 164
       }
     },
     {
@@ -2384,8 +2387,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 189112209266,
-        "requests": 6506722
+        "tokens": 183871252354,
+        "requests": 6507427
       }
     },
     {
@@ -2418,8 +2421,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 24826435,
-        "requests": 28742
+        "tokens": 24740244,
+        "requests": 28721
       }
     },
     {
@@ -2452,8 +2455,8 @@
         "codingAgentIndex": 56
       },
       "usage": {
-        "tokens": 1540101266188,
-        "requests": 38644152
+        "tokens": 1738589399882,
+        "requests": 38733805
       }
     },
     {
@@ -2486,8 +2489,8 @@
         "codingAgentIndex": 56
       },
       "usage": {
-        "tokens": 4317591434,
-        "requests": 393633
+        "tokens": 3721408280,
+        "requests": 358832
       }
     },
     {
@@ -2520,8 +2523,8 @@
         "codingAgentIndex": 57
       },
       "usage": {
-        "tokens": 1209059109284,
-        "requests": 22570745
+        "tokens": 1226620172993,
+        "requests": 22816399
       }
     },
     {
@@ -2554,8 +2557,8 @@
         "codingAgentIndex": 57
       },
       "usage": {
-        "tokens": 4440600113,
-        "requests": 502228
+        "tokens": 3709406508,
+        "requests": 498579
       }
     },
     {
@@ -2586,8 +2589,8 @@
         "codingAgentIndex": 34
       },
       "usage": {
-        "tokens": 6194567382,
-        "requests": 207103
+        "tokens": 5635037555,
+        "requests": 189945
       }
     },
     {
@@ -2618,8 +2621,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 50655075,
-        "requests": 21133
+        "tokens": 53604971,
+        "requests": 22885
       }
     },
     {
@@ -2652,8 +2655,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 974681662,
-        "requests": 99744
+        "tokens": 972841526,
+        "requests": 93847
       }
     },
     {
@@ -2686,8 +2689,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 1262806157,
-        "requests": 138659
+        "tokens": 1843809452,
+        "requests": 156936
       }
     },
     {
@@ -2720,8 +2723,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 6939271749,
-        "requests": 5123456
+        "tokens": 6098793409,
+        "requests": 4481353
       }
     },
     {
@@ -2753,8 +2756,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 554879918,
-        "requests": 284758
+        "tokens": 505077909,
+        "requests": 261639
       }
     },
     {
@@ -2785,8 +2788,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 2366866505,
-        "requests": 927373
+        "tokens": 2320704503,
+        "requests": 921377
       }
     },
     {
@@ -2817,8 +2820,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 48312622,
-        "requests": 63760
+        "tokens": 56589173,
+        "requests": 36691
       }
     },
     {
@@ -2850,8 +2853,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 694218274,
-        "requests": 185209
+        "tokens": 679476218,
+        "requests": 185147
       }
     },
     {
@@ -2882,8 +2885,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 113360469,
-        "requests": 142037
+        "tokens": 112067233,
+        "requests": 126781
       }
     },
     {
@@ -2914,8 +2917,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 6893270,
-        "requests": 19754
+        "tokens": 7384369,
+        "requests": 19819
       }
     },
     {
@@ -2946,8 +2949,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 182119924,
-        "requests": 269910
+        "tokens": 159745794,
+        "requests": 258077
       }
     },
     {
@@ -2978,8 +2981,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 14160008702,
-        "requests": 6588678
+        "tokens": 14610966007,
+        "requests": 6600836
       }
     },
     {
@@ -3010,8 +3013,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 13728439070,
-        "requests": 2768855
+        "tokens": 13641198664,
+        "requests": 2703487
       }
     },
     {
@@ -3042,8 +3045,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 43561766740,
-        "requests": 11618677
+        "tokens": 43385400244,
+        "requests": 11577525
       }
     },
     {
@@ -3074,8 +3077,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 9089472672,
-        "requests": 915477
+        "tokens": 9119942451,
+        "requests": 916250
       }
     },
     {
@@ -3106,8 +3109,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 4278199599,
-        "requests": 649760
+        "tokens": 4242314324,
+        "requests": 643454
       }
     },
     {
@@ -3138,8 +3141,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 231008092458,
-        "requests": 30378547
+        "tokens": 234183609583,
+        "requests": 30868829
       }
     },
     {
@@ -3170,8 +3173,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 10214594889,
-        "requests": 857479
+        "tokens": 10470613501,
+        "requests": 875350
       }
     },
     {
@@ -3202,8 +3205,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 124457680,
-        "requests": 72172
+        "tokens": 129835622,
+        "requests": 73079
       }
     },
     {
@@ -3234,8 +3237,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 1772045682561,
-        "requests": 170435911
+        "tokens": 1774030799663,
+        "requests": 169226425
       }
     },
     {
@@ -3266,8 +3269,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 1358893204312,
-        "requests": 164115369
+        "tokens": 1336622507565,
+        "requests": 165723863
       }
     },
     {
@@ -3298,8 +3301,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 5242671426,
-        "requests": 1130023
+        "tokens": 5229081345,
+        "requests": 1116335
       }
     },
     {
@@ -3331,8 +3334,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 18389122918,
-        "requests": 795124
+        "tokens": 18874706700,
+        "requests": 774354
       }
     },
     {
@@ -3363,8 +3366,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 434936182573,
-        "requests": 17207931
+        "tokens": 437553305199,
+        "requests": 17395240
       }
     },
     {
@@ -3395,8 +3398,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 608589271160,
-        "requests": 33636529
+        "tokens": 605288709833,
+        "requests": 32841794
       }
     },
     {
@@ -3415,10 +3418,10 @@
         "text"
       ],
       "pricing": {
-        "inputPerM": 0.13,
-        "outputPerM": 0.59,
-        "cacheReadPerM": 0.002,
-        "blendedPerM": 0.245
+        "inputPerM": 0.05,
+        "outputPerM": 0.24,
+        "cacheReadPerM": 0.024,
+        "blendedPerM": 0.0975
       },
       "isOpenWeights": true,
       "supportsTools": true,
@@ -3428,8 +3431,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 8919787870167,
-        "requests": 366889472
+        "tokens": 8552274464981,
+        "requests": 366316824
       }
     },
     {
@@ -3461,8 +3464,8 @@
         "codingAgentIndex": 37
       },
       "usage": {
-        "tokens": 26214310886113,
-        "requests": 776856389
+        "tokens": 25969420021680,
+        "requests": 770032263
       }
     },
     {
@@ -3494,8 +3497,8 @@
         "codingAgentIndex": 37
       },
       "usage": {
-        "tokens": 41514407853,
-        "requests": 25230689
+        "tokens": 41037070110,
+        "requests": 25009987
       }
     },
     {
@@ -3527,8 +3530,8 @@
         "codingAgentIndex": 37
       },
       "usage": {
-        "tokens": 15670340364,
-        "requests": 166555
+        "tokens": 9360385312,
+        "requests": 110094
       }
     },
     {
@@ -3560,8 +3563,8 @@
         "codingAgentIndex": 49
       },
       "usage": {
-        "tokens": 128408664561910,
-        "requests": 1709600091
+        "tokens": 127098287931535,
+        "requests": 1729984107
       }
     },
     {
@@ -3593,8 +3596,8 @@
         "codingAgentIndex": 49
       },
       "usage": {
-        "tokens": 255327463325,
-        "requests": 54571126
+        "tokens": 206452875190,
+        "requests": 43351441
       }
     },
     {
@@ -3626,8 +3629,8 @@
         "codingAgentIndex": 49
       },
       "usage": {
-        "tokens": 348792637144,
-        "requests": 2223965
+        "tokens": 365644915615,
+        "requests": 2289244
       }
     },
     {
@@ -3659,8 +3662,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 11964460199,
-        "requests": 6187795
+        "tokens": 12619761784,
+        "requests": 7022540
       }
     },
     {
@@ -3693,8 +3696,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 753500204,
-        "requests": 63521
+        "tokens": 820439369,
+        "requests": 65399
       }
     },
     {
@@ -3726,8 +3729,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 120799271,
-        "requests": 32091
+        "tokens": 117141763,
+        "requests": 30068
       }
     },
     {
@@ -3760,8 +3763,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 1386778938,
-        "requests": 558628
+        "tokens": 1366501755,
+        "requests": 555735
       }
     },
     {
@@ -3796,8 +3799,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 266142265810,
-        "requests": 105378639
+        "tokens": 267410264726,
+        "requests": 104994398
       }
     },
     {
@@ -3832,8 +3835,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 634112803299,
-        "requests": 71463808
+        "tokens": 628730683621,
+        "requests": 69481757
       }
     },
     {
@@ -3868,8 +3871,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 109867291,
-        "requests": 64945
+        "tokens": 91321841,
+        "requests": 53681
       }
     },
     {
@@ -3902,8 +3905,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 651512002,
-        "requests": 233107
+        "tokens": 683653923,
+        "requests": 247890
       }
     },
     {
@@ -3936,8 +3939,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 6589824100,
-        "requests": 3261593
+        "tokens": 6601439581,
+        "requests": 3266444
       }
     },
     {
@@ -3972,8 +3975,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 434054433912,
-        "requests": 105510854
+        "tokens": 434457093075,
+        "requests": 105205669
       }
     },
     {
@@ -4006,8 +4009,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 1230764455,
-        "requests": 520647
+        "tokens": 1280077470,
+        "requests": 541172
       }
     },
     {
@@ -4040,8 +4043,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 1692055,
-        "requests": 999
+        "tokens": 1688048,
+        "requests": 990
       }
     },
     {
@@ -4076,8 +4079,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 12212827968,
-        "requests": 4042212
+        "tokens": 11810417462,
+        "requests": 1838549
       }
     },
     {
@@ -4112,8 +4115,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 48640954697,
-        "requests": 4869366
+        "tokens": 46657764103,
+        "requests": 4658645
       }
     },
     {
@@ -4148,8 +4151,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 225496088,
-        "requests": 21581
+        "tokens": 224416428,
+        "requests": 22041
       }
     },
     {
@@ -4184,8 +4187,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 40394671,
-        "requests": 9058
+        "tokens": 46953228,
+        "requests": 12220
       }
     },
     {
@@ -4220,8 +4223,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 44114790036,
-        "requests": 6381379
+        "tokens": 44415263637,
+        "requests": 6386962
       }
     },
     {
@@ -4256,8 +4259,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 282038116310,
-        "requests": 84375638
+        "tokens": 302841105606,
+        "requests": 88042494
       }
     },
     {
@@ -4292,8 +4295,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 1643006580,
-        "requests": 510393
+        "tokens": 1635712224,
+        "requests": 507399
       }
     },
     {
@@ -4328,8 +4331,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 95322771,
-        "requests": 31922
+        "tokens": 91351740,
+        "requests": 42728
       }
     },
     {
@@ -4364,8 +4367,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 61581633285,
-        "requests": 7224251
+        "tokens": 61759161705,
+        "requests": 7190393
       }
     },
     {
@@ -4400,8 +4403,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 94061180,
-        "requests": 26453
+        "tokens": 112672239,
+        "requests": 32818
       }
     },
     {
@@ -4436,8 +4439,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 218969011230,
-        "requests": 16434592
+        "tokens": 219742234788,
+        "requests": 16377535
       }
     },
     {
@@ -4472,8 +4475,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 446851438,
-        "requests": 94798
+        "tokens": 498122387,
+        "requests": 107986
       }
     },
     {
@@ -4508,8 +4511,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 1279063349288,
-        "requests": 83300294
+        "tokens": 1268720919449,
+        "requests": 82702061
       }
     },
     {
@@ -4544,8 +4547,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 2958543234,
-        "requests": 812483
+        "tokens": 2827914573,
+        "requests": 756090
       }
     },
     {
@@ -4580,8 +4583,8 @@
         "codingAgentIndex": 45
       },
       "usage": {
-        "tokens": 160046670237,
-        "requests": 5056863
+        "tokens": 158242096575,
+        "requests": 4861674
       }
     },
     {
@@ -4616,8 +4619,8 @@
         "codingAgentIndex": 45
       },
       "usage": {
-        "tokens": 450651613,
-        "requests": 78376
+        "tokens": 502952215,
+        "requests": 80812
       }
     },
     {
@@ -4652,8 +4655,8 @@
         "codingAgentIndex": 55
       },
       "usage": {
-        "tokens": 563100336011,
-        "requests": 8404210
+        "tokens": 550836083368,
+        "requests": 8121202
       }
     },
     {
@@ -4688,8 +4691,8 @@
         "codingAgentIndex": 55
       },
       "usage": {
-        "tokens": 276007833,
-        "requests": 29426
+        "tokens": 288272011,
+        "requests": 30525
       }
     },
     {
@@ -4724,8 +4727,8 @@
         "codingAgentIndex": 52
       },
       "usage": {
-        "tokens": 433780397633,
-        "requests": 11385741
+        "tokens": 438769728980,
+        "requests": 11150383
       }
     },
     {
@@ -4760,8 +4763,8 @@
         "codingAgentIndex": 52
       },
       "usage": {
-        "tokens": 491747749,
-        "requests": 57065
+        "tokens": 491679119,
+        "requests": 42397
       }
     },
     {
@@ -4796,8 +4799,8 @@
         "codingAgentIndex": 59
       },
       "usage": {
-        "tokens": 2628672159743,
-        "requests": 22638015
+        "tokens": 2550418540225,
+        "requests": 22385161
       }
     },
     {
@@ -4832,8 +4835,8 @@
         "codingAgentIndex": 59
       },
       "usage": {
-        "tokens": 1044222171,
-        "requests": 117754
+        "tokens": 911717955,
+        "requests": 109866
       }
     },
     {
@@ -4868,8 +4871,8 @@
         "codingAgentIndex": 50
       },
       "usage": {
-        "tokens": 598997074567,
-        "requests": 12364654
+        "tokens": 582745427772,
+        "requests": 11997191
       }
     },
     {
@@ -4904,8 +4907,8 @@
         "codingAgentIndex": 50
       },
       "usage": {
-        "tokens": 760600708,
-        "requests": 174452
+        "tokens": 695330505,
+        "requests": 181153
       }
     },
     {
@@ -4938,8 +4941,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 1885736868,
-        "requests": 489874
+        "tokens": 1776693314,
+        "requests": 469543
       }
     },
     {
@@ -4972,8 +4975,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 27299230,
-        "requests": 9324
+        "tokens": 27112946,
+        "requests": 9256
       }
     },
     {
@@ -5006,8 +5009,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 8987116703,
-        "requests": 2029841
+        "tokens": 8857941209,
+        "requests": 2001102
       }
     },
     {
@@ -5040,8 +5043,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 19017666,
-        "requests": 5022
+        "tokens": 10093120,
+        "requests": 2778
       }
     },
     {
@@ -5075,8 +5078,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 4681148,
-        "requests": 765
+        "tokens": 4299853,
+        "requests": 736
       }
     },
     {
@@ -5110,8 +5113,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 43086645,
-        "requests": 7528
+        "tokens": 44174897,
+        "requests": 7537
       }
     },
     {
@@ -5142,8 +5145,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 44403447,
-        "requests": 158342
+        "tokens": 42353601,
+        "requests": 136861
       }
     },
     {
@@ -5175,8 +5178,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 8771423967,
-        "requests": 13957066
+        "tokens": 9078107337,
+        "requests": 15355871
       }
     },
     {
@@ -5208,8 +5211,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 16045767238,
-        "requests": 8444228
+        "tokens": 16150874584,
+        "requests": 8668623
       }
     },
     {
@@ -5241,8 +5244,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 1893469223,
-        "requests": 2512596
+        "tokens": 2335373223,
+        "requests": 3954485
       }
     },
     {
@@ -5252,7 +5255,7 @@
       "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
       "created": "2026-04-03",
       "contextLength": 262144,
-      "maxOutput": 235929,
+      "maxOutput": 32768,
       "inputModalities": [
         "image",
         "text",
@@ -5262,10 +5265,10 @@
         "text"
       ],
       "pricing": {
-        "inputPerM": 0.0455,
-        "outputPerM": 0.221,
-        "cacheReadPerM": 0.02275,
-        "blendedPerM": 0.089375
+        "inputPerM": 0.024,
+        "outputPerM": 0.086,
+        "cacheReadPerM": 0.012,
+        "blendedPerM": 0.0395
       },
       "isOpenWeights": true,
       "supportsTools": true,
@@ -5275,8 +5278,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 545471555592,
-        "requests": 235547232
+        "tokens": 552151768867,
+        "requests": 239407411
       }
     },
     {
@@ -5309,8 +5312,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 528075775,
-        "requests": 262179
+        "tokens": 529377258,
+        "requests": 262865
       }
     },
     {
@@ -5343,8 +5346,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 4803999746,
-        "requests": 1732589
+        "tokens": 5476811289,
+        "requests": 1887281
       }
     },
     {
@@ -5364,10 +5367,10 @@
         "text"
       ],
       "pricing": {
-        "inputPerM": 0.059,
-        "outputPerM": 0.098,
-        "cacheReadPerM": 0.029,
-        "blendedPerM": 0.06875
+        "inputPerM": 0.079,
+        "outputPerM": 0.132,
+        "cacheReadPerM": 0.039,
+        "blendedPerM": 0.09225
       },
       "isOpenWeights": true,
       "supportsTools": true,
@@ -5377,8 +5380,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 754217597579,
-        "requests": 169072579
+        "tokens": 758918462365,
+        "requests": 176879029
       }
     },
     {
@@ -5411,8 +5414,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 422695777,
-        "requests": 194927
+        "tokens": 418121070,
+        "requests": 192255
       }
     },
     {
@@ -5445,8 +5448,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 1337071332,
-        "requests": 207711
+        "tokens": 1652913396,
+        "requests": 188051
       }
     },
     {
@@ -5479,8 +5482,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 2782796,
-        "requests": 18712
+        "tokens": 2763690,
+        "requests": 18076
       }
     },
     {
@@ -5513,8 +5516,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 7476069,
-        "requests": 16277
+        "tokens": 6625371,
+        "requests": 14818
       }
     },
     {
@@ -5547,8 +5550,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 49109673,
-        "requests": 55448
+        "tokens": 46628759,
+        "requests": 53754
       }
     },
     {
@@ -5579,8 +5582,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 124774930,
-        "requests": 161299
+        "tokens": 115054050,
+        "requests": 156254
       }
     },
     {
@@ -5611,8 +5614,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 8939208140,
-        "requests": 1994228
+        "tokens": 7706677242,
+        "requests": 1666110
       }
     },
     {
@@ -5643,8 +5646,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 9639933412,
-        "requests": 675119
+        "tokens": 8655971685,
+        "requests": 601184
       }
     },
     {
@@ -5676,8 +5679,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 398418334,
-        "requests": 71340
+        "tokens": 267608089,
+        "requests": 52782
       }
     },
     {
@@ -5709,8 +5712,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 4038122001,
-        "requests": 234653
+        "tokens": 4040430468,
+        "requests": 254512
       }
     },
     {
@@ -5742,8 +5745,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 3607178746,
-        "requests": 382656
+        "tokens": 3571381557,
+        "requests": 283460
       }
     },
     {
@@ -5774,8 +5777,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 42153669,
-        "requests": 27239
+        "tokens": 43920245,
+        "requests": 27735
       }
     },
     {
@@ -5806,8 +5809,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 209079263,
-        "requests": 59254
+        "tokens": 232307951,
+        "requests": 60755
       }
     },
     {
@@ -5839,8 +5842,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 79601352,
-        "requests": 2808
+        "tokens": 78569397,
+        "requests": 2733
       }
     },
     {
@@ -5871,8 +5874,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 507117419,
-        "requests": 57799
+        "tokens": 1582088954,
+        "requests": 84139
       }
     },
     {
@@ -5903,8 +5906,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 260762203,
-        "requests": 48617
+        "tokens": 292011529,
+        "requests": 50887
       }
     },
     {
@@ -5935,8 +5938,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 845677467,
-        "requests": 172260
+        "tokens": 988708919,
+        "requests": 178274
       }
     },
     {
@@ -5967,8 +5970,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 83534158248,
-        "requests": 2736887
+        "tokens": 81955860773,
+        "requests": 2649166
       }
     },
     {
@@ -5999,8 +6002,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 694088211,
-        "requests": 825792
+        "tokens": 710090727,
+        "requests": 845588
       }
     },
     {
@@ -6010,7 +6013,7 @@
       "url": "https://openrouter.ai/meta-llama/llama-3.1-8b-instruct",
       "created": "2024-07-23",
       "contextLength": 131072,
-      "maxOutput": 16384,
+      "maxOutput": 117964,
       "inputModalities": [
         "text"
       ],
@@ -6018,10 +6021,10 @@
         "text"
       ],
       "pricing": {
-        "inputPerM": 0.02,
-        "outputPerM": 0.04,
-        "cacheReadPerM": null,
-        "blendedPerM": 0.025
+        "inputPerM": 0.05,
+        "outputPerM": 0.08,
+        "cacheReadPerM": 0.025,
+        "blendedPerM": 0.0575
       },
       "isOpenWeights": true,
       "supportsTools": true,
@@ -6031,8 +6034,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 34465314254,
-        "requests": 40123731
+        "tokens": 35154720078,
+        "requests": 40427200
       }
     },
     {
@@ -6063,8 +6066,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 399036378,
-        "requests": 524947
+        "tokens": 573967531,
+        "requests": 577108
       }
     },
     {
@@ -6095,8 +6098,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 26359597723,
-        "requests": 17851294
+        "tokens": 27940889933,
+        "requests": 19022521
       }
     },
     {
@@ -6128,8 +6131,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 5970789750,
-        "requests": 3016909
+        "tokens": 6114324469,
+        "requests": 3055741
       }
     },
     {
@@ -6161,8 +6164,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 4346138861,
-        "requests": 3047407
+        "tokens": 4174615173,
+        "requests": 2858016
       }
     },
     {
@@ -6194,8 +6197,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 2047491106,
-        "requests": 2127616
+        "tokens": 2066799291,
+        "requests": 2188932
       }
     },
     {
@@ -6230,8 +6233,8 @@
         "codingAgentIndex": 40
       },
       "usage": {
-        "tokens": 327711593647,
-        "requests": 12345460
+        "tokens": 333150655462,
+        "requests": 12571256
       }
     },
     {
@@ -6241,7 +6244,7 @@
       "url": "https://openrouter.ai/meta/muse-ember-1.1",
       "created": "2026-12-08",
       "contextLength": 1048576,
-      "maxOutput": 943718,
+      "maxOutput": 524288,
       "inputModalities": [
         "text",
         "image",
@@ -6266,8 +6269,8 @@
         "codingAgentIndex": 46
       },
       "usage": {
-        "tokens": 5217432311253,
-        "requests": 123466247
+        "tokens": 4892236796834,
+        "requests": 121386578
       }
     },
     {
@@ -6300,8 +6303,8 @@
         "codingAgentIndex": 36
       },
       "usage": {
-        "tokens": 227565772797,
-        "requests": 10173323
+        "tokens": 227351831738,
+        "requests": 10563177
       }
     },
     {
@@ -6334,8 +6337,8 @@
         "codingAgentIndex": 36
       },
       "usage": {
-        "tokens": 438953798,
-        "requests": 16232
+        "tokens": 514459820,
+        "requests": 18272
       }
     },
     {
@@ -6367,8 +6370,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 15039336928,
-        "requests": 1024133
+        "tokens": 15428544608,
+        "requests": 1060855
       }
     },
     {
@@ -6400,8 +6403,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 179752189,
-        "requests": 63093
+        "tokens": 179677863,
+        "requests": 63107
       }
     },
     {
@@ -6435,8 +6438,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 1436263688,
-        "requests": 60222
+        "tokens": 1245867776,
+        "requests": 52712
       }
     },
     {
@@ -6470,8 +6473,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 503609914,
-        "requests": 50736
+        "tokens": 457227858,
+        "requests": 56189
       }
     },
     {
@@ -6505,8 +6508,8 @@
         "codingAgentIndex": 37
       },
       "usage": {
-        "tokens": 39639872487,
-        "requests": 3544276
+        "tokens": 38567351404,
+        "requests": 4683539
       }
     },
     {
@@ -6541,8 +6544,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 33709351270,
-        "requests": 1237998
+        "tokens": 30845502832,
+        "requests": 1187444
       }
     },
     {
@@ -6577,8 +6580,8 @@
         "codingAgentIndex": 44
       },
       "usage": {
-        "tokens": 71507614306,
-        "requests": 1527687
+        "tokens": 82114700454,
+        "requests": 1607745
       }
     },
     {
@@ -6609,8 +6612,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 2133036147,
-        "requests": 360837
+        "tokens": 2823437591,
+        "requests": 421656
       }
     },
     {
@@ -6641,8 +6644,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 2776934430,
-        "requests": 381388
+        "tokens": 3345195653,
+        "requests": 408749
       }
     },
     {
@@ -6675,8 +6678,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 474391512495,
-        "requests": 8206912
+        "tokens": 384632377263,
+        "requests": 7928511
       }
     },
     {
@@ -6743,8 +6746,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 2583358342900,
-        "requests": 40104290
+        "tokens": 2546375291001,
+        "requests": 39551190
       }
     },
     {
@@ -6777,8 +6780,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 4893268370328,
-        "requests": 54890871
+        "tokens": 5317826761293,
+        "requests": 58898889
       }
     },
     {
@@ -6810,8 +6813,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 3368610523,
-        "requests": 1292310
+        "tokens": 3305731159,
+        "requests": 1243581
       }
     },
     {
@@ -6843,8 +6846,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 1883737031,
-        "requests": 1354196
+        "tokens": 2016691155,
+        "requests": 1434295
       }
     },
     {
@@ -6876,8 +6879,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 3409571601,
-        "requests": 2127975
+        "tokens": 3423866354,
+        "requests": 2110383
       }
     },
     {
@@ -6909,8 +6912,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 22587363,
-        "requests": 6319
+        "tokens": 279466,
+        "requests": 205
       }
     },
     {
@@ -6942,8 +6945,8 @@
         "codingAgentIndex": 47
       },
       "usage": {
-        "tokens": 3756586878988,
-        "requests": 94185606
+        "tokens": 3646474485918,
+        "requests": 95281776
       }
     },
     {
@@ -6975,8 +6978,8 @@
         "codingAgentIndex": 42
       },
       "usage": {
-        "tokens": 1234723036700,
-        "requests": 19754324
+        "tokens": 1464848022286,
+        "requests": 19794645
       }
     },
     {
@@ -6998,7 +7001,7 @@
       "pricing": {
         "inputPerM": 0.5,
         "outputPerM": 1.5,
-        "cacheReadPerM": null,
+        "cacheReadPerM": 0.05,
         "blendedPerM": 0.75
       },
       "isOpenWeights": true,
@@ -7009,8 +7012,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 5186485222,
-        "requests": 1889969
+        "tokens": 5252997793,
+        "requests": 1877033
       }
     },
     {
@@ -7043,8 +7046,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 180321742,
-        "requests": 80352
+        "tokens": 236048900,
+        "requests": 101318
       }
     },
     {
@@ -7076,8 +7079,8 @@
         "codingAgentIndex": 41
       },
       "usage": {
-        "tokens": 43667366428,
-        "requests": 1656662
+        "tokens": 42940351312,
+        "requests": 1669628
       }
     },
     {
@@ -7099,7 +7102,7 @@
       "pricing": {
         "inputPerM": 1.5,
         "outputPerM": 7.5,
-        "cacheReadPerM": null,
+        "cacheReadPerM": 0.15,
         "blendedPerM": 3
       },
       "isOpenWeights": true,
@@ -7110,8 +7113,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 2448559459,
-        "requests": 629164
+        "tokens": 2157539424,
+        "requests": 555451
       }
     },
     {
@@ -7133,7 +7136,7 @@
       "pricing": {
         "inputPerM": 0.75,
         "outputPerM": 3.75,
-        "cacheReadPerM": null,
+        "cacheReadPerM": 0.075,
         "blendedPerM": 1.5
       },
       "isOpenWeights": true,
@@ -7144,8 +7147,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 42880538,
-        "requests": 6853
+        "tokens": 42789063,
+        "requests": 6947
       }
     },
     {
@@ -7176,8 +7179,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 327760017053,
-        "requests": 115143679
+        "tokens": 288980984520,
+        "requests": 102534058
       }
     },
     {
@@ -7208,8 +7211,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 33523928,
-        "requests": 35942
+        "tokens": 37540094,
+        "requests": 37536
       }
     },
     {
@@ -7240,8 +7243,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 2515887392,
-        "requests": 1335889
+        "tokens": 2495766685,
+        "requests": 1275426
       }
     },
     {
@@ -7273,8 +7276,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 11265192332,
-        "requests": 3260685
+        "tokens": 11815909964,
+        "requests": 3295630
       }
     },
     {
@@ -7306,8 +7309,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 26551742,
-        "requests": 2429
+        "tokens": 36510766,
+        "requests": 10751
       }
     },
     {
@@ -7339,8 +7342,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 517492165,
-        "requests": 217698
+        "tokens": 385943759,
+        "requests": 199119
       }
     },
     {
@@ -7372,8 +7375,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 14524921247,
-        "requests": 9886612
+        "tokens": 14352268153,
+        "requests": 9966575
       }
     },
     {
@@ -7405,8 +7408,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 22763018,
-        "requests": 16221
+        "tokens": 22960975,
+        "requests": 16565
       }
     },
     {
@@ -7439,8 +7442,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 144342684,
-        "requests": 202319
+        "tokens": 164403928,
+        "requests": 198461
       }
     },
     {
@@ -7472,8 +7475,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 11166635568,
-        "requests": 2976585
+        "tokens": 10705657586,
+        "requests": 2779691
       }
     },
     {
@@ -7505,8 +7508,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 67315033077,
-        "requests": 4381855
+        "tokens": 67475564162,
+        "requests": 4311039
       }
     },
     {
@@ -7538,8 +7541,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 36177333183,
-        "requests": 1183225
+        "tokens": 38162219452,
+        "requests": 1261213
       }
     },
     {
@@ -7572,8 +7575,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 281260417279,
-        "requests": 5582514
+        "tokens": 270491461572,
+        "requests": 5245662
       }
     },
     {
@@ -7606,8 +7609,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 10814278,
-        "requests": 13061
+        "tokens": 11497451,
+        "requests": 13834
       }
     },
     {
@@ -7640,8 +7643,8 @@
         "codingAgentIndex": 49
       },
       "usage": {
-        "tokens": 5698309930091,
-        "requests": 70356619
+        "tokens": 5637454620652,
+        "requests": 65998294
       }
     },
     {
@@ -7674,8 +7677,8 @@
         "codingAgentIndex": 49
       },
       "usage": {
-        "tokens": 135461106,
-        "requests": 33420
+        "tokens": 125312402,
+        "requests": 31977
       }
     },
     {
@@ -7708,8 +7711,8 @@
         "codingAgentIndex": 49
       },
       "usage": {
-        "tokens": 6179382064,
-        "requests": 42711
+        "tokens": 6870604660,
+        "requests": 45440
       }
     },
     {
@@ -7742,8 +7745,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 3152025717198,
-        "requests": 39659500
+        "tokens": 3778818810716,
+        "requests": 45161559
       }
     },
     {
@@ -7774,8 +7777,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 40923499,
-        "requests": 7098
+        "tokens": 39693428,
+        "requests": 7357
       }
     },
     {
@@ -7806,8 +7809,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 10818560,
-        "requests": 7067
+        "tokens": 10290518,
+        "requests": 6946
       }
     },
     {
@@ -7870,8 +7873,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 1089172879,
-        "requests": 177933
+        "tokens": 2092674533,
+        "requests": 202513
       }
     },
     {
@@ -7903,8 +7906,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 179390039,
-        "requests": 34491
+        "tokens": 164415165,
+        "requests": 54492
       }
     },
     {
@@ -7938,8 +7941,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 181695995438,
-        "requests": 7157748
+        "tokens": 168180294294,
+        "requests": 6724489
       }
     },
     {
@@ -7970,8 +7973,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 8472121387,
-        "requests": 1248417
+        "tokens": 8065705136,
+        "requests": 1130691
       }
     },
     {
@@ -8002,8 +8005,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 40169693650,
-        "requests": 3816956
+        "tokens": 40602965157,
+        "requests": 3911125
       }
     },
     {
@@ -8034,8 +8037,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 353693877146,
-        "requests": 5795728
+        "tokens": 521501355152,
+        "requests": 8430108
       }
     },
     {
@@ -8066,8 +8069,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 33550415241,
-        "requests": 4940327
+        "tokens": 35782548700,
+        "requests": 8253806
       }
     },
     {
@@ -8098,8 +8101,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 547527551624,
-        "requests": 12443528
+        "tokens": 519739520761,
+        "requests": 11841752
       }
     },
     {
@@ -8132,8 +8135,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 72549925763,
-        "requests": 4887009
+        "tokens": 76671371710,
+        "requests": 5597780
       }
     },
     {
@@ -8166,8 +8169,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 3205325753359,
-        "requests": 42416463
+        "tokens": 2844889547967,
+        "requests": 38094536
       }
     },
     {
@@ -8200,8 +8203,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 19144416556,
-        "requests": 6684471
+        "tokens": 18934386507,
+        "requests": 6793416
       }
     },
     {
@@ -8234,8 +8237,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 57340620833,
-        "requests": 21683915
+        "tokens": 55847118127,
+        "requests": 21006913
       }
     },
     {
@@ -8268,8 +8271,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 250902,
-        "requests": 48
+        "tokens": 167726,
+        "requests": 36
       }
     },
     {
@@ -8302,8 +8305,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 11923205823,
-        "requests": 6945198
+        "tokens": 11706125472,
+        "requests": 6955768
       }
     },
     {
@@ -8367,8 +8370,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 5370619483,
-        "requests": 2742756
+        "tokens": 5198034003,
+        "requests": 2715323
       }
     },
     {
@@ -8401,8 +8404,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 98838732,
-        "requests": 106980
+        "tokens": 88160908,
+        "requests": 102019
       }
     },
     {
@@ -8435,8 +8438,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 950503030,
-        "requests": 891977
+        "tokens": 965116420,
+        "requests": 850469
       }
     },
     {
@@ -8469,8 +8472,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 925417947,
-        "requests": 308747
+        "tokens": 1102424960,
+        "requests": 352092
       }
     },
     {
@@ -8503,8 +8506,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 107838459106,
-        "requests": 56268795
+        "tokens": 102275732777,
+        "requests": 54485791
       }
     },
     {
@@ -8537,8 +8540,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 5264656070,
-        "requests": 2750520
+        "tokens": 6077040117,
+        "requests": 3259267
       }
     },
     {
@@ -8636,8 +8639,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 4581395299,
-        "requests": 917974
+        "tokens": 4674259673,
+        "requests": 839244
       }
     },
     {
@@ -8670,8 +8673,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 37231333845,
-        "requests": 7586268
+        "tokens": 37691003710,
+        "requests": 7834319
       }
     },
     {
@@ -8704,8 +8707,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 13876723076,
-        "requests": 5073211
+        "tokens": 12100886546,
+        "requests": 4601322
       }
     },
     {
@@ -8738,8 +8741,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 13162532842,
-        "requests": 1638466
+        "tokens": 13092425409,
+        "requests": 1539937
       }
     },
     {
@@ -8771,8 +8774,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 291385070,
-        "requests": 17068
+        "tokens": 279505495,
+        "requests": 18372
       }
     },
     {
@@ -8804,8 +8807,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 90971204,
-        "requests": 10639
+        "tokens": 59415068,
+        "requests": 10671
       }
     },
     {
@@ -8837,8 +8840,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 1060036861,
-        "requests": 152438
+        "tokens": 1283475598,
+        "requests": 163072
       }
     },
     {
@@ -8905,8 +8908,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 12620214648,
-        "requests": 2016775
+        "tokens": 11917316780,
+        "requests": 1897588
       }
     },
     {
@@ -8938,7 +8941,10 @@
         "intelligenceIndex": null,
         "codingAgentIndex": null
       },
-      "usage": null
+      "usage": {
+        "tokens": 7263,
+        "requests": 3
+      }
     },
     {
       "id": "openai/gpt-5.2-codex",
@@ -8969,8 +8975,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 344471336,
-        "requests": 52346
+        "tokens": 339915024,
+        "requests": 52332
       }
     },
     {
@@ -9003,8 +9009,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 1945066,
-        "requests": 4342
+        "tokens": 1730173,
+        "requests": 4311
       }
     },
     {
@@ -9099,8 +9105,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 5282635342,
-        "requests": 147774
+        "tokens": 4805833265,
+        "requests": 133160
       }
     },
     {
@@ -9133,8 +9139,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 21427585252,
-        "requests": 2834061
+        "tokens": 19211635908,
+        "requests": 2763129
       }
     },
     {
@@ -9168,8 +9174,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 556918077,
-        "requests": 111859
+        "tokens": 534753252,
+        "requests": 108139
       }
     },
     {
@@ -9202,8 +9208,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 121081152468,
-        "requests": 18201982
+        "tokens": 120119034735,
+        "requests": 18031528
       }
     },
     {
@@ -9236,8 +9242,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 21471101,
-        "requests": 4039
+        "tokens": 21533984,
+        "requests": 4061
       }
     },
     {
@@ -9270,8 +9276,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 22512577260,
-        "requests": 9367229
+        "tokens": 22618783258,
+        "requests": 9344219
       }
     },
     {
@@ -9304,7 +9310,7 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 163109,
+        "tokens": 163200,
         "requests": 14
       }
     },
@@ -9338,8 +9344,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 5973578,
-        "requests": 8230
+        "tokens": 6274573,
+        "requests": 8349
       }
     },
     {
@@ -9403,8 +9409,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 18826101,
-        "requests": 25383
+        "tokens": 18789136,
+        "requests": 25362
       }
     },
     {
@@ -9437,8 +9443,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 16119520602,
-        "requests": 1671673
+        "tokens": 14082703363,
+        "requests": 1577782
       }
     },
     {
@@ -9471,8 +9477,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 28230038,
-        "requests": 8825
+        "tokens": 25507813,
+        "requests": 9313
       }
     },
     {
@@ -9600,8 +9606,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 648581698776,
-        "requests": 67691561
+        "tokens": 634533091155,
+        "requests": 66529836
       }
     },
     {
@@ -9634,8 +9640,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 23575415273,
-        "requests": 425442
+        "tokens": 23769406474,
+        "requests": 410428
       }
     },
     {
@@ -9668,8 +9674,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 21374629,
-        "requests": 763
+        "tokens": 21006953,
+        "requests": 760
       }
     },
     {
@@ -9702,8 +9708,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 3078280953,
-        "requests": 166174
+        "tokens": 3105181845,
+        "requests": 163683
       }
     },
     {
@@ -9736,8 +9742,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 122116206497,
-        "requests": 2790198
+        "tokens": 99774404347,
+        "requests": 2383618
       }
     },
     {
@@ -9770,8 +9776,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 1874294859,
-        "requests": 27514
+        "tokens": 2606357197,
+        "requests": 28945
       }
     },
     {
@@ -9838,8 +9844,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 32418251,
-        "requests": 8129
+        "tokens": 32819792,
+        "requests": 8418
       }
     },
     {
@@ -9872,8 +9878,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 74234632646,
-        "requests": 5318902
+        "tokens": 71850144910,
+        "requests": 5006335
       }
     },
     {
@@ -9906,8 +9912,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 483618137,
-        "requests": 20330
+        "tokens": 489474136,
+        "requests": 19732
       }
     },
     {
@@ -9974,8 +9980,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 92805557,
-        "requests": 17771
+        "tokens": 94029535,
+        "requests": 18222
       }
     },
     {
@@ -10008,8 +10014,8 @@
         "codingAgentIndex": 53
       },
       "usage": {
-        "tokens": 131219583604,
-        "requests": 2431354
+        "tokens": 129433003708,
+        "requests": 2416416
       }
     },
     {
@@ -10042,8 +10048,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 2704998037,
-        "requests": 33321
+        "tokens": 2867784217,
+        "requests": 33754
       }
     },
     {
@@ -10076,8 +10082,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 285365,
-        "requests": 12
+        "tokens": 20823,
+        "requests": 11
       }
     },
     {
@@ -10110,8 +10116,8 @@
         "codingAgentIndex": 53
       },
       "usage": {
-        "tokens": 14265734,
-        "requests": 1600
+        "tokens": 15036306,
+        "requests": 2623
       }
     },
     {
@@ -10144,8 +10150,8 @@
         "codingAgentIndex": 26
       },
       "usage": {
-        "tokens": 6991279786811,
-        "requests": 801277208
+        "tokens": 6756306356274,
+        "requests": 775451590
       }
     },
     {
@@ -10178,8 +10184,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 445502080926,
-        "requests": 5243448
+        "tokens": 446653384017,
+        "requests": 5124587
       }
     },
     {
@@ -10212,8 +10218,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 3293015806,
-        "requests": 45412
+        "tokens": 3369602519,
+        "requests": 44940
       }
     },
     {
@@ -10246,8 +10252,8 @@
         "codingAgentIndex": 26
       },
       "usage": {
-        "tokens": 44983633329,
-        "requests": 7013076
+        "tokens": 85747201456,
+        "requests": 14144869
       }
     },
     {
@@ -10280,8 +10286,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 57654737200,
-        "requests": 2924487
+        "tokens": 54209466083,
+        "requests": 2670580
       }
     },
     {
@@ -10314,8 +10320,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 545992353,
-        "requests": 16320
+        "tokens": 493273901,
+        "requests": 16054
       }
     },
     {
@@ -10382,8 +10388,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 88934227,
-        "requests": 14956
+        "tokens": 83293188,
+        "requests": 19798
       }
     },
     {
@@ -10416,8 +10422,8 @@
         "codingAgentIndex": 52
       },
       "usage": {
-        "tokens": 852505804630,
-        "requests": 22383988
+        "tokens": 884265239024,
+        "requests": 22353938
       }
     },
     {
@@ -10450,8 +10456,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 4508391090,
-        "requests": 54355
+        "tokens": 4707649183,
+        "requests": 57328
       }
     },
     {
@@ -10484,8 +10490,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 3012183,
-        "requests": 188
+        "tokens": 3774070,
+        "requests": 233
       }
     },
     {
@@ -10518,8 +10524,8 @@
         "codingAgentIndex": 52
       },
       "usage": {
-        "tokens": 1841467370,
-        "requests": 462153
+        "tokens": 1982355828,
+        "requests": 527381
       }
     },
     {
@@ -10552,8 +10558,8 @@
         "codingAgentIndex": 49
       },
       "usage": {
-        "tokens": 705115433914,
-        "requests": 36841239
+        "tokens": 690812419505,
+        "requests": 36222860
       }
     },
     {
@@ -10586,8 +10592,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 5711299990,
-        "requests": 90830
+        "tokens": 5791525005,
+        "requests": 92359
       }
     },
     {
@@ -10654,8 +10660,8 @@
         "codingAgentIndex": 49
       },
       "usage": {
-        "tokens": 2684576294,
-        "requests": 3117824
+        "tokens": 4369056046,
+        "requests": 1373584
       }
     },
     {
@@ -10688,8 +10694,8 @@
         "codingAgentIndex": 53
       },
       "usage": {
-        "tokens": 186727724774,
-        "requests": 2448189
+        "tokens": 200064116485,
+        "requests": 2478530
       }
     },
     {
@@ -10722,8 +10728,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 3911107843,
-        "requests": 46136
+        "tokens": 3917724409,
+        "requests": 45088
       }
     },
     {
@@ -10756,8 +10762,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 74152,
-        "requests": 28
+        "tokens": 99094,
+        "requests": 36
       }
     },
     {
@@ -10790,8 +10796,8 @@
         "codingAgentIndex": 53
       },
       "usage": {
-        "tokens": 165861215,
-        "requests": 49222
+        "tokens": 178591591,
+        "requests": 52563
       }
     },
     {
@@ -10853,8 +10859,8 @@
         "codingAgentIndex": 50
       },
       "usage": {
-        "tokens": 1345432475533,
-        "requests": 35208647
+        "tokens": 1294654163101,
+        "requests": 33727816
       }
     },
     {
@@ -10887,8 +10893,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 12835256018,
-        "requests": 123103
+        "tokens": 13229918062,
+        "requests": 121023
       }
     },
     {
@@ -10921,8 +10927,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 30590272,
-        "requests": 2406
+        "tokens": 31581680,
+        "requests": 2498
       }
     },
     {
@@ -10955,8 +10961,8 @@
         "codingAgentIndex": 50
       },
       "usage": {
-        "tokens": 2667042677,
-        "requests": 644969
+        "tokens": 2757289027,
+        "requests": 653202
       }
     },
     {
@@ -10990,8 +10996,8 @@
         "codingAgentIndex": 55
       },
       "usage": {
-        "tokens": 1261159194694,
-        "requests": 17824262
+        "tokens": 1361879897108,
+        "requests": 18865082
       }
     },
     {
@@ -11025,8 +11031,8 @@
         "codingAgentIndex": 55
       },
       "usage": {
-        "tokens": 722701157,
-        "requests": 130526
+        "tokens": 489655016,
+        "requests": 126199
       }
     },
     {
@@ -11059,8 +11065,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 180054143,
-        "requests": 202392
+        "tokens": 170267923,
+        "requests": 183414
       }
     },
     {
@@ -11093,8 +11099,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 337685542,
-        "requests": 415135
+        "tokens": 332590031,
+        "requests": 399630
       }
     },
     {
@@ -11127,8 +11133,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 798043540,
-        "requests": 76278
+        "tokens": 809148322,
+        "requests": 89753
       }
     },
     {
@@ -11159,8 +11165,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 272934600715,
-        "requests": 84269165
+        "tokens": 274966316757,
+        "requests": 83069129
       }
     },
     {
@@ -11191,8 +11197,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 4485025535,
-        "requests": 1133004
+        "tokens": 4802159489,
+        "requests": 1154681
       }
     },
     {
@@ -11223,8 +11229,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 16451936,
-        "requests": 6223
+        "tokens": 46094361,
+        "requests": 7952
       }
     },
     {
@@ -11255,8 +11261,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 146721122823,
-        "requests": 111528943
+        "tokens": 137514771437,
+        "requests": 72845407
       }
     },
     {
@@ -11287,8 +11293,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 1279165091,
-        "requests": 500246
+        "tokens": 1781768715,
+        "requests": 671077
       }
     },
     {
@@ -11319,8 +11325,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 9341353274,
-        "requests": 4782337
+        "tokens": 11588590334,
+        "requests": 5822430
       }
     },
     {
@@ -11382,8 +11388,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 29438190739,
-        "requests": 851713
+        "tokens": 32701695915,
+        "requests": 875166
       }
     },
     {
@@ -11415,8 +11421,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 627759420306,
-        "requests": 7128418
+        "tokens": 753936360444,
+        "requests": 8239428
       }
     },
     {
@@ -11449,8 +11455,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 42961191,
-        "requests": 79094
+        "tokens": 37400856,
+        "requests": 66161
       }
     },
     {
@@ -11484,8 +11490,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 114252758,
-        "requests": 86703
+        "tokens": 114733125,
+        "requests": 88178
       }
     },
     {
@@ -11517,8 +11523,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 1976738554,
-        "requests": 2702523
+        "tokens": 2002993761,
+        "requests": 2788815
       }
     },
     {
@@ -11549,8 +11555,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 54283399,
-        "requests": 5009
+        "tokens": 58245477,
+        "requests": 5432
       }
     },
     {
@@ -11582,8 +11588,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 486446151,
-        "requests": 580904
+        "tokens": 459260512,
+        "requests": 485052
       }
     },
     {
@@ -11615,8 +11621,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 380226471,
-        "requests": 113211
+        "tokens": 372666280,
+        "requests": 113644
       }
     },
     {
@@ -11648,8 +11654,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 74419104,
-        "requests": 20869
+        "tokens": 79234324,
+        "requests": 21531
       }
     },
     {
@@ -11680,8 +11686,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 47929402537,
-        "requests": 829138
+        "tokens": 34723108696,
+        "requests": 760715
       }
     },
     {
@@ -11712,8 +11718,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 129702679379,
-        "requests": 1762883
+        "tokens": 164565503285,
+        "requests": 2182250
       }
     },
     {
@@ -11745,8 +11751,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 168995811,
-        "requests": 240554
+        "tokens": 131687860,
+        "requests": 235584
       }
     },
     {
@@ -11778,8 +11784,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 116007951,
-        "requests": 91431
+        "tokens": 111546364,
+        "requests": 84196
       }
     },
     {
@@ -11810,8 +11816,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 2296066910,
-        "requests": 1967329
+        "tokens": 2295529422,
+        "requests": 1836773
       }
     },
     {
@@ -11842,8 +11848,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 82067690,
-        "requests": 63166
+        "tokens": 143977062,
+        "requests": 125566
       }
     },
     {
@@ -11874,8 +11880,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 734117434,
-        "requests": 204982
+        "tokens": 725191298,
+        "requests": 217863
       }
     },
     {
@@ -11907,8 +11913,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 1284104101,
-        "requests": 520571
+        "tokens": 1256575063,
+        "requests": 522912
       }
     },
     {
@@ -11939,8 +11945,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 3599207080,
-        "requests": 1373535
+        "tokens": 4029417277,
+        "requests": 1505691
       }
     },
     {
@@ -11971,8 +11977,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 30438334074,
-        "requests": 9554637
+        "tokens": 30462176295,
+        "requests": 9186050
       }
     },
     {
@@ -12003,8 +12009,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 1663839330,
-        "requests": 632607
+        "tokens": 1592964049,
+        "requests": 596935
       }
     },
     {
@@ -12035,8 +12041,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 23520819153,
-        "requests": 12223813
+        "tokens": 21420396236,
+        "requests": 11227079
       }
     },
     {
@@ -12067,8 +12073,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 28967433,
-        "requests": 19747
+        "tokens": 32260490,
+        "requests": 29768
       }
     },
     {
@@ -12099,8 +12105,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 17642551018,
-        "requests": 13404435
+        "tokens": 18759137279,
+        "requests": 14192423
       }
     },
     {
@@ -12131,8 +12137,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 11525305088,
-        "requests": 569870
+        "tokens": 10607665094,
+        "requests": 529414
       }
     },
     {
@@ -12150,10 +12156,10 @@
         "text"
       ],
       "pricing": {
-        "inputPerM": 0.07,
-        "outputPerM": 0.28,
+        "inputPerM": 0.15,
+        "outputPerM": 0.6,
         "cacheReadPerM": null,
-        "blendedPerM": 0.1225
+        "blendedPerM": 0.2625
       },
       "isOpenWeights": true,
       "supportsTools": true,
@@ -12163,8 +12169,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 4191528325,
-        "requests": 450574
+        "tokens": 4187131366,
+        "requests": 445493
       }
     },
     {
@@ -12195,8 +12201,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 531954156,
-        "requests": 39592
+        "tokens": 555390896,
+        "requests": 43526
       }
     },
     {
@@ -12227,8 +12233,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 17154972908,
-        "requests": 536039
+        "tokens": 18698692897,
+        "requests": 563672
       }
     },
     {
@@ -12259,8 +12265,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 643481402,
-        "requests": 12910
+        "tokens": 658087948,
+        "requests": 14105
       }
     },
     {
@@ -12291,8 +12297,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 5387443912,
-        "requests": 1818541
+        "tokens": 5155233528,
+        "requests": 1748723
       }
     },
     {
@@ -12324,8 +12330,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 24374610158,
-        "requests": 4848546
+        "tokens": 23021750840,
+        "requests": 4584052
       }
     },
     {
@@ -12357,8 +12363,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 8288580005,
-        "requests": 7117241
+        "tokens": 8190675661,
+        "requests": 7301033
       }
     },
     {
@@ -12390,8 +12396,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 14966396,
-        "requests": 5381
+        "tokens": 16041223,
+        "requests": 6363
       }
     },
     {
@@ -12423,8 +12429,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 3749582222,
-        "requests": 1630955
+        "tokens": 3775774294,
+        "requests": 1723261
       }
     },
     {
@@ -12457,8 +12463,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 1795069740,
-        "requests": 354158
+        "tokens": 1763598221,
+        "requests": 339609
       }
     },
     {
@@ -12491,8 +12497,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 7140949316,
-        "requests": 1641936
+        "tokens": 6122183141,
+        "requests": 1641166
       }
     },
     {
@@ -12525,8 +12531,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 17724406,
-        "requests": 13417
+        "tokens": 14716490,
+        "requests": 13043
       }
     },
     {
@@ -12559,8 +12565,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 13939809374,
-        "requests": 2012756
+        "tokens": 13038398377,
+        "requests": 1960729
       }
     },
     {
@@ -12593,8 +12599,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 15582264189,
-        "requests": 1913108
+        "tokens": 12133707869,
+        "requests": 1727742
       }
     },
     {
@@ -12627,8 +12633,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 61988841933,
-        "requests": 23056869
+        "tokens": 60161687101,
+        "requests": 24677946
       }
     },
     {
@@ -12661,8 +12667,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 43956311032,
-        "requests": 22155748
+        "tokens": 44141888460,
+        "requests": 22061658
       }
     },
     {
@@ -12695,8 +12701,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 1853167454,
-        "requests": 268081
+        "tokens": 1891351487,
+        "requests": 267976
       }
     },
     {
@@ -12729,8 +12735,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 1056213731,
-        "requests": 123902
+        "tokens": 1034002000,
+        "requests": 137107
       }
     },
     {
@@ -12763,8 +12769,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 7210806585,
-        "requests": 1172289
+        "tokens": 6654145900,
+        "requests": 1193009
       }
     },
     {
@@ -12797,8 +12803,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 10938179,
-        "requests": 6148
+        "tokens": 10081853,
+        "requests": 5359
       }
     },
     {
@@ -12831,8 +12837,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 132141380798,
-        "requests": 25858735
+        "tokens": 125842561775,
+        "requests": 22386363
       }
     },
     {
@@ -12865,8 +12871,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 6194193897,
-        "requests": 1159999
+        "tokens": 6066845691,
+        "requests": 1118973
       }
     },
     {
@@ -12899,8 +12905,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 10835935754,
-        "requests": 1630122
+        "tokens": 10926655564,
+        "requests": 1728642
       }
     },
     {
@@ -12933,8 +12939,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 259996416858,
-        "requests": 79536816
+        "tokens": 259719260225,
+        "requests": 80625304
       }
     },
     {
@@ -12965,8 +12971,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 2123164580,
-        "requests": 208310
+        "tokens": 2125631587,
+        "requests": 230862
       }
     },
     {
@@ -12998,8 +13004,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 29346811262,
-        "requests": 3947293
+        "tokens": 31273253205,
+        "requests": 4071569
       }
     },
     {
@@ -13031,8 +13037,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 30321262,
-        "requests": 3179
+        "tokens": 4468068,
+        "requests": 786
       }
     },
     {
@@ -13063,8 +13069,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 10779041122,
-        "requests": 463503
+        "tokens": 9452845046,
+        "requests": 416739
       }
     },
     {
@@ -13097,8 +13103,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 266576310519,
-        "requests": 34288452
+        "tokens": 253413225194,
+        "requests": 32308104
       }
     },
     {
@@ -13165,8 +13171,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 1783930758,
-        "requests": 71058
+        "tokens": 2069107441,
+        "requests": 75658
       }
     },
     {
@@ -13199,8 +13205,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 390333583378,
-        "requests": 19345526
+        "tokens": 371341076616,
+        "requests": 18812867
       }
     },
     {
@@ -13233,8 +13239,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 30030532201,
-        "requests": 747791
+        "tokens": 29533454331,
+        "requests": 743231
       }
     },
     {
@@ -13267,8 +13273,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 90131152,
-        "requests": 53968
+        "tokens": 90108336,
+        "requests": 55665
       }
     },
     {
@@ -13301,8 +13307,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 1547591894,
-        "requests": 55442
+        "tokens": 2313753204,
+        "requests": 132031
       }
     },
     {
@@ -13336,8 +13342,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 20024573810,
-        "requests": 4893093
+        "tokens": 19893418083,
+        "requests": 4631299
       }
     },
     {
@@ -13370,8 +13376,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 2253738697299,
-        "requests": 168539910
+        "tokens": 2249082349655,
+        "requests": 176426562
       }
     },
     {
@@ -13404,8 +13410,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 2776038642,
-        "requests": 1257527
+        "tokens": 2872435552,
+        "requests": 1242110
       }
     },
     {
@@ -13438,8 +13444,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 77979818445,
-        "requests": 1302946
+        "tokens": 78235937820,
+        "requests": 1100524
       }
     },
     {
@@ -13472,8 +13478,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 265100278697,
-        "requests": 5527717
+        "tokens": 272601776375,
+        "requests": 5910629
       }
     },
     {
@@ -13505,8 +13511,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 952694771,
-        "requests": 68856
+        "tokens": 544395197,
+        "requests": 62226
       }
     },
     {
@@ -13537,8 +13543,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 411574738006,
-        "requests": 8376181
+        "tokens": 397125811470,
+        "requests": 8074054
       }
     },
     {
@@ -13569,8 +13575,8 @@
         "codingAgentIndex": 15
       },
       "usage": {
-        "tokens": 18692194224,
-        "requests": 1061713
+        "tokens": 19267055233,
+        "requests": 1013763
       }
     },
     {
@@ -13603,8 +13609,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 24488418,
-        "requests": 51145
+        "tokens": 24749111,
+        "requests": 53483
       }
     },
     {
@@ -13635,8 +13641,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 34167934,
-        "requests": 25459
+        "tokens": 15930570,
+        "requests": 8940
       }
     },
     {
@@ -13667,8 +13673,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 5725756,
-        "requests": 1354
+        "tokens": 5958169,
+        "requests": 1287
       }
     },
     {
@@ -13699,8 +13705,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 10704868,
-        "requests": 6514
+        "tokens": 13879353,
+        "requests": 6606
       }
     },
     {
@@ -13731,8 +13737,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 173796522,
-        "requests": 51936
+        "tokens": 160283553,
+        "requests": 31410
       }
     },
     {
@@ -13750,10 +13756,10 @@
         "text"
       ],
       "pricing": {
-        "inputPerM": 1,
-        "outputPerM": 5,
-        "cacheReadPerM": 0.1,
-        "blendedPerM": 2
+        "inputPerM": 0.5,
+        "outputPerM": 2.5,
+        "cacheReadPerM": 0.05,
+        "blendedPerM": 1
       },
       "isOpenWeights": true,
       "supportsTools": false,
@@ -13762,7 +13768,10 @@
         "intelligenceIndex": null,
         "codingAgentIndex": null
       },
-      "usage": null
+      "usage": {
+        "tokens": 112189217,
+        "requests": 20940
+      }
     },
     {
       "id": "sakana/fugu-max",
@@ -13794,8 +13803,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 228235503,
-        "requests": 20691
+        "tokens": 210234456,
+        "requests": 20457
       }
     },
     {
@@ -13827,8 +13836,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 239377085,
-        "requests": 7012
+        "tokens": 206911856,
+        "requests": 6587
       }
     },
     {
@@ -13861,8 +13870,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 116564089,
-        "requests": 5907
+        "tokens": 75910691,
+        "requests": 5410
       }
     },
     {
@@ -13895,8 +13904,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 120124172,
-        "requests": 20154
+        "tokens": 17593338,
+        "requests": 2741
       }
     },
     {
@@ -13927,8 +13936,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 2296001148,
-        "requests": 1173331
+        "tokens": 2418769644,
+        "requests": 1209883
       }
     },
     {
@@ -13961,8 +13970,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 89180289,
-        "requests": 33519
+        "tokens": 103431238,
+        "requests": 41952
       }
     },
     {
@@ -13995,8 +14004,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 4782462497,
-        "requests": 1851649
+        "tokens": 2670845229,
+        "requests": 1030850
       }
     },
     {
@@ -14027,8 +14036,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 282716396,
-        "requests": 10727
+        "tokens": 179045676,
+        "requests": 8702
       }
     },
     {
@@ -14059,8 +14068,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 294611020843,
-        "requests": 2678320
+        "tokens": 284237651859,
+        "requests": 2594420
       }
     },
     {
@@ -14093,8 +14102,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 4744127038,
-        "requests": 175330
+        "tokens": 4508602103,
+        "requests": 170897
       }
     },
     {
@@ -14127,8 +14136,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 24101854153,
-        "requests": 485578
+        "tokens": 24073000741,
+        "requests": 504058
       }
     },
     {
@@ -14161,8 +14170,8 @@
         "codingAgentIndex": 51
       },
       "usage": {
-        "tokens": 237619767609,
-        "requests": 1126545
+        "tokens": 232857978978,
+        "requests": 1078148
       }
     },
     {
@@ -14193,8 +14202,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 20332647,
-        "requests": 124224
+        "tokens": 18699729,
+        "requests": 105841
       }
     },
     {
@@ -14225,8 +14234,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 163332360,
-        "requests": 560257
+        "tokens": 166995660,
+        "requests": 565821
       }
     },
     {
@@ -14257,8 +14266,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 138757409,
-        "requests": 506787
+        "tokens": 140008422,
+        "requests": 508849
       }
     },
     {
@@ -14290,8 +14299,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 578300439878,
-        "requests": 5028031
+        "tokens": 684020016622,
+        "requests": 5995427
       }
     },
     {
@@ -14323,8 +14332,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 362954330871,
-        "requests": 22353997
+        "tokens": 351034621127,
+        "requests": 22345620
       }
     },
     {
@@ -14356,8 +14365,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 25675022912740,
-        "requests": 222286563
+        "tokens": 24082873752002,
+        "requests": 209087291
       }
     },
     {
@@ -14389,8 +14398,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 2831279736,
-        "requests": 44611
+        "tokens": 3455024446,
+        "requests": 48870
       }
     },
     {
@@ -14421,8 +14430,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 1593558649,
-        "requests": 533823
+        "tokens": 1521606537,
+        "requests": 512273
       }
     },
     {
@@ -14453,8 +14462,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 297528299,
-        "requests": 125080
+        "tokens": 317911837,
+        "requests": 130034
       }
     },
     {
@@ -14485,8 +14494,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 284043402,
-        "requests": 116516
+        "tokens": 284661150,
+        "requests": 109613
       }
     },
     {
@@ -14519,8 +14528,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 10106407277,
-        "requests": 321854
+        "tokens": 11732623122,
+        "requests": 419536
       }
     },
     {
@@ -14552,8 +14561,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 414749253211,
-        "requests": 16250747
+        "tokens": 435050680360,
+        "requests": 13226853
       }
     },
     {
@@ -14585,8 +14594,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 113724401,
-        "requests": 12249
+        "tokens": 98606143,
+        "requests": 12394
       }
     },
     {
@@ -14618,8 +14627,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 651892705581,
-        "requests": 18303502
+        "tokens": 654814833918,
+        "requests": 17590473
       }
     },
     {
@@ -14651,8 +14660,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 420362078,
-        "requests": 13537
+        "tokens": 503764533,
+        "requests": 14243
       }
     },
     {
@@ -14717,8 +14726,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 457100383,
-        "requests": 54567
+        "tokens": 432947077,
+        "requests": 50420
       }
     },
     {
@@ -14749,8 +14758,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 329442044751,
-        "requests": 396263987
+        "tokens": 312883709691,
+        "requests": 488124487
       }
     },
     {
@@ -14781,8 +14790,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 884738238,
-        "requests": 11888
+        "tokens": 1613125151,
+        "requests": 15564
       }
     },
     {
@@ -14813,8 +14822,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 122488213071,
-        "requests": 3963931
+        "tokens": 116429239708,
+        "requests": 3341700
       }
     },
     {
@@ -14845,8 +14854,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 44739983,
-        "requests": 14017
+        "tokens": 45561513,
+        "requests": 14098
       }
     },
     {
@@ -14879,8 +14888,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 18085525116,
-        "requests": 3389032
+        "tokens": 18982880817,
+        "requests": 3568124
       }
     },
     {
@@ -14913,8 +14922,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 979305011,
-        "requests": 11985
+        "tokens": 1080209506,
+        "requests": 12853
       }
     },
     {
@@ -14947,8 +14956,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 32139811199,
-        "requests": 5670648
+        "tokens": 31988788682,
+        "requests": 5691102
       }
     },
     {
@@ -14981,8 +14990,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 14800295,
-        "requests": 8132
+        "tokens": 27281341,
+        "requests": 14854
       }
     },
     {
@@ -15015,8 +15024,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 26672098713,
-        "requests": 1677263
+        "tokens": 26447928859,
+        "requests": 1672240
       }
     },
     {
@@ -15049,8 +15058,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 19743760696,
-        "requests": 771180
+        "tokens": 20354266183,
+        "requests": 777780
       }
     },
     {
@@ -15083,8 +15092,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 25115,
-        "requests": 15
+        "tokens": 47666,
+        "requests": 18
       }
     },
     {
@@ -15117,8 +15126,8 @@
         "codingAgentIndex": 42
       },
       "usage": {
-        "tokens": 181093397646,
-        "requests": 6136683
+        "tokens": 136193523692,
+        "requests": 5766924
       }
     },
     {
@@ -15151,8 +15160,8 @@
         "codingAgentIndex": 42
       },
       "usage": {
-        "tokens": 78940231,
-        "requests": 10752
+        "tokens": 80432231,
+        "requests": 6865
       }
     },
     {
@@ -15186,8 +15195,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 1235872131088,
-        "requests": 27752277
+        "tokens": 1239088084058,
+        "requests": 28887922
       }
     },
     {
@@ -15221,8 +15230,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 1412946032,
-        "requests": 89423
+        "tokens": 1131464486,
+        "requests": 83524
       }
     },
     {
@@ -15256,8 +15265,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 648466377524,
-        "requests": 12301954
+        "tokens": 634159369609,
+        "requests": 12130383
       }
     },
     {
@@ -15291,8 +15300,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 3678036682,
-        "requests": 75386
+        "tokens": 3703746250,
+        "requests": 75287
       }
     },
     {
@@ -15323,8 +15332,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 2331273025,
-        "requests": 369273
+        "tokens": 2158215012,
+        "requests": 349760
       }
     },
     {
@@ -15355,8 +15364,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 7742554841,
-        "requests": 470190
+        "tokens": 8164339551,
+        "requests": 488667
       }
     },
     {
@@ -15389,8 +15398,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 529447020,
-        "requests": 154615
+        "tokens": 549618544,
+        "requests": 124250
       }
     },
     {
@@ -15421,8 +15430,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 33986101684,
-        "requests": 2862809
+        "tokens": 34610133603,
+        "requests": 2908905
       }
     },
     {
@@ -15453,8 +15462,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 9438134816,
-        "requests": 1746243
+        "tokens": 9392232578,
+        "requests": 1765684
       }
     },
     {
@@ -15485,8 +15494,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 17168094637,
-        "requests": 1505842
+        "tokens": 18076614259,
+        "requests": 1584154
       }
     },
     {
@@ -15496,7 +15505,7 @@
       "url": "https://openrouter.ai/z-ai/glm-5.1",
       "created": "2026-04-07",
       "contextLength": 204800,
-      "maxOutput": 65535,
+      "maxOutput": 131072,
       "inputModalities": [
         "text"
       ],
@@ -15504,10 +15513,10 @@
         "text"
       ],
       "pricing": {
-        "inputPerM": 1.95,
-        "outputPerM": 6.2,
-        "cacheReadPerM": 0.312,
-        "blendedPerM": 3.0125
+        "inputPerM": 1.19,
+        "outputPerM": 3.74,
+        "cacheReadPerM": 0.6,
+        "blendedPerM": 1.8275
       },
       "isOpenWeights": true,
       "supportsTools": true,
@@ -15517,8 +15526,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 9049774714,
-        "requests": 819464
+        "tokens": 9086847660,
+        "requests": 809484
       }
     },
     {
@@ -15549,8 +15558,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 215322800,
-        "requests": 15932
+        "tokens": 198089773,
+        "requests": 15167
       }
     },
     {
@@ -15581,8 +15590,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 574672127034,
-        "requests": 29358911
+        "tokens": 617018965782,
+        "requests": 31224498
       }
     },
     {
@@ -15613,8 +15622,8 @@
         "codingAgentIndex": 40
       },
       "usage": {
-        "tokens": 1774890181897,
-        "requests": 59562064
+        "tokens": 1689335602628,
+        "requests": 60476177
       }
     },
     {
@@ -15647,8 +15656,8 @@
         "codingAgentIndex": 37
       },
       "usage": {
-        "tokens": 6708074489779,
-        "requests": 288279303
+        "tokens": 6624686213661,
+        "requests": 289133369
       }
     },
     {
@@ -15681,8 +15690,8 @@
         "codingAgentIndex": 37
       },
       "usage": {
-        "tokens": 10583296461,
-        "requests": 7340167
+        "tokens": 11414245254,
+        "requests": 7408005
       }
     },
     {
@@ -15715,8 +15724,8 @@
         "codingAgentIndex": 37
       },
       "usage": {
-        "tokens": 19909854428,
-        "requests": 242136
+        "tokens": 19388831132,
+        "requests": 236542
       }
     },
     {
@@ -15749,8 +15758,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 35123102099,
-        "requests": 857444
+        "tokens": 33675186369,
+        "requests": 833352
       }
     },
     {
@@ -15783,8 +15792,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 3954853759,
-        "requests": 93056
+        "tokens": 4167249778,
+        "requests": 90982
       }
     },
     {
@@ -15815,8 +15824,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 5306499965,
-        "requests": 105816
+        "tokens": 4993430933,
+        "requests": 108983
       }
     },
     {
@@ -15847,8 +15856,8 @@
         "codingAgentIndex": 40
       },
       "usage": {
-        "tokens": 11047958,
-        "requests": 3288
+        "tokens": 13749874,
+        "requests": 22799
       }
     },
     {
@@ -15879,8 +15888,8 @@
         "codingAgentIndex": 40
       },
       "usage": {
-        "tokens": 568132983667,
-        "requests": 4539490
+        "tokens": 552510867759,
+        "requests": 5024410
       }
     },
     {
@@ -15911,8 +15920,8 @@
         "codingAgentIndex": 40
       },
       "usage": {
-        "tokens": 1487490828,
-        "requests": 23273
+        "tokens": 1380798926,
+        "requests": 22189
       }
     },
     {
@@ -15945,8 +15954,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 910343580970,
-        "requests": 17391136
+        "tokens": 846104681739,
+        "requests": 17247641
       }
     },
     {
@@ -15979,8 +15988,8 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 8669010,
-        "requests": 1102
+        "tokens": 187305517,
+        "requests": 25429
       }
     },
     {
@@ -16013,23 +16022,23 @@
         "codingAgentIndex": null
       },
       "usage": {
-        "tokens": 684862979,
-        "requests": 72888
+        "tokens": 778495006,
+        "requests": 75094
       }
     }
   ],
   "usageWindow": {
     "start": "2026-12-26",
-    "end": "2026-12-31"
+    "end": "2027-01-01"
   },
   "openSourceTrending": [
     {
       "id": "TelegramMessenger/TinyASR",
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "author": "TelegramMessenger",
-      "likes": 4154,
+      "likes": 4208,
       "downloads": 284439,
-      "trendingScore": 3394,
+      "trendingScore": 3431,
       "pipelineTag": "automatic-speech-recognition",
       "lastModified": null
     },
@@ -16037,9 +16046,9 @@
       "id": "openbmb/MiniCPM-o-5_5",
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
       "author": "openbmb",
-      "likes": 1053,
+      "likes": 1083,
       "downloads": 6204,
-      "trendingScore": 882,
+      "trendingScore": 896,
       "pipelineTag": "any-to-any",
       "lastModified": null
     },
@@ -16047,9 +16056,9 @@
       "id": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "author": "Qwen",
-      "likes": 12809,
+      "likes": 12852,
       "downloads": 657885,
-      "trendingScore": 616,
+      "trendingScore": 622,
       "pipelineTag": "image-text-to-text",
       "lastModified": null
     },
@@ -16057,9 +16066,9 @@
       "id": "sand-ai/MAGI-2",
       "url": "https://huggingface.co/sand-ai/MAGI-2",
       "author": "sand-ai",
-      "likes": 734,
+      "likes": 750,
       "downloads": 3198,
-      "trendingScore": 576,
+      "trendingScore": 582,
       "pipelineTag": "text-to-video",
       "lastModified": null
     },
@@ -16067,9 +16076,9 @@
       "id": "neuphonic/neutts-mini-1",
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "author": "neuphonic",
-      "likes": 1071,
+      "likes": 1098,
       "downloads": 24637,
-      "trendingScore": 501,
+      "trendingScore": 503,
       "pipelineTag": "text-to-speech",
       "lastModified": null
     },
@@ -16077,9 +16086,9 @@
       "id": "FermionResearch/Neutrino-2",
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "author": "FermionResearch",
-      "likes": 1274,
+      "likes": 1298,
       "downloads": 22745,
-      "trendingScore": 473,
+      "trendingScore": 465,
       "pipelineTag": "text-generation",
       "lastModified": null
     },
@@ -16087,9 +16096,9 @@
       "id": "unsloth/Qwen4-35B-A3B-GGUF",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
       "author": "unsloth",
-      "likes": 5523,
+      "likes": 5541,
       "downloads": 53237403,
-      "trendingScore": 449,
+      "trendingScore": 452,
       "pipelineTag": "image-text-to-text",
       "lastModified": null
     },
@@ -16097,9 +16106,9 @@
       "id": "meta-models/Muse-Glimmer-1.5-30B",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "author": "meta-models",
-      "likes": 2653,
+      "likes": 2681,
       "downloads": 120281,
-      "trendingScore": 446,
+      "trendingScore": 437,
       "pipelineTag": "image-text-to-text",
       "lastModified": null
     },
@@ -16107,9 +16116,9 @@
       "id": "Lightricks/LTX-2.5",
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "author": "Lightricks",
-      "likes": 18427,
+      "likes": 18455,
       "downloads": 3978334,
-      "trendingScore": 391,
+      "trendingScore": 395,
       "pipelineTag": "image-to-video",
       "lastModified": null
     },
@@ -16117,9 +16126,9 @@
       "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "author": "mistralai",
-      "likes": 3350,
+      "likes": 3371,
       "downloads": 66182,
-      "trendingScore": 373,
+      "trendingScore": 366,
       "pipelineTag": "image-text-to-text",
       "lastModified": null
     },
@@ -16127,19 +16136,9 @@
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "author": "deepseek-ai",
-      "likes": 5791,
+      "likes": 5807,
       "downloads": 289252,
-      "trendingScore": 361,
-      "pipelineTag": "image-text-to-text",
-      "lastModified": null
-    },
-    {
-      "id": "zai-org/GLM-5.4",
-      "url": "https://huggingface.co/zai-org/GLM-5.4",
-      "author": "zai-org",
-      "likes": 1479,
-      "downloads": 28564,
-      "trendingScore": 360,
+      "trendingScore": 363,
       "pipelineTag": "image-text-to-text",
       "lastModified": null
     },
@@ -16147,19 +16146,29 @@
       "id": "riverai-org/River-1-Base",
       "url": "https://huggingface.co/riverai-org/River-1-Base",
       "author": "riverai-org",
-      "likes": 373,
+      "likes": 405,
       "downloads": 15,
-      "trendingScore": 349,
+      "trendingScore": 363,
       "pipelineTag": "text-generation",
+      "lastModified": null
+    },
+    {
+      "id": "zai-org/GLM-5.4",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "author": "zai-org",
+      "likes": 1496,
+      "downloads": 28564,
+      "trendingScore": 357,
+      "pipelineTag": "image-text-to-text",
       "lastModified": null
     },
     {
       "id": "facebook/stem-fission",
       "url": "https://huggingface.co/facebook/stem-fission",
       "author": "facebook",
-      "likes": 432,
+      "likes": 448,
       "downloads": 54478,
-      "trendingScore": 322,
+      "trendingScore": 328,
       "pipelineTag": "audio-to-audio",
       "lastModified": null
     },
@@ -16167,9 +16176,9 @@
       "id": "inclusionAI/Ling-3.3-flash",
       "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
       "author": "inclusionAI",
-      "likes": 687,
+      "likes": 711,
       "downloads": 8451,
-      "trendingScore": 310,
+      "trendingScore": 288,
       "pipelineTag": "image-text-to-text",
       "lastModified": null
     },
@@ -16177,9 +16186,9 @@
       "id": "Agnes-AI/Agnes-3.1-Flash",
       "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash",
       "author": "Agnes-AI",
-      "likes": 296,
+      "likes": 322,
       "downloads": 98,
-      "trendingScore": 273,
+      "trendingScore": 285,
       "pipelineTag": "image-text-to-text",
       "lastModified": null
     },
@@ -16187,17 +16196,27 @@
       "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
       "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
       "author": "nvidia",
-      "likes": 780,
+      "likes": 802,
       "downloads": 243592,
-      "trendingScore": 230,
+      "trendingScore": 229,
       "pipelineTag": "text-generation",
+      "lastModified": null
+    },
+    {
+      "id": "pewdsiepie/Ajax-9B-GGUF",
+      "url": "https://huggingface.co/pewdsiepie/Ajax-9B-GGUF",
+      "author": "pewdsiepie",
+      "likes": 306,
+      "downloads": 574,
+      "trendingScore": 228,
+      "pipelineTag": null,
       "lastModified": null
     },
     {
       "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "author": "AtomicChat",
-      "likes": 5599,
+      "likes": 5621,
       "downloads": 22673218,
       "trendingScore": 226.1,
       "pipelineTag": "image-text-to-text",
@@ -16207,9 +16226,9 @@
       "id": "oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
       "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
       "author": "oracomputing",
-      "likes": 418,
+      "likes": 434,
       "downloads": 256388,
-      "trendingScore": 220,
+      "trendingScore": 223,
       "pipelineTag": "image-text-to-text",
       "lastModified": null
     },
@@ -16217,59 +16236,49 @@
       "id": "black-forest-labs/flux-3-image-klein-comfy",
       "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
       "author": "black-forest-labs",
-      "likes": 6519,
+      "likes": 6540,
       "downloads": 1260314,
-      "trendingScore": 198,
+      "trendingScore": 201,
       "pipelineTag": "image-to-image",
-      "lastModified": null
-    },
-    {
-      "id": "pewdsiepie/Ajax-9B-GGUF",
-      "url": "https://huggingface.co/pewdsiepie/Ajax-9B-GGUF",
-      "author": "pewdsiepie",
-      "likes": 248,
-      "downloads": 574,
-      "trendingScore": 196,
-      "pipelineTag": null,
-      "lastModified": null
-    },
-    {
-      "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "author": "nvidia",
-      "likes": 1483,
-      "downloads": 32667,
-      "trendingScore": 194,
-      "pipelineTag": "text-generation",
-      "lastModified": null
-    },
-    {
-      "id": "vllm-sr/mobius-1-flash",
-      "url": "https://huggingface.co/vllm-sr/mobius-1-flash",
-      "author": "vllm-sr",
-      "likes": 301,
-      "downloads": 1377,
-      "trendingScore": 194,
-      "pipelineTag": "zero-shot-classification",
       "lastModified": null
     },
     {
       "id": "Agnes-AI/Agnes-3.1-Pro",
       "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro",
       "author": "Agnes-AI",
-      "likes": 206,
+      "likes": 232,
       "downloads": 65,
-      "trendingScore": 188,
+      "trendingScore": 199,
       "pipelineTag": "image-text-to-text",
+      "lastModified": null
+    },
+    {
+      "id": "vllm-sr/mobius-1-flash",
+      "url": "https://huggingface.co/vllm-sr/mobius-1-flash",
+      "author": "vllm-sr",
+      "likes": 318,
+      "downloads": 1377,
+      "trendingScore": 199,
+      "pipelineTag": "zero-shot-classification",
+      "lastModified": null
+    },
+    {
+      "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "author": "nvidia",
+      "likes": 1490,
+      "downloads": 32667,
+      "trendingScore": 192,
+      "pipelineTag": "text-generation",
       "lastModified": null
     },
     {
       "id": "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
       "url": "https://huggingface.co/ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
       "author": "ISTA-DASLab",
-      "likes": 535,
+      "likes": 557,
       "downloads": 1403637,
-      "trendingScore": 182,
+      "trendingScore": 174,
       "pipelineTag": "image-text-to-text",
       "lastModified": null
     },
@@ -16277,48 +16286,48 @@
       "id": "facebook/sam-3d-body-dinov3",
       "url": "https://huggingface.co/facebook/sam-3d-body-dinov3",
       "author": "facebook",
-      "likes": 4451,
+      "likes": 4473,
       "downloads": 27144,
-      "trendingScore": 166,
+      "trendingScore": 170,
       "pipelineTag": null,
-      "lastModified": null
-    },
-    {
-      "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-      "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-      "author": "AtomicChat",
-      "likes": 1531,
-      "downloads": 5866419,
-      "trendingScore": 165.89999999999998,
-      "pipelineTag": "image-text-to-text",
-      "lastModified": null
-    },
-    {
-      "id": "inclusionAI/Agent-Venus-35BA3B",
-      "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B",
-      "author": "inclusionAI",
-      "likes": 450,
-      "downloads": 11356,
-      "trendingScore": 163,
-      "pipelineTag": "image-text-to-text",
       "lastModified": null
     },
     {
       "id": "meta-llama/Meta-Llama-3-8B-Instruct",
       "url": "https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct",
       "author": "meta-llama",
-      "likes": 8668,
+      "likes": 8690,
       "downloads": 379067,
-      "trendingScore": 163,
+      "trendingScore": 166,
       "pipelineTag": "text-generation",
       "lastModified": null
     },
     {
-      "id": "tencent/Hy4.1-flash",
-      "url": "https://huggingface.co/tencent/Hy4.1-flash",
-      "author": "tencent",
-      "likes": 773,
-      "downloads": 13063,
+      "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "author": "AtomicChat",
+      "likes": 1548,
+      "downloads": 5866419,
+      "trendingScore": 163.1,
+      "pipelineTag": "image-text-to-text",
+      "lastModified": null
+    },
+    {
+      "id": "Alissonerdx/MAGI-2-ComfyUI",
+      "url": "https://huggingface.co/Alissonerdx/MAGI-2-ComfyUI",
+      "author": "Alissonerdx",
+      "likes": 280,
+      "downloads": 0,
+      "trendingScore": 160,
+      "pipelineTag": "text-to-video",
+      "lastModified": null
+    },
+    {
+      "id": "inclusionAI/Agent-Venus-35BA3B",
+      "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B",
+      "author": "inclusionAI",
+      "likes": 468,
+      "downloads": 11356,
       "trendingScore": 160,
       "pipelineTag": "image-text-to-text",
       "lastModified": null
@@ -16333,28 +16342,28 @@
       "openai/gpt-6-luna",
       "z-ai/glm-5.3-flash",
       "moonshotai/kimi-k3.1-pro",
-      "meta/muse-ember-1.1",
       "minimax/minimax-m4",
+      "meta/muse-ember-1.1",
       "anthropic/claude-opus-5.5",
+      "moonshotai/kimi-k3.2-flash",
       "mistralai/mistral-5-flash",
       "nvidia/nemotron-3.5-super-vl:free",
-      "moonshotai/kimi-k3.2-flash",
       "anthropic/claude-haiku-5.5",
       "google/gemini-4-neon",
       "minimax/minimax-m3.1-flash",
       "qwen/qwen4-35b-a3b",
-      "z-ai/glm-5.3",
       "deepseek/deepseek-v4-flash",
+      "anthropic/claude-sonnet-5.5",
       "anthropic/claude-opus-5.6"
     ],
     "lowPrice": [
-      "meta-llama/llama-3.1-8b-instruct",
       "mistralai/mistral-nemo",
       "mistralai/mistral-nemo:tee",
       "scaledown/extract",
       "scaledown/summarize",
       "scaledown/toolcall-fast",
       "z-ai/glm-5.3-flash:batch",
+      "google/gemma-4-26b-a4b-it",
       "google/gemma-3-4b-it",
       "sao10k/l3-lunaris-8b",
       "thinkingmachines/inkling-2-mini",
@@ -16365,17 +16374,17 @@
       "openai/gpt-oss-20b",
       "qwen/qwen3.7-flash",
       "openai/gpt-oss-120b:batch",
+      "meta-llama/llama-3.1-8b-instruct",
       "mistralai/mistral-small-24b-instruct-2501",
-      "inference-net/schematron-v2-turbo",
-      "amazon/nova-micro-v1"
+      "inference-net/schematron-v2-turbo"
     ],
     "free": [
       "nvidia/nemotron-3.5-super-vl:free",
       "particle-ai/particle-1:free",
       "z-ai/glm-5.3:free",
+      "nvidia/nemotron-3-ultra-550b-a55b:free",
       "nvidia/nemotron-3.5-lightning:free",
       "recursive/flint-v1.1:free",
-      "nvidia/nemotron-3-ultra-550b-a55b:free",
       "scaledown/toolcall:free",
       "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
       "prime-intellect/intellect-4:free",
@@ -16445,15 +16454,15 @@
       "Lightricks/LTX-2.5",
       "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "zai-org/GLM-5.4",
       "riverai-org/River-1-Base",
+      "zai-org/GLM-5.4",
       "facebook/stem-fission",
       "inclusionAI/Ling-3.3-flash",
       "Agnes-AI/Agnes-3.1-Flash",
       "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "pewdsiepie/Ajax-9B-GGUF",
       "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
-      "black-forest-labs/flux-3-image-klein-comfy"
+      "oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF"
     ],
     "intelligence": [
       "anthropic/claude-opus-5.6",

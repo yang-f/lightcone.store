@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T21:20:04.408Z",
+  "updatedAt": "2027-01-02T00:35:23.119Z",
   "landingPages": [
     {
       "path": "/best-llm-for-coding.html",
@@ -49,14 +49,14 @@
       "nameB": "Google: Gemini 4 Neon"
     },
     {
-      "path": "/compare/anthropic-claude-opus-5-6-vs-meta-muse-ember-1-1.html",
+      "path": "/compare/anthropic-claude-opus-5-6-vs-minimax-minimax-m4.html",
       "priority": "0.7",
       "type": "compare",
-      "slug": "anthropic-claude-opus-5-6-vs-meta-muse-ember-1-1",
+      "slug": "anthropic-claude-opus-5-6-vs-minimax-minimax-m4",
       "idA": "anthropic/claude-opus-5.6",
-      "idB": "meta/muse-ember-1.1",
+      "idB": "minimax/minimax-m4",
       "nameA": "Anthropic: Claude Opus 5.6",
-      "nameB": "Meta: Muse Ember 1.1"
+      "nameB": "MiniMax: MiniMax M4"
     },
     {
       "path": "/compare/anthropic-claude-opus-5-6-vs-moonshotai-kimi-k3-1-pro.html",
@@ -99,14 +99,14 @@
       "nameB": "Z.ai: GLM 5.3 Flash"
     },
     {
-      "path": "/compare/deepseek-deepseek-v4-1-flash-1214-vs-meta-muse-ember-1-1.html",
+      "path": "/compare/deepseek-deepseek-v4-1-flash-1214-vs-minimax-minimax-m4.html",
       "priority": "0.7",
       "type": "compare",
-      "slug": "deepseek-deepseek-v4-1-flash-1214-vs-meta-muse-ember-1-1",
+      "slug": "deepseek-deepseek-v4-1-flash-1214-vs-minimax-minimax-m4",
       "idA": "deepseek/deepseek-v4.1-flash-1214",
-      "idB": "meta/muse-ember-1.1",
+      "idB": "minimax/minimax-m4",
       "nameA": "DeepSeek: DeepSeek V4.1 Flash 1214",
-      "nameB": "Meta: Muse Ember 1.1"
+      "nameB": "MiniMax: MiniMax M4"
     },
     {
       "path": "/compare/deepseek-deepseek-v4-1-flash-1214-vs-moonshotai-kimi-k3-1-pro.html",
@@ -159,14 +159,14 @@
       "nameB": "DeepSeek: DeepSeek V4.1 Flash 1214"
     },
     {
-      "path": "/compare/google-gemini-4-neon-vs-meta-muse-ember-1-1.html",
+      "path": "/compare/google-gemini-4-neon-vs-minimax-minimax-m4.html",
       "priority": "0.7",
       "type": "compare",
-      "slug": "google-gemini-4-neon-vs-meta-muse-ember-1-1",
+      "slug": "google-gemini-4-neon-vs-minimax-minimax-m4",
       "idA": "google/gemini-4-neon",
-      "idB": "meta/muse-ember-1.1",
+      "idB": "minimax/minimax-m4",
       "nameA": "Google: Gemini 4 Neon",
-      "nameB": "Meta: Muse Ember 1.1"
+      "nameB": "MiniMax: MiniMax M4"
     },
     {
       "path": "/compare/google-gemini-4-neon-vs-moonshotai-kimi-k3-1-pro.html",
@@ -209,24 +209,24 @@
       "nameB": "Z.ai: GLM 5.3 Flash"
     },
     {
-      "path": "/compare/moonshotai-kimi-k3-1-pro-vs-meta-muse-ember-1-1.html",
+      "path": "/compare/moonshotai-kimi-k3-1-pro-vs-minimax-minimax-m4.html",
       "priority": "0.7",
       "type": "compare",
-      "slug": "moonshotai-kimi-k3-1-pro-vs-meta-muse-ember-1-1",
+      "slug": "moonshotai-kimi-k3-1-pro-vs-minimax-minimax-m4",
       "idA": "moonshotai/kimi-k3.1-pro",
-      "idB": "meta/muse-ember-1.1",
+      "idB": "minimax/minimax-m4",
       "nameA": "MoonshotAI: Kimi K3.1 Pro",
-      "nameB": "Meta: Muse Ember 1.1"
+      "nameB": "MiniMax: MiniMax M4"
     },
     {
-      "path": "/compare/openai-gpt-6-3-astra-vs-meta-muse-ember-1-1.html",
+      "path": "/compare/openai-gpt-6-3-astra-vs-minimax-minimax-m4.html",
       "priority": "0.7",
       "type": "compare",
-      "slug": "openai-gpt-6-3-astra-vs-meta-muse-ember-1-1",
+      "slug": "openai-gpt-6-3-astra-vs-minimax-minimax-m4",
       "idA": "openai/gpt-6.3-astra",
-      "idB": "meta/muse-ember-1.1",
+      "idB": "minimax/minimax-m4",
       "nameA": "OpenAI: GPT-6.3 Astra",
-      "nameB": "Meta: Muse Ember 1.1"
+      "nameB": "MiniMax: MiniMax M4"
     },
     {
       "path": "/compare/openai-gpt-6-3-astra-vs-moonshotai-kimi-k3-1-pro.html",
@@ -259,14 +259,14 @@
       "nameB": "Z.ai: GLM 5.3 Flash"
     },
     {
-      "path": "/compare/tencent-hy4-1-flash-vs-meta-muse-ember-1-1.html",
+      "path": "/compare/tencent-hy4-1-flash-vs-minimax-minimax-m4.html",
       "priority": "0.7",
       "type": "compare",
-      "slug": "tencent-hy4-1-flash-vs-meta-muse-ember-1-1",
+      "slug": "tencent-hy4-1-flash-vs-minimax-minimax-m4",
       "idA": "tencent/hy4.1-flash",
-      "idB": "meta/muse-ember-1.1",
+      "idB": "minimax/minimax-m4",
       "nameA": "Tencent: Hy4.1 flash",
-      "nameB": "Meta: Muse Ember 1.1"
+      "nameB": "MiniMax: MiniMax M4"
     },
     {
       "path": "/compare/tencent-hy4-1-flash-vs-moonshotai-kimi-k3-1-pro.html",
@@ -289,14 +289,14 @@
       "nameB": "Z.ai: GLM 5.3 Flash"
     },
     {
-      "path": "/compare/z-ai-glm-5-3-flash-vs-meta-muse-ember-1-1.html",
+      "path": "/compare/z-ai-glm-5-3-flash-vs-minimax-minimax-m4.html",
       "priority": "0.7",
       "type": "compare",
-      "slug": "z-ai-glm-5-3-flash-vs-meta-muse-ember-1-1",
+      "slug": "z-ai-glm-5-3-flash-vs-minimax-minimax-m4",
       "idA": "z-ai/glm-5.3-flash",
-      "idB": "meta/muse-ember-1.1",
+      "idB": "minimax/minimax-m4",
       "nameA": "Z.ai: GLM 5.3 Flash",
-      "nameB": "Meta: Muse Ember 1.1"
+      "nameB": "MiniMax: MiniMax M4"
     },
     {
       "path": "/compare/z-ai-glm-5-3-flash-vs-moonshotai-kimi-k3-1-pro.html",
@@ -451,14 +451,14 @@
       "nameB": "MoonshotAI: Kimi K3.1 Pro"
     },
     {
-      "path": "/compare/anthropic-claude-opus-5-6-vs-meta-muse-ember-1-1.html",
+      "path": "/compare/anthropic-claude-opus-5-6-vs-minimax-minimax-m4.html",
       "priority": "0.7",
       "type": "compare",
-      "slug": "anthropic-claude-opus-5-6-vs-meta-muse-ember-1-1",
+      "slug": "anthropic-claude-opus-5-6-vs-minimax-minimax-m4",
       "idA": "anthropic/claude-opus-5.6",
-      "idB": "meta/muse-ember-1.1",
+      "idB": "minimax/minimax-m4",
       "nameA": "Anthropic: Claude Opus 5.6",
-      "nameB": "Meta: Muse Ember 1.1"
+      "nameB": "MiniMax: MiniMax M4"
     },
     {
       "path": "/compare/google-gemini-4-neon-vs-deepseek-deepseek-v4-1-flash-1214.html",
@@ -511,14 +511,14 @@
       "nameB": "MoonshotAI: Kimi K3.1 Pro"
     },
     {
-      "path": "/compare/google-gemini-4-neon-vs-meta-muse-ember-1-1.html",
+      "path": "/compare/google-gemini-4-neon-vs-minimax-minimax-m4.html",
       "priority": "0.7",
       "type": "compare",
-      "slug": "google-gemini-4-neon-vs-meta-muse-ember-1-1",
+      "slug": "google-gemini-4-neon-vs-minimax-minimax-m4",
       "idA": "google/gemini-4-neon",
-      "idB": "meta/muse-ember-1.1",
+      "idB": "minimax/minimax-m4",
       "nameA": "Google: Gemini 4 Neon",
-      "nameB": "Meta: Muse Ember 1.1"
+      "nameB": "MiniMax: MiniMax M4"
     },
     {
       "path": "/compare/deepseek-deepseek-v4-1-flash-1214-vs-openai-gpt-6-3-astra.html",
@@ -561,14 +561,14 @@
       "nameB": "MoonshotAI: Kimi K3.1 Pro"
     },
     {
-      "path": "/compare/deepseek-deepseek-v4-1-flash-1214-vs-meta-muse-ember-1-1.html",
+      "path": "/compare/deepseek-deepseek-v4-1-flash-1214-vs-minimax-minimax-m4.html",
       "priority": "0.7",
       "type": "compare",
-      "slug": "deepseek-deepseek-v4-1-flash-1214-vs-meta-muse-ember-1-1",
+      "slug": "deepseek-deepseek-v4-1-flash-1214-vs-minimax-minimax-m4",
       "idA": "deepseek/deepseek-v4.1-flash-1214",
-      "idB": "meta/muse-ember-1.1",
+      "idB": "minimax/minimax-m4",
       "nameA": "DeepSeek: DeepSeek V4.1 Flash 1214",
-      "nameB": "Meta: Muse Ember 1.1"
+      "nameB": "MiniMax: MiniMax M4"
     },
     {
       "path": "/compare/openai-gpt-6-3-astra-vs-tencent-hy4-1-flash.html",
@@ -601,14 +601,14 @@
       "nameB": "MoonshotAI: Kimi K3.1 Pro"
     },
     {
-      "path": "/compare/openai-gpt-6-3-astra-vs-meta-muse-ember-1-1.html",
+      "path": "/compare/openai-gpt-6-3-astra-vs-minimax-minimax-m4.html",
       "priority": "0.7",
       "type": "compare",
-      "slug": "openai-gpt-6-3-astra-vs-meta-muse-ember-1-1",
+      "slug": "openai-gpt-6-3-astra-vs-minimax-minimax-m4",
       "idA": "openai/gpt-6.3-astra",
-      "idB": "meta/muse-ember-1.1",
+      "idB": "minimax/minimax-m4",
       "nameA": "OpenAI: GPT-6.3 Astra",
-      "nameB": "Meta: Muse Ember 1.1"
+      "nameB": "MiniMax: MiniMax M4"
     },
     {
       "path": "/compare/tencent-hy4-1-flash-vs-z-ai-glm-5-3-flash.html",
@@ -631,14 +631,14 @@
       "nameB": "MoonshotAI: Kimi K3.1 Pro"
     },
     {
-      "path": "/compare/tencent-hy4-1-flash-vs-meta-muse-ember-1-1.html",
+      "path": "/compare/tencent-hy4-1-flash-vs-minimax-minimax-m4.html",
       "priority": "0.7",
       "type": "compare",
-      "slug": "tencent-hy4-1-flash-vs-meta-muse-ember-1-1",
+      "slug": "tencent-hy4-1-flash-vs-minimax-minimax-m4",
       "idA": "tencent/hy4.1-flash",
-      "idB": "meta/muse-ember-1.1",
+      "idB": "minimax/minimax-m4",
       "nameA": "Tencent: Hy4.1 flash",
-      "nameB": "Meta: Muse Ember 1.1"
+      "nameB": "MiniMax: MiniMax M4"
     },
     {
       "path": "/compare/z-ai-glm-5-3-flash-vs-moonshotai-kimi-k3-1-pro.html",
@@ -651,24 +651,24 @@
       "nameB": "MoonshotAI: Kimi K3.1 Pro"
     },
     {
-      "path": "/compare/z-ai-glm-5-3-flash-vs-meta-muse-ember-1-1.html",
+      "path": "/compare/z-ai-glm-5-3-flash-vs-minimax-minimax-m4.html",
       "priority": "0.7",
       "type": "compare",
-      "slug": "z-ai-glm-5-3-flash-vs-meta-muse-ember-1-1",
+      "slug": "z-ai-glm-5-3-flash-vs-minimax-minimax-m4",
       "idA": "z-ai/glm-5.3-flash",
-      "idB": "meta/muse-ember-1.1",
+      "idB": "minimax/minimax-m4",
       "nameA": "Z.ai: GLM 5.3 Flash",
-      "nameB": "Meta: Muse Ember 1.1"
+      "nameB": "MiniMax: MiniMax M4"
     },
     {
-      "path": "/compare/moonshotai-kimi-k3-1-pro-vs-meta-muse-ember-1-1.html",
+      "path": "/compare/moonshotai-kimi-k3-1-pro-vs-minimax-minimax-m4.html",
       "priority": "0.7",
       "type": "compare",
-      "slug": "moonshotai-kimi-k3-1-pro-vs-meta-muse-ember-1-1",
+      "slug": "moonshotai-kimi-k3-1-pro-vs-minimax-minimax-m4",
       "idA": "moonshotai/kimi-k3.1-pro",
-      "idB": "meta/muse-ember-1.1",
+      "idB": "minimax/minimax-m4",
       "nameA": "MoonshotAI: Kimi K3.1 Pro",
-      "nameB": "Meta: Muse Ember 1.1"
+      "nameB": "MiniMax: MiniMax M4"
     }
   ]
 }
